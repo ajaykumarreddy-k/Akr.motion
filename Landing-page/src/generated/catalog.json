@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T20:49:14.791Z",
+  "generatedAt": "2026-12-08T21:09:35.424Z",
   "projectName": "akr.motion",
   "rootReadmeUrl": "/data/root-readme.md",
   "recrations": [
@@ -180,6 +180,15 @@
       "title": "Testwebsite01",
       "description": "A 15-second showreel for my website (paste the URL). Use the live site's real assets (logo, screenshots, copy) wherever they fit. Never invent features or numbers.",
       "contentUrl": "/data/prompts/motion-testwebsite01.md"
+    },
+    {
+      "id": "skills-deploy-skill",
+      "category": "Skills",
+      "filename": "Deploy-skill.md",
+      "relativePath": "Skills/Deploy-skill.md",
+      "title": "Deploy-skill",
+      "description": "Motion prompt specification (Skills/Deploy-skill.md)",
+      "contentUrl": "/data/prompts/skills-deploy-skill.md"
     }
   ]
 }
