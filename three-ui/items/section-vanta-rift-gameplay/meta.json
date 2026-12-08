@@ -1,0 +1,58 @@
+{
+  "id": "section-vanta-rift-gameplay",
+  "label": "Vanta Rift \u00c2\u00b7 Gameplay Tabs",
+  "category": "Sections",
+  "description": "Three gameplay tabs with authored imagery, keyboard navigation and responsive layout.",
+  "runtime": "Authored HTML, CSS and JavaScript",
+  "importName": "SectionVantaRiftGameplay",
+  "sourceCommit": "sha256:3eae5e171983789934d83685d683ba966cc1be11496df7064797792aa1c19036",
+  "origin": "public/sections/section-vanta-rift-gameplay/preview.html",
+  "previewImage": "preview.jpg",
+  "thumbnailUrl": "https://threeui.com/thumbnails/section-vanta-rift-gameplay.jpg",
+  "sourceBundleUrl": "https://threeui.com/source-code/section-vanta-rift-gameplay.json",
+  "variants": [],
+  "freeVariants": [],
+  "files": [
+    {
+      "path": "src/shaders/aura-weekly-november-2026/SectionVantaRiftGameplay.tsx",
+      "localPath": "code/src/shaders/aura-weekly-november-2026/SectionVantaRiftGameplay.tsx",
+      "bytes": 307
+    },
+    {
+      "path": "src/shaders/aura-weekly-november-2026/AuraWeeklyDocument.tsx",
+      "localPath": "code/src/shaders/aura-weekly-november-2026/AuraWeeklyDocument.tsx",
+      "bytes": 652
+    },
+    {
+      "path": "public/sections/section-vanta-rift-gameplay/preview.html",
+      "localPath": "code/public/sections/section-vanta-rift-gameplay/preview.html",
+      "bytes": 11826
+    },
+    {
+      "path": "src/shaders/threeui.css",
+      "localPath": "code/src/shaders/threeui.css",
+      "bytes": 40715
+    }
+  ],
+  "assets": [
+    {
+      "path": "public/landing-pages/aura-2026-11-24/34da5751935dc7fb2515e7c6.webp",
+      "url": "https://threeui.com/landing-pages/aura-2026-11-24/34da5751935dc7fb2515e7c6.webp",
+      "mimeType": "image/webp",
+      "bytes": 351496,
+      "sha256": "06bf5ddbf499a1fa6f0dc28acbcb4894628b6ce70c1834dabbb87a1b21f63ecc",
+      "downloaded": true,
+      "localPath": "assets/public/landing-pages/aura-2026-11-24/34da5751935dc7fb2515e7c6.webp"
+    },
+    {
+      "path": "public/landing-pages/aura-2026-11-24/9c36d5cecb7ba675679b0613.webp",
+      "url": "https://threeui.com/landing-pages/aura-2026-11-24/9c36d5cecb7ba675679b0613.webp",
+      "mimeType": "image/webp",
+      "bytes": 287496,
+      "sha256": "7089123a9cddfda17524d890b15fe7e2bd7cd76cdd1715f4ac6a480871657393",
+      "downloaded": true,
+      "localPath": "assets/public/landing-pages/aura-2026-11-24/9c36d5cecb7ba675679b0613.webp"
+    }
+  ],
+  "usage": "<SectionVantaRiftGameplay />"
+}

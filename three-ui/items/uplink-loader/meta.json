@@ -1,0 +1,34 @@
+{
+  "id": "uplink-loader",
+  "label": "Uplink Loader",
+  "category": "CSS",
+  "description": "A cinematic secure-uplink loader with stepped progress, illuminated telemetry ticks, neon readouts, technical corner markers, mirrored side rails, scanlines, and procedural grain.",
+  "runtime": "DOM + CSS + JavaScript",
+  "importName": "UplinkLoader",
+  "sourceCommit": "SHA-256 f73bb2963501",
+  "origin": "Owner-selected HTML",
+  "previewImage": "preview.jpg",
+  "thumbnailUrl": "https://threeui.com/thumbnails/uplink-loader.jpg",
+  "sourceBundleUrl": "https://threeui.com/source-code/uplink-loader.json",
+  "variants": [],
+  "freeVariants": [],
+  "files": [
+    {
+      "path": "src/shaders/uplink-loader/UplinkLoader.tsx",
+      "localPath": "code/src/shaders/uplink-loader/UplinkLoader.tsx",
+      "bytes": 1075
+    },
+    {
+      "path": "src/shaders/uplink-loader/uplink-loader.html",
+      "localPath": "code/src/shaders/uplink-loader/uplink-loader.html",
+      "bytes": 16032
+    },
+    {
+      "path": "src/shaders/threeui.css",
+      "localPath": "code/src/shaders/threeui.css",
+      "bytes": 40715
+    }
+  ],
+  "assets": [],
+  "usage": "<UplinkLoader />"
+}

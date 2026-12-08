@@ -1,0 +1,34 @@
+{
+  "id": "threeui-intro",
+  "label": "Intro Text",
+  "category": "Text Animation",
+  "description": "The opening chromatic wordmark assembly, reduced to its first beat and rebranded with the ThreeUI wave mark and name.",
+  "runtime": "DOM + CSS",
+  "importName": "ThreeUIIntro",
+  "sourceCommit": "SHA-256 e14795f24ea8",
+  "origin": "Owner-selected HTML",
+  "previewImage": "preview.jpg",
+  "thumbnailUrl": "https://threeui.com/thumbnails/threeui-intro.jpg",
+  "sourceBundleUrl": "https://threeui.com/source-code/threeui-intro.json",
+  "variants": [],
+  "freeVariants": [],
+  "files": [
+    {
+      "path": "src/shaders/neuform-isolated/NeuformIsolatedEffects.tsx",
+      "localPath": "code/src/shaders/neuform-isolated/NeuformIsolatedEffects.tsx",
+      "bytes": 93888
+    },
+    {
+      "path": "src/shaders/neuform-isolated/sources/creator-studio-intro.html",
+      "localPath": "code/src/shaders/neuform-isolated/sources/creator-studio-intro.html",
+      "bytes": 57430
+    },
+    {
+      "path": "src/shaders/threeui.css",
+      "localPath": "code/src/shaders/threeui.css",
+      "bytes": 40715
+    }
+  ],
+  "assets": [],
+  "usage": "<ThreeUIIntro />"
+}

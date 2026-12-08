@@ -1,0 +1,39 @@
+{
+  "id": "lumen-cta",
+  "label": "Lumen CTA",
+  "category": "Buttons",
+  "description": "The Lumen call-to-action pill: a six-stop violet gradient running black to lilac, a hairline inner highlight, a soft cast glow, and the small open ring that trails the label.",
+  "runtime": "DOM + CSS",
+  "importName": "LumenCta",
+  "sourceCommit": "SHA-256 8992e7c0ceb4",
+  "origin": "Owner-supplied HTML Pages source",
+  "previewImage": "preview.jpg",
+  "thumbnailUrl": "https://threeui.com/thumbnails/lumen-cta.jpg",
+  "sourceBundleUrl": "https://threeui.com/source-code/lumen-cta.json",
+  "variants": [],
+  "freeVariants": [],
+  "files": [
+    {
+      "path": "src/shaders/lumen-cta/LumenCta.tsx",
+      "localPath": "code/src/shaders/lumen-cta/LumenCta.tsx",
+      "bytes": 2229
+    },
+    {
+      "path": "src/shaders/lumen-cta/lumen-cta.css",
+      "localPath": "code/src/shaders/lumen-cta/lumen-cta.css",
+      "bytes": 2938
+    },
+    {
+      "path": "src/shaders/lumen-cta/sources/lumen.html",
+      "localPath": "code/src/shaders/lumen-cta/sources/lumen.html",
+      "bytes": 33252
+    },
+    {
+      "path": "src/shaders/threeui.css",
+      "localPath": "code/src/shaders/threeui.css",
+      "bytes": 40715
+    }
+  ],
+  "assets": [],
+  "usage": "<LumenCta />"
+}

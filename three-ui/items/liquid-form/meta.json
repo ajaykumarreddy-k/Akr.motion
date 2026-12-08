@@ -1,0 +1,34 @@
+{
+  "id": "liquid-form",
+  "label": "Liquid Form",
+  "category": "Backgrounds",
+  "description": "A centered silver ray-marched liquid form with authored studio reflections and pointer-responsive camera drift.",
+  "runtime": "Raw WebGL",
+  "importName": "LiquidFormBackground",
+  "sourceCommit": "SHA-256 acc0cbacb914",
+  "origin": "Neuform export",
+  "previewImage": "preview.jpg",
+  "thumbnailUrl": "https://threeui.com/thumbnails/liquid-form.jpg",
+  "sourceBundleUrl": "https://threeui.com/source-code/liquid-form.json",
+  "variants": [],
+  "freeVariants": [],
+  "files": [
+    {
+      "path": "src/shaders/liquid-form/LiquidFormBackground.tsx",
+      "localPath": "code/src/shaders/liquid-form/LiquidFormBackground.tsx",
+      "bytes": 5476
+    },
+    {
+      "path": "src/shaders/liquid-form/liquidFormShaders.ts",
+      "localPath": "code/src/shaders/liquid-form/liquidFormShaders.ts",
+      "bytes": 4552
+    },
+    {
+      "path": "src/shaders/threeui.css",
+      "localPath": "code/src/shaders/threeui.css",
+      "bytes": 40715
+    }
+  ],
+  "assets": [],
+  "usage": "<LiquidFormBackground />"
+}

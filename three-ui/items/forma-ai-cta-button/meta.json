@@ -1,0 +1,58 @@
+{
+  "id": "forma-ai-cta-button",
+  "label": "Forma AI \u00c2\u00b7 CTA Button",
+  "category": "Buttons",
+  "description": "Forma AI \u00c2\u00b7 CTA Button. An independent component with the source page\u00e2\u0080\u0099s styling and interactions.",
+  "runtime": "Authored HTML, CSS and JavaScript",
+  "importName": "FormaAiCtaButton",
+  "sourceCommit": "sha256:ab402c768279d39ef791085c29a0b33babe8d69baa5cff9f4a286f484387a934",
+  "origin": "public/sections/forma-ai-cta-button.html",
+  "previewImage": "preview.jpg",
+  "thumbnailUrl": "https://threeui.com/thumbnails/forma-ai-cta-button.jpg",
+  "sourceBundleUrl": "https://threeui.com/source-code/forma-ai-cta-button.json",
+  "variants": [],
+  "freeVariants": [],
+  "files": [
+    {
+      "path": "src/shaders/aura-weekly-november-2026/FormaAiCtaButton.tsx",
+      "localPath": "code/src/shaders/aura-weekly-november-2026/FormaAiCtaButton.tsx",
+      "bytes": 278
+    },
+    {
+      "path": "src/shaders/aura-weekly-november-2026/AuraWeeklyDocument.tsx",
+      "localPath": "code/src/shaders/aura-weekly-november-2026/AuraWeeklyDocument.tsx",
+      "bytes": 652
+    },
+    {
+      "path": "public/sections/forma-ai-cta-button.html",
+      "localPath": "code/public/sections/forma-ai-cta-button.html",
+      "bytes": 12139
+    },
+    {
+      "path": "src/shaders/threeui.css",
+      "localPath": "code/src/shaders/threeui.css",
+      "bytes": 40715
+    }
+  ],
+  "assets": [
+    {
+      "path": "public/landing-pages/aura-2026-10-27-assets/005c23a688a89e53843cb646.woff2",
+      "url": "https://threeui.com/landing-pages/aura-2026-10-27-assets/005c23a688a89e53843cb646.woff2",
+      "mimeType": "font/woff2",
+      "bytes": 21808,
+      "sha256": "005c23a688a89e53843cb6462147189fbe2750bc3fa0bdb624d94420d1ae6db4",
+      "downloaded": true,
+      "localPath": "assets/public/landing-pages/aura-2026-10-27-assets/005c23a688a89e53843cb646.woff2"
+    },
+    {
+      "path": "public/landing-pages/aura-2026-10-27-assets/dfb97834ffca48e0b6e3c9f1.woff2",
+      "url": "https://threeui.com/landing-pages/aura-2026-10-27-assets/dfb97834ffca48e0b6e3c9f1.woff2",
+      "mimeType": "font/woff2",
+      "bytes": 21832,
+      "sha256": "dfb97834ffca48e0b6e3c9f175ed0a18d65b80f333b0537445e93ccb4f67f74d",
+      "downloaded": true,
+      "localPath": "assets/public/landing-pages/aura-2026-10-27-assets/dfb97834ffca48e0b6e3c9f1.woff2"
+    }
+  ],
+  "usage": "<FormaAiCtaButton />"
+}

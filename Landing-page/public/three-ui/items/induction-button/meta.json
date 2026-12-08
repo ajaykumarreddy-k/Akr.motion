@@ -1,0 +1,34 @@
+{
+  "id": "induction-button",
+  "label": "Induction Button",
+  "category": "Buttons",
+  "description": "The exact kinetic induction background and raw-WebGL button isolated as one interactive effect.",
+  "runtime": "Raw WebGL + Canvas 2D",
+  "importName": "InductionButton",
+  "sourceCommit": "SHA-256 26b21d497280",
+  "origin": "Neuform export",
+  "previewImage": "preview.jpg",
+  "thumbnailUrl": "https://threeui.com/thumbnails/induction-button.jpg",
+  "sourceBundleUrl": "https://threeui.com/source-code/induction-button.json",
+  "variants": [],
+  "freeVariants": [],
+  "files": [
+    {
+      "path": "src/shaders/neuform-isolated/NeuformIsolatedEffects.tsx",
+      "localPath": "code/src/shaders/neuform-isolated/NeuformIsolatedEffects.tsx",
+      "bytes": 93888
+    },
+    {
+      "path": "src/shaders/neuform-isolated/sources/valence-core.html",
+      "localPath": "code/src/shaders/neuform-isolated/sources/valence-core.html",
+      "bytes": 19010
+    },
+    {
+      "path": "src/shaders/threeui.css",
+      "localPath": "code/src/shaders/threeui.css",
+      "bytes": 40715
+    }
+  ],
+  "assets": [],
+  "usage": "<InductionButton />"
+}

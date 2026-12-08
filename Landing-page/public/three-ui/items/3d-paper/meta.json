@@ -1,0 +1,54 @@
+{
+  "id": "3d-paper",
+  "label": "3D Paper",
+  "category": "Three.js",
+  "description": "Four translucent 3D paper certificates that bend like suspended glass, spanning the original Nocturne edition, Site of the Year, Japanese recognition, and a formal certificate design.",
+  "runtime": "Bundled Three.js r149 + custom GLSL + CanvasTexture",
+  "importName": "ThreeDPaper",
+  "sourceCommit": "SHA-256 8ec1b71c0dbc",
+  "origin": "Owner-supplied HTML Pages source",
+  "previewImage": "preview.jpg",
+  "thumbnailUrl": "https://threeui.com/thumbnails/3d-paper.jpg",
+  "sourceBundleUrl": "https://threeui.com/source-code/3d-paper.json",
+  "variants": [
+    "original",
+    "site-of-the-year",
+    "japanese",
+    "certificate"
+  ],
+  "freeVariants": [],
+  "files": [
+    {
+      "path": "src/shaders/3d-paper/sources/3d-paper.html",
+      "localPath": "code/src/shaders/3d-paper/sources/3d-paper.html",
+      "bytes": 630847
+    },
+    {
+      "path": "src/shaders/3d-paper/sources/3d-paper-site-of-the-year.html",
+      "localPath": "code/src/shaders/3d-paper/sources/3d-paper-site-of-the-year.html",
+      "bytes": 633404
+    },
+    {
+      "path": "src/shaders/3d-paper/sources/3d-paper-japanese.html",
+      "localPath": "code/src/shaders/3d-paper/sources/3d-paper-japanese.html",
+      "bytes": 633704
+    },
+    {
+      "path": "src/shaders/3d-paper/sources/3d-paper-certificate.html",
+      "localPath": "code/src/shaders/3d-paper/sources/3d-paper-certificate.html",
+      "bytes": 634005
+    },
+    {
+      "path": "src/shaders/3d-paper/ThreeDPaper.tsx",
+      "localPath": "code/src/shaders/3d-paper/ThreeDPaper.tsx",
+      "bytes": 3185
+    },
+    {
+      "path": "src/shaders/threeui.css",
+      "localPath": "code/src/shaders/threeui.css",
+      "bytes": 40715
+    }
+  ],
+  "assets": [],
+  "usage": "<ThreeDPaper />"
+}

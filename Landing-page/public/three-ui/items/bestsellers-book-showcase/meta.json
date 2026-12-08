@@ -1,0 +1,39 @@
+{
+  "id": "bestsellers-book-showcase",
+  "label": "Bestsellers Book Showcase",
+  "category": "Hero",
+  "description": "The complete Field Manuals book showcase, preserved unchanged with its editorial layout, authored motion, interactions, and embedded media.",
+  "runtime": "Full HTML + DOM/CSS + embedded media",
+  "importName": "BestsellersBookShowcase",
+  "sourceCommit": "SHA-256 7c1ed1ca4a4c",
+  "origin": "Owner-supplied HTML Pages source",
+  "previewImage": "preview.jpg",
+  "thumbnailUrl": "https://threeui.com/thumbnails/bestsellers-book-showcase.jpg",
+  "sourceBundleUrl": "https://threeui.com/source-code/bestsellers-book-showcase.json",
+  "variants": [],
+  "freeVariants": [],
+  "files": [
+    {
+      "path": "src/shaders/landing-pages/LandingPages.tsx",
+      "localPath": "code/src/shaders/landing-pages/LandingPages.tsx",
+      "bytes": 40525
+    },
+    {
+      "path": "src/shaders/landing-pages/LandingPageFrame.tsx",
+      "localPath": "code/src/shaders/landing-pages/LandingPageFrame.tsx",
+      "bytes": 6756
+    },
+    {
+      "path": "public/landing-pages/bestsellers-book-showcase.html",
+      "localPath": "code/public/landing-pages/bestsellers-book-showcase.html",
+      "bytes": 0
+    },
+    {
+      "path": "src/shaders/threeui.css",
+      "localPath": "code/src/shaders/threeui.css",
+      "bytes": 40715
+    }
+  ],
+  "assets": [],
+  "usage": "<BestsellersBookShowcase />"
+}

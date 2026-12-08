@@ -1,0 +1,87 @@
+{
+  "id": "sylva-hero",
+  "label": "Sylva",
+  "category": "Hero",
+  "description": "The complete Sylva page with its living-world Three.js scene, local Lexend type, card imagery, and two native liquid-metal controls \u00e2\u0080\u0094 plus three derived variants that re-dress the scene and retone the page chrome around it. Sylva Living World is the scene-only Three.js entry.",
+  "runtime": "Full HTML + DOM/CSS + local Three.js",
+  "importName": "SylvaHero",
+  "sourceCommit": "SHA-256 05f359ce157a",
+  "origin": "Owner-supplied HTML Pages source",
+  "previewImage": "preview.jpg",
+  "thumbnailUrl": "https://threeui.com/thumbnails/sylva-hero.jpg",
+  "sourceBundleUrl": "https://threeui.com/source-code/sylva-hero.json",
+  "variants": [
+    "living-green",
+    "sakura-sunset",
+    "maple-autumn",
+    "sequoia-mist"
+  ],
+  "freeVariants": [],
+  "files": [
+    {
+      "path": "src/shaders/landing-pages/LandingPages.tsx",
+      "localPath": "code/src/shaders/landing-pages/LandingPages.tsx",
+      "bytes": 40525
+    },
+    {
+      "path": "src/shaders/landing-pages/pageTypography.ts",
+      "localPath": "code/src/shaders/landing-pages/pageTypography.ts",
+      "bytes": 15028
+    },
+    {
+      "path": "src/shaders/landing-pages/pageRecipes.ts",
+      "localPath": "code/src/shaders/landing-pages/pageRecipes.ts",
+      "bytes": 74927
+    },
+    {
+      "path": "src/shaders/landing-pages/LandingPageFrame.tsx",
+      "localPath": "code/src/shaders/landing-pages/LandingPageFrame.tsx",
+      "bytes": 6756
+    },
+    {
+      "path": "public/landing-pages/inner-green-3d.html",
+      "localPath": "code/public/landing-pages/inner-green-3d.html",
+      "bytes": 0
+    },
+    {
+      "path": "public/landing-pages/inner-green-assets/three.min.js",
+      "localPath": "code/public/landing-pages/inner-green-assets/three.min.js",
+      "bytes": 0
+    },
+    {
+      "path": "src/shaders/threeui.css",
+      "localPath": "code/src/shaders/threeui.css",
+      "bytes": 40715
+    }
+  ],
+  "assets": [
+    {
+      "path": "public/landing-pages/inner-green-assets/card-ecostove.jpg",
+      "url": "https://threeui.com/landing-pages/inner-green-assets/card-ecostove.jpg",
+      "mimeType": "image/jpeg",
+      "bytes": 290988,
+      "sha256": "70ce084084902bc502f00c366405b661ecdff90dee95d363b36a6e146829e433",
+      "downloaded": true,
+      "localPath": "assets/public/landing-pages/inner-green-assets/card-ecostove.jpg"
+    },
+    {
+      "path": "public/landing-pages/inner-green-assets/card-ethos.jpg",
+      "url": "https://threeui.com/landing-pages/inner-green-assets/card-ethos.jpg",
+      "mimeType": "image/jpeg",
+      "bytes": 316720,
+      "sha256": "337627390f499b3ae272cec9e2f83c817694a82f42e1aa10a7b26a2c7d679dff",
+      "downloaded": true,
+      "localPath": "assets/public/landing-pages/inner-green-assets/card-ethos.jpg"
+    },
+    {
+      "path": "public/landing-pages/inner-green-assets/lexend-latin.woff2",
+      "url": "https://threeui.com/landing-pages/inner-green-assets/lexend-latin.woff2",
+      "mimeType": "font/woff2",
+      "bytes": 39692,
+      "sha256": "1ec8f6ee2750554b4bc59ff0b507d316a82a7ba37e0e5bebc41d3bd9b9faad46",
+      "downloaded": true,
+      "localPath": "assets/public/landing-pages/inner-green-assets/lexend-latin.woff2"
+    }
+  ],
+  "usage": "<SylvaHero />"
+}

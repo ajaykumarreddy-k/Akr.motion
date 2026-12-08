@@ -1,0 +1,34 @@
+{
+  "id": "topology-field",
+  "label": "Topology Field",
+  "category": "Three.js",
+  "description": "The exact rotating topology graph, connections, and point pulse system from the selected source.",
+  "runtime": "Three.js r128",
+  "importName": "TopologyField",
+  "sourceCommit": "SHA-256 2cf632d75ed5",
+  "origin": "Neuform export",
+  "previewImage": "preview.jpg",
+  "thumbnailUrl": "https://threeui.com/thumbnails/topology-field.jpg",
+  "sourceBundleUrl": "https://threeui.com/source-code/topology-field.json",
+  "variants": [],
+  "freeVariants": [],
+  "files": [
+    {
+      "path": "src/shaders/neuform-isolated/NeuformIsolatedEffects.tsx",
+      "localPath": "code/src/shaders/neuform-isolated/NeuformIsolatedEffects.tsx",
+      "bytes": 93888
+    },
+    {
+      "path": "src/shaders/neuform-isolated/sources/nexus-topology.html",
+      "localPath": "code/src/shaders/neuform-isolated/sources/nexus-topology.html",
+      "bytes": 20023
+    },
+    {
+      "path": "src/shaders/threeui.css",
+      "localPath": "code/src/shaders/threeui.css",
+      "bytes": 40715
+    }
+  ],
+  "assets": [],
+  "usage": "<TopologyField />"
+}

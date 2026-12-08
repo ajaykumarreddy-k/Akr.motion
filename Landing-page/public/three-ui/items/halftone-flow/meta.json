@@ -1,0 +1,34 @@
+{
+  "id": "halftone-flow",
+  "label": "Halftone Flow",
+  "category": "Backgrounds",
+  "description": "The exact red-orange raw-WebGL flow field resolved through its authored six-pixel halftone matrix.",
+  "runtime": "Raw WebGL",
+  "importName": "HalftoneFlow",
+  "sourceCommit": "SHA-256 fa1a015ae407",
+  "origin": "Neuform export",
+  "previewImage": "preview.jpg",
+  "thumbnailUrl": "https://threeui.com/thumbnails/halftone-flow.jpg",
+  "sourceBundleUrl": "https://threeui.com/source-code/halftone-flow.json",
+  "variants": [],
+  "freeVariants": [],
+  "files": [
+    {
+      "path": "src/shaders/neuform-isolated/NeuformCraftEffects.tsx",
+      "localPath": "code/src/shaders/neuform-isolated/NeuformCraftEffects.tsx",
+      "bytes": 10720
+    },
+    {
+      "path": "src/shaders/neuform-isolated/sources/nexus-unified-flow.html",
+      "localPath": "code/src/shaders/neuform-isolated/sources/nexus-unified-flow.html",
+      "bytes": 15094
+    },
+    {
+      "path": "src/shaders/threeui.css",
+      "localPath": "code/src/shaders/threeui.css",
+      "bytes": 40715
+    }
+  ],
+  "assets": [],
+  "usage": "<HalftoneFlow />"
+}

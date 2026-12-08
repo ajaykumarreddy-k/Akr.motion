@@ -1,0 +1,34 @@
+{
+  "id": "condensation",
+  "label": "Condensation",
+  "category": "Backgrounds",
+  "description": "A transparent field of growing condensation bubbles that merge, fall, and resolve into soft water splash rings.",
+  "runtime": "Canvas 2D",
+  "importName": "CondensationBackground",
+  "sourceCommit": "SHA-256 9c831fa0203c",
+  "origin": "Neuform export",
+  "previewImage": "preview.jpg",
+  "thumbnailUrl": "https://threeui.com/thumbnails/condensation.jpg",
+  "sourceBundleUrl": "https://threeui.com/source-code/condensation.json",
+  "variants": [],
+  "freeVariants": [],
+  "files": [
+    {
+      "path": "src/shaders/condensation/CondensationBackground.tsx",
+      "localPath": "code/src/shaders/condensation/CondensationBackground.tsx",
+      "bytes": 1803
+    },
+    {
+      "path": "src/shaders/condensation/condensationRenderer.ts",
+      "localPath": "code/src/shaders/condensation/condensationRenderer.ts",
+      "bytes": 6287
+    },
+    {
+      "path": "src/shaders/threeui.css",
+      "localPath": "code/src/shaders/threeui.css",
+      "bytes": 40715
+    }
+  ],
+  "assets": [],
+  "usage": "<CondensationBackground />"
+}

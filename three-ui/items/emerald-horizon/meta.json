@@ -1,0 +1,34 @@
+{
+  "id": "emerald-horizon",
+  "label": "Emerald Horizon",
+  "category": "Three.js",
+  "description": "A deep emerald shader glow rising from an organic moving horizon.",
+  "runtime": "Three.js r128",
+  "importName": "EmeraldHorizonBackground",
+  "sourceCommit": "SHA-256 66211b279456",
+  "origin": "Neuform export",
+  "previewImage": "preview.jpg",
+  "thumbnailUrl": "https://threeui.com/thumbnails/emerald-horizon.jpg",
+  "sourceBundleUrl": "https://threeui.com/source-code/emerald-horizon.json",
+  "variants": [],
+  "freeVariants": [],
+  "files": [
+    {
+      "path": "src/shaders/emerald-horizon/EmeraldHorizonBackground.tsx",
+      "localPath": "code/src/shaders/emerald-horizon/EmeraldHorizonBackground.tsx",
+      "bytes": 3095
+    },
+    {
+      "path": "src/shaders/emerald-horizon/emeraldHorizonShaders.ts",
+      "localPath": "code/src/shaders/emerald-horizon/emeraldHorizonShaders.ts",
+      "bytes": 1377
+    },
+    {
+      "path": "src/shaders/threeui.css",
+      "localPath": "code/src/shaders/threeui.css",
+      "bytes": 40715
+    }
+  ],
+  "assets": [],
+  "usage": "<EmeraldHorizonBackground />"
+}

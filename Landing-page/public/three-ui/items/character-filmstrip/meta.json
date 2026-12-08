@@ -1,0 +1,34 @@
+{
+  "id": "character-filmstrip",
+  "label": "Character Filmstrip",
+  "category": "UI Elements",
+  "description": "A warm editorial character filmstrip with framed portraits, numbered identity footers, paper grain, and a looping perspective rail.",
+  "runtime": "DOM + CSS",
+  "importName": "CharacterFilmstrip",
+  "sourceCommit": "SHA-256 4c98939e0e2b",
+  "origin": "HTML Pages",
+  "previewImage": "preview.jpg",
+  "thumbnailUrl": "https://threeui.com/thumbnails/character-filmstrip.jpg",
+  "sourceBundleUrl": "https://threeui.com/source-code/character-filmstrip.json",
+  "variants": [],
+  "freeVariants": [],
+  "files": [
+    {
+      "path": "src/shaders/character-carousel/CharacterCarousel.tsx",
+      "localPath": "code/src/shaders/character-carousel/CharacterCarousel.tsx",
+      "bytes": 6289
+    },
+    {
+      "path": "src/shaders/character-carousel/sources/character-filmstrip.html",
+      "localPath": "code/src/shaders/character-carousel/sources/character-filmstrip.html",
+      "bytes": 266063
+    },
+    {
+      "path": "src/shaders/threeui.css",
+      "localPath": "code/src/shaders/threeui.css",
+      "bytes": 40715
+    }
+  ],
+  "assets": [],
+  "usage": "<CharacterFilmstrip />"
+}

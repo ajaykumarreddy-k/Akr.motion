@@ -1,0 +1,34 @@
+{
+  "id": "defense-lines",
+  "label": "Defense Lines",
+  "category": "Backgrounds",
+  "description": "A crimson defense-line canvas field behind a high-contrast hero stage.",
+  "runtime": "Canvas 2D",
+  "importName": "DefenseLines",
+  "sourceCommit": "SHA-256 4418b6ba7f1a",
+  "origin": "Neuform export",
+  "previewImage": "preview.jpg",
+  "thumbnailUrl": "https://threeui.com/thumbnails/defense-lines.jpg",
+  "sourceBundleUrl": "https://threeui.com/source-code/defense-lines.json",
+  "variants": [],
+  "freeVariants": [],
+  "files": [
+    {
+      "path": "src/shaders/neuform-isolated/NeuformBatchEffects.tsx",
+      "localPath": "code/src/shaders/neuform-isolated/NeuformBatchEffects.tsx",
+      "bytes": 41426
+    },
+    {
+      "path": "src/shaders/neuform-isolated/sources/defense-lines.html",
+      "localPath": "code/src/shaders/neuform-isolated/sources/defense-lines.html",
+      "bytes": 14543
+    },
+    {
+      "path": "src/shaders/threeui.css",
+      "localPath": "code/src/shaders/threeui.css",
+      "bytes": 40715
+    }
+  ],
+  "assets": [],
+  "usage": "<DefenseLines />"
+}

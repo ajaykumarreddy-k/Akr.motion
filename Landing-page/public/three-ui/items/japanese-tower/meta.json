@@ -1,0 +1,41 @@
+{
+  "id": "japanese-tower",
+  "label": "Country Towers",
+  "category": "Three.js",
+  "description": "Six country-specific towers assembling above a procedural landscape: Japanese, Chinese, Vietnamese, Thai, Khmer, and Ottoman.",
+  "runtime": "Three.js r149 + Canvas 2D",
+  "importName": "JapaneseTowerLandscape",
+  "sourceCommit": "SHA-256 7810e7163c02",
+  "origin": "MengTo/towers",
+  "previewImage": "preview.jpg",
+  "thumbnailUrl": "https://threeui.com/thumbnails/japanese-tower.jpg",
+  "sourceBundleUrl": "https://threeui.com/source-code/japanese-tower.json",
+  "variants": [
+    "japan",
+    "china",
+    "vietnam",
+    "thailand",
+    "cambodia",
+    "turkey"
+  ],
+  "freeVariants": [],
+  "files": [
+    {
+      "path": "src/shaders/japanese-tower/JapaneseTowerLandscape.tsx",
+      "localPath": "code/src/shaders/japanese-tower/JapaneseTowerLandscape.tsx",
+      "bytes": 1641
+    },
+    {
+      "path": "src/shaders/japanese-tower/Towers.html",
+      "localPath": "code/src/shaders/japanese-tower/Towers.html",
+      "bytes": 2426306
+    },
+    {
+      "path": "src/shaders/threeui.css",
+      "localPath": "code/src/shaders/threeui.css",
+      "bytes": 40715
+    }
+  ],
+  "assets": [],
+  "usage": "<JapaneseTowerLandscape />"
+}

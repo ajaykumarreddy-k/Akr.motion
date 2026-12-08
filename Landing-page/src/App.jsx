@@ -14,6 +14,7 @@ import {
   MoveHorizontal,
   FileCode2,
   Cpu,
+  Box,
 } from 'lucide-react';
 import catalog from './generated/catalog.json';
 import { BrandLogo } from './components/BrandLogo.jsx';
@@ -23,6 +24,12 @@ const StudioModal = lazy(() =>
 );
 const PromptModal = lazy(() =>
   import('./components/PromptModal.jsx').then((m) => ({ default: m.PromptModal }))
+);
+const ThreeUIModal = lazy(() =>
+  import('./components/ThreeUIModal.jsx').then((m) => ({ default: m.ThreeUIModal }))
+);
+const ThreeUIGallery = lazy(() =>
+  import('./components/ThreeUIGallery.jsx').then((m) => ({ default: m.ThreeUIGallery }))
 );
 
 const ICON_THEMES = {
@@ -40,9 +47,14 @@ const ICON_THEMES = {
 export default function App() {
   const [activeStudio, setActiveStudio] = useState(null);
   const [activePrompt, setActivePrompt] = useState(null);
+  const [activeThreeUI, setActiveThreeUI] = useState(null);
+  const [threeuiViewOpen, setThreeuiViewOpen] = useState(false);
+  const [initialThreeuiId, setInitialThreeuiId] = useState('');
   const [searchOpen, setSearchOpen] = useState(false);
   const [query, setQuery] = useState('');
   const [copiedCmd, setCopiedCmd] = useState(false);
+
+  const threeuiCount = catalog.threeuiCount || 0;
 
   useEffect(() => {
     const applyHash = () => {
@@ -55,6 +67,15 @@ export default function App() {
         const id = hash.slice('#prompt/'.length);
         const found = catalog.prompts.find((p) => p.id === id);
         if (found) setActivePrompt(found);
+      } else if (hash === '#three-ui') {
+        setThreeuiViewOpen(true);
+        setInitialThreeuiId('');
+      } else if (hash.startsWith('#three-ui/')) {
+        const id = hash.slice('#three-ui/'.length);
+        setThreeuiViewOpen(true);
+        setInitialThreeuiId(id);
+      } else {
+        setThreeuiViewOpen(false);
       }
     };
     applyHash();
@@ -71,6 +92,7 @@ export default function App() {
         setSearchOpen(false);
         setActiveStudio(null);
         setActivePrompt(null);
+        setActiveThreeUI(null);
         if (window.location.hash) history.replaceState(null, '', window.location.pathname);
       }
     };
@@ -96,6 +118,32 @@ export default function App() {
   const closePrompt = () => {
     setActivePrompt(null);
     history.replaceState(null, '', window.location.pathname);
+  };
+
+  const openThreeUIView = () => {
+    setThreeuiViewOpen(true);
+    window.location.hash = 'three-ui';
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+
+  const closeThreeUIView = () => {
+    setThreeuiViewOpen(false);
+    setActiveThreeUI(null);
+    history.replaceState(null, '', window.location.pathname);
+  };
+
+  const openThreeUI = (t) => {
+    setActiveThreeUI(t);
+    window.location.hash = `three-ui/${t.id}`;
+  };
+
+  const closeThreeUI = () => {
+    setActiveThreeUI(null);
+    if (threeuiViewOpen) {
+      history.replaceState(null, '', `${window.location.pathname}#three-ui`);
+    } else {
+      history.replaceState(null, '', window.location.pathname);
+    }
   };
 
   const copySyncCommand = async () => {
@@ -130,16 +178,16 @@ export default function App() {
     <div className="page-shell">
       <header className="site-header">
         <nav className="header-inner" aria-label="Primary navigation">
-          <a href="#top" className="brand-link">
+          <a href="#top" className="brand-link" onClick={closeThreeUIView}>
             <BrandLogo size={22} />
             <span>{catalog.projectName || 'akr.motion'}</span>
           </a>
 
           <div className="header-actions">
-            <a href="#recrations" className="nav-link">
+            <a href="#recrations" className="nav-link" onClick={() => setThreeuiViewOpen(false)}>
               Recrations
             </a>
-            <a href="#prompt-lib" className="nav-link">
+            <a href="#prompt-lib" className="nav-link" onClick={() => setThreeuiViewOpen(false)}>
               Prompt-Lib
             </a>
             {catalog.rootReadmeUrl && (
@@ -175,6 +223,26 @@ export default function App() {
 
       <main id="top" className="main-wrap">
         <div className="container">
+          {threeuiViewOpen ? (
+            <Suspense
+              fallback={
+                <p style={{ padding: '24px 0', color: 'var(--color-content-secondary)', fontSize: 13 }}>
+                  Loading ThreeUI...
+                </p>
+              }
+            >
+              <ThreeUIGallery
+                catalogUrl={catalog.threeuiCatalogUrl}
+                skillUrl={catalog.threeuiSkillUrl}
+                totalCount={threeuiCount}
+                query={query}
+                initialItemId={initialThreeuiId}
+                onBack={closeThreeUIView}
+                onSelectItem={openThreeUI}
+                onOpenSkill={openPrompt}
+              />
+            </Suspense>
+          ) : (
           <div className="stack-12">
             <header className="hero-header">
               <h1 className="hero-title">Curated motion studios for product films</h1>
@@ -277,6 +345,32 @@ export default function App() {
                 </a>
 
                 <div className="item-list">
+                  {threeuiCount > 0 && (
+                    <button className="item-row" onClick={openThreeUIView}>
+                      <div
+                        className="item-icon"
+                        style={{
+                          background: 'var(--color-content-primary)',
+                          color: '#ffffff',
+                        }}
+                      >
+                        <Box size={18} strokeWidth={1.7} />
+                      </div>
+
+                      <div className="item-body">
+                        <div className="item-top">
+                          <span className="item-name">three-ui</span>
+                          <div className="item-inline-meta">
+                            <span className="meta-item">{threeuiCount} free</span>
+                            <span className="meta-item">reuse-skill-akrmade</span>
+                          </div>
+                        </div>
+                        <p className="item-desc">
+                          Scraped ThreeUI free components with preview images, SKILL.md, usage, code, and one-pin reuse skill.
+                        </p>
+                      </div>
+                    </button>
+                  )}
                   {filteredPrompts.map((prompt) => (
                     <button key={prompt.id} className="item-row" onClick={() => openPrompt(prompt)}>
                       <div
@@ -305,6 +399,7 @@ export default function App() {
               </div>
             </section>
           </div>
+          )}
         </div>
       </main>
 
@@ -355,6 +450,18 @@ export default function App() {
                   <span className="meta-badge">{p.category}</span>
                 </button>
               ))}
+              {threeuiCount > 0 && 'three-ui'.includes(query.trim().toLowerCase()) && (
+                <button
+                  className="item-row"
+                  onClick={() => {
+                    setSearchOpen(false);
+                    openThreeUIView();
+                  }}
+                >
+                  <span className="item-name">three-ui</span>
+                  <span className="meta-badge">{threeuiCount} free</span>
+                </button>
+              )}
               {filteredRecrations.length === 0 && filteredPrompts.length === 0 && (
                 <p style={{ padding: '18px 4px', color: 'var(--color-content-secondary)', fontSize: 13 }}>
                   No matching studios or prompts.
@@ -368,6 +475,7 @@ export default function App() {
       <Suspense fallback={null}>
         {activeStudio && <StudioModal item={activeStudio} onClose={closeStudio} />}
         {activePrompt && <PromptModal prompt={activePrompt} onClose={closePrompt} />}
+        {activeThreeUI && <ThreeUIModal item={activeThreeUI} onClose={closeThreeUI} />}
       </Suspense>
     </div>
   );

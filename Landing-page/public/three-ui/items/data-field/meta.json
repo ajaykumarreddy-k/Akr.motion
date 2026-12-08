@@ -1,0 +1,34 @@
+{
+  "id": "data-field",
+  "label": "Data Field",
+  "category": "Three.js",
+  "description": "The exact global-data Three.js visual isolated from its dashboard frame and text content.",
+  "runtime": "Three.js r128",
+  "importName": "DataField",
+  "sourceCommit": "SHA-256 c03bd8acda07",
+  "origin": "Neuform export",
+  "previewImage": "preview.jpg",
+  "thumbnailUrl": "https://threeui.com/thumbnails/data-field.jpg",
+  "sourceBundleUrl": "https://threeui.com/source-code/data-field.json",
+  "variants": [],
+  "freeVariants": [],
+  "files": [
+    {
+      "path": "src/shaders/neuform-isolated/NeuformIsolatedEffects.tsx",
+      "localPath": "code/src/shaders/neuform-isolated/NeuformIsolatedEffects.tsx",
+      "bytes": 93888
+    },
+    {
+      "path": "src/shaders/neuform-isolated/sources/vertex-9.html",
+      "localPath": "code/src/shaders/neuform-isolated/sources/vertex-9.html",
+      "bytes": 13011
+    },
+    {
+      "path": "src/shaders/threeui.css",
+      "localPath": "code/src/shaders/threeui.css",
+      "bytes": 40715
+    }
+  ],
+  "assets": [],
+  "usage": "<DataField />"
+}

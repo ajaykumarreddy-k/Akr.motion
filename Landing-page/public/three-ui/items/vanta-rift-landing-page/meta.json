@@ -1,0 +1,117 @@
+{
+  "id": "vanta-rift-landing-page",
+  "label": "Vanta Rift",
+  "category": "Landing Pages",
+  "description": "A space expedition landing page with gameplay tabs, world sections and an interactive shuttle panel.",
+  "runtime": "Authored HTML, CSS and JavaScript",
+  "importName": "VantaRiftLandingPage",
+  "sourceCommit": "sha256:3eae5e171983789934d83685d683ba966cc1be11496df7064797792aa1c19036",
+  "origin": "public/landing-pages/vanta-rift.html",
+  "previewImage": "preview.jpg",
+  "thumbnailUrl": "https://threeui.com/thumbnails/vanta-rift-landing-page.jpg",
+  "sourceBundleUrl": "https://threeui.com/source-code/vanta-rift-landing-page.json",
+  "variants": [],
+  "freeVariants": [],
+  "files": [
+    {
+      "path": "src/shaders/aura-weekly-november-2026/VantaRiftLandingPage.tsx",
+      "localPath": "code/src/shaders/aura-weekly-november-2026/VantaRiftLandingPage.tsx",
+      "bytes": 262
+    },
+    {
+      "path": "src/shaders/aura-weekly-november-2026/AuraWeeklyDocument.tsx",
+      "localPath": "code/src/shaders/aura-weekly-november-2026/AuraWeeklyDocument.tsx",
+      "bytes": 652
+    },
+    {
+      "path": "public/landing-pages/aura-2026-11-24/6302af1e3844680f6d24b3e9.css",
+      "localPath": "code/public/landing-pages/aura-2026-11-24/6302af1e3844680f6d24b3e9.css",
+      "bytes": 4737
+    },
+    {
+      "path": "public/landing-pages/vanta-rift.html",
+      "localPath": "code/public/landing-pages/vanta-rift.html",
+      "bytes": 59908
+    },
+    {
+      "path": "src/shaders/threeui.css",
+      "localPath": "code/src/shaders/threeui.css",
+      "bytes": 40715
+    }
+  ],
+  "assets": [
+    {
+      "path": "public/landing-pages/aura-2026-11-24/128218fabc8ee95b5358b2e0.webp",
+      "url": "https://threeui.com/landing-pages/aura-2026-11-24/128218fabc8ee95b5358b2e0.webp",
+      "mimeType": "image/webp",
+      "bytes": 201262,
+      "sha256": "bedc4392153c749d2984a0391606b8465f604e58606fac64ecb55a203ffcde9a",
+      "downloaded": true,
+      "localPath": "assets/public/landing-pages/aura-2026-11-24/128218fabc8ee95b5358b2e0.webp"
+    },
+    {
+      "path": "public/landing-pages/aura-2026-11-24/1c6f4a11b3729910e573c690.svg",
+      "url": "https://threeui.com/landing-pages/aura-2026-11-24/1c6f4a11b3729910e573c690.svg",
+      "mimeType": "image/svg+xml",
+      "bytes": 321,
+      "sha256": "5704a3902dbed6ebfeccf4288aa6ab1ea07ec774f007aeb2da25e442af99f59a",
+      "downloaded": true,
+      "localPath": "assets/public/landing-pages/aura-2026-11-24/1c6f4a11b3729910e573c690.svg"
+    },
+    {
+      "path": "public/landing-pages/aura-2026-11-24/21afe430796bfb11e5afeb34.webp",
+      "url": "https://threeui.com/landing-pages/aura-2026-11-24/21afe430796bfb11e5afeb34.webp",
+      "mimeType": "image/webp",
+      "bytes": 244274,
+      "sha256": "29f82fd586ad983f151d3d69a00415e7bf453b77d764db8cd33a3b7f611f7deb",
+      "downloaded": true,
+      "localPath": "assets/public/landing-pages/aura-2026-11-24/21afe430796bfb11e5afeb34.webp"
+    },
+    {
+      "path": "public/landing-pages/aura-2026-11-24/2528765bbcadd305d0cd25be.webp",
+      "url": "https://threeui.com/landing-pages/aura-2026-11-24/2528765bbcadd305d0cd25be.webp",
+      "mimeType": "image/webp",
+      "bytes": 243626,
+      "sha256": "bc685e0ff03a2d5504988a8dead386efef186ff9b3aed6e88a97fff6d329cbbe",
+      "downloaded": true,
+      "localPath": "assets/public/landing-pages/aura-2026-11-24/2528765bbcadd305d0cd25be.webp"
+    },
+    {
+      "path": "public/landing-pages/aura-2026-11-24/34da5751935dc7fb2515e7c6.webp",
+      "url": "https://threeui.com/landing-pages/aura-2026-11-24/34da5751935dc7fb2515e7c6.webp",
+      "mimeType": "image/webp",
+      "bytes": 351496,
+      "sha256": "06bf5ddbf499a1fa6f0dc28acbcb4894628b6ce70c1834dabbb87a1b21f63ecc",
+      "downloaded": true,
+      "localPath": "assets/public/landing-pages/aura-2026-11-24/34da5751935dc7fb2515e7c6.webp"
+    },
+    {
+      "path": "public/landing-pages/aura-2026-11-24/37274f1acabbcd9949b678d0.png",
+      "url": "https://threeui.com/landing-pages/aura-2026-11-24/37274f1acabbcd9949b678d0.png",
+      "mimeType": "image/png",
+      "bytes": 2300951,
+      "sha256": "708a4d6fc47057ca260df89bfc0eac900063daf3ef05ccbd4dd329058c74e7e7",
+      "downloaded": true,
+      "localPath": "assets/public/landing-pages/aura-2026-11-24/37274f1acabbcd9949b678d0.png"
+    },
+    {
+      "path": "public/landing-pages/aura-2026-11-24/916db4b2fdb4de4190ba6e3f.webp",
+      "url": "https://threeui.com/landing-pages/aura-2026-11-24/916db4b2fdb4de4190ba6e3f.webp",
+      "mimeType": "image/webp",
+      "bytes": 341268,
+      "sha256": "51f70e6ded543c161f80d56c2bdc356978fa1585601eb7dc9d041e7d5134125c",
+      "downloaded": true,
+      "localPath": "assets/public/landing-pages/aura-2026-11-24/916db4b2fdb4de4190ba6e3f.webp"
+    },
+    {
+      "path": "public/landing-pages/aura-2026-11-24/9c36d5cecb7ba675679b0613.webp",
+      "url": "https://threeui.com/landing-pages/aura-2026-11-24/9c36d5cecb7ba675679b0613.webp",
+      "mimeType": "image/webp",
+      "bytes": 287496,
+      "sha256": "7089123a9cddfda17524d890b15fe7e2bd7cd76cdd1715f4ac6a480871657393",
+      "downloaded": true,
+      "localPath": "assets/public/landing-pages/aura-2026-11-24/9c36d5cecb7ba675679b0613.webp"
+    }
+  ],
+  "usage": "<VantaRiftLandingPage />"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "temple-night",
+  "label": "Temple Night",
+  "category": "Three.js",
+  "description": "One procedural world engine pointed at four places: Kage\u00e2\u0080\u0099s Kyoto mountain temple after dark, Yosemite Valley under alpenglow, a Presidio park above the Golden Gate, and Lake Louise at dusk \u00e2\u0080\u0094 same rig, same foreground plates, same bloom pipeline.",
+  "runtime": "Three.js r149",
+  "importName": "TempleNightScene",
+  "sourceCommit": "4399487d2fb42bce39c7b032fbbb50d230bf4f0b",
+  "origin": "HTML Pages",
+  "previewImage": "preview.jpg",
+  "thumbnailUrl": "https://threeui.com/thumbnails/temple-night.jpg",
+  "sourceBundleUrl": "https://threeui.com/source-code/temple-night.json",
+  "variants": [
+    "temple-night",
+    "yosemite-sunset",
+    "presidio-sunset",
+    "lake-louise"
+  ],
+  "freeVariants": [
+    "temple-night"
+  ],
+  "files": [
+    {
+      "path": "src/shaders/temple-night/TempleNightScene.tsx",
+      "localPath": "code/src/shaders/temple-night/TempleNightScene.tsx",
+      "bytes": 5511
+    },
+    {
+      "path": "src/shaders/temple-night/templeNightRenderer.js",
+      "localPath": "code/src/shaders/temple-night/templeNightRenderer.js",
+      "bytes": 124050
+    },
+    {
+      "path": "src/shaders/threeui.css",
+      "localPath": "code/src/shaders/threeui.css",
+      "bytes": 40715
+    }
+  ],
+  "assets": [],
+  "usage": "<TempleNightScene />"
+}

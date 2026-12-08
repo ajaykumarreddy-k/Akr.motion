@@ -1,0 +1,34 @@
+{
+  "id": "gradient-cta",
+  "label": "Gradient CTA",
+  "category": "Buttons",
+  "description": "A sunlit amber pill CTA with inset highlights, deep elevation, and a rising hover sheen.",
+  "runtime": "DOM + CSS",
+  "importName": "GradientCta",
+  "sourceCommit": "SHA-256 ccd6aec8c419",
+  "origin": "Owner-selected HTML",
+  "previewImage": "preview.jpg",
+  "thumbnailUrl": "https://threeui.com/thumbnails/gradient-cta.jpg",
+  "sourceBundleUrl": "https://threeui.com/source-code/gradient-cta.json",
+  "variants": [],
+  "freeVariants": [],
+  "files": [
+    {
+      "path": "src/shaders/neuform-isolated/NeuformIsolatedEffects.tsx",
+      "localPath": "code/src/shaders/neuform-isolated/NeuformIsolatedEffects.tsx",
+      "bytes": 93888
+    },
+    {
+      "path": "src/shaders/neuform-isolated/sources/gradient-cta.html",
+      "localPath": "code/src/shaders/neuform-isolated/sources/gradient-cta.html",
+      "bytes": 5356
+    },
+    {
+      "path": "src/shaders/threeui.css",
+      "localPath": "code/src/shaders/threeui.css",
+      "bytes": 40715
+    }
+  ],
+  "assets": [],
+  "usage": "<GradientCta />"
+}

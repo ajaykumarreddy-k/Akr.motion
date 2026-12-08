@@ -1,0 +1,34 @@
+{
+  "id": "ignition-button",
+  "label": "Ignition Button",
+  "category": "Buttons",
+  "description": "The exact raw-WebGL ambient field and tactile ignition button, without the surrounding terminal page.",
+  "runtime": "Raw WebGL + CSS",
+  "importName": "IgnitionButton",
+  "sourceCommit": "SHA-256 dd2a59a9f93f",
+  "origin": "Neuform export",
+  "previewImage": "preview.jpg",
+  "thumbnailUrl": "https://threeui.com/thumbnails/ignition-button.jpg",
+  "sourceBundleUrl": "https://threeui.com/source-code/ignition-button.json",
+  "variants": [],
+  "freeVariants": [],
+  "files": [
+    {
+      "path": "src/shaders/neuform-isolated/NeuformIsolatedEffects.tsx",
+      "localPath": "code/src/shaders/neuform-isolated/NeuformIsolatedEffects.tsx",
+      "bytes": 93888
+    },
+    {
+      "path": "src/shaders/neuform-isolated/sources/ignition-terminal.html",
+      "localPath": "code/src/shaders/neuform-isolated/sources/ignition-terminal.html",
+      "bytes": 12813
+    },
+    {
+      "path": "src/shaders/threeui.css",
+      "localPath": "code/src/shaders/threeui.css",
+      "bytes": 40715
+    }
+  ],
+  "assets": [],
+  "usage": "<IgnitionButton />"
+}

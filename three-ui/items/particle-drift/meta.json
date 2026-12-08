@@ -1,0 +1,34 @@
+{
+  "id": "particle-drift",
+  "label": "Particle Drift",
+  "category": "Backgrounds",
+  "description": "A soft particle drift field lifted from a compute-network hero stage.",
+  "runtime": "Canvas 2D",
+  "importName": "ParticleDrift",
+  "sourceCommit": "SHA-256 7fad6cc8c54c",
+  "origin": "Neuform export",
+  "previewImage": "preview.jpg",
+  "thumbnailUrl": "https://threeui.com/thumbnails/particle-drift.jpg",
+  "sourceBundleUrl": "https://threeui.com/source-code/particle-drift.json",
+  "variants": [],
+  "freeVariants": [],
+  "files": [
+    {
+      "path": "src/shaders/neuform-isolated/NeuformBatchEffects.tsx",
+      "localPath": "code/src/shaders/neuform-isolated/NeuformBatchEffects.tsx",
+      "bytes": 41426
+    },
+    {
+      "path": "src/shaders/neuform-isolated/sources/particle-drift.html",
+      "localPath": "code/src/shaders/neuform-isolated/sources/particle-drift.html",
+      "bytes": 14811
+    },
+    {
+      "path": "src/shaders/threeui.css",
+      "localPath": "code/src/shaders/threeui.css",
+      "bytes": 40715
+    }
+  ],
+  "assets": [],
+  "usage": "<ParticleDrift />"
+}

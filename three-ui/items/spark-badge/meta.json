@@ -1,0 +1,39 @@
+{
+  "id": "spark-badge",
+  "label": "Spark Badge",
+  "category": "Backgrounds",
+  "description": "A luminous credential badge held together by curl-noise embers, carved typography, rain occlusion, waterline sparks, and an adaptive particle field.",
+  "runtime": "Canvas 2D",
+  "importName": "SparkBadge",
+  "sourceCommit": "SHA-256 a8eefdee0d87",
+  "origin": "HTML Pages",
+  "previewImage": "preview.jpg",
+  "thumbnailUrl": "https://threeui.com/thumbnails/spark-badge.jpg",
+  "sourceBundleUrl": "https://threeui.com/source-code/spark-badge.json",
+  "variants": [
+    "badge",
+    "browser",
+    "iphone",
+    "studio-display"
+  ],
+  "freeVariants": [],
+  "files": [
+    {
+      "path": "src/shaders/spark-badge/SparkBadge.tsx",
+      "localPath": "code/src/shaders/spark-badge/SparkBadge.tsx",
+      "bytes": 3960
+    },
+    {
+      "path": "src/shaders/spark-badge/spark-badge.html",
+      "localPath": "code/src/shaders/spark-badge/spark-badge.html",
+      "bytes": 38119
+    },
+    {
+      "path": "src/shaders/threeui.css",
+      "localPath": "code/src/shaders/threeui.css",
+      "bytes": 40715
+    }
+  ],
+  "assets": [],
+  "usage": "<SparkBadge />"
+}

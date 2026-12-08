@@ -1,0 +1,54 @@
+{
+  "id": "bookshelf",
+  "label": "Bookshelf",
+  "category": "Three.js",
+  "description": "The exact seven-volume Bookshelf collection with its authored room, carousel shelf, individual cover artwork, foil, pages, inspection, opening, and page-turn system.",
+  "runtime": "Three.js r165",
+  "importName": "BookshelfScene",
+  "sourceCommit": "6ef16625e670b0285bb689bdebffc1d728c6deb1",
+  "origin": "The Bookshelf",
+  "previewImage": "preview.jpg",
+  "thumbnailUrl": "https://threeui.com/thumbnails/bookshelf.jpg",
+  "sourceBundleUrl": "https://threeui.com/source-code/bookshelf.json",
+  "variants": [],
+  "freeVariants": [],
+  "files": [
+    {
+      "path": "src/shaders/bookshelf/BookshelfScene.tsx",
+      "localPath": "code/src/shaders/bookshelf/BookshelfScene.tsx",
+      "bytes": 3645
+    },
+    {
+      "path": "src/shaders/bookshelf/bookshelfRenderer.js",
+      "localPath": "code/src/shaders/bookshelf/bookshelfRenderer.js",
+      "bytes": 863153
+    },
+    {
+      "path": "src/shaders/bookshelf/three165/OrbitControls.js",
+      "localPath": "code/src/shaders/bookshelf/three165/OrbitControls.js",
+      "bytes": 32586
+    },
+    {
+      "path": "src/shaders/bookshelf/three165/RoomEnvironment.js",
+      "localPath": "code/src/shaders/bookshelf/three165/RoomEnvironment.js",
+      "bytes": 3965
+    },
+    {
+      "path": "src/shaders/bookshelf/three165/RoundedBoxGeometry.js",
+      "localPath": "code/src/shaders/bookshelf/three165/RoundedBoxGeometry.js",
+      "bytes": 4983
+    },
+    {
+      "path": "src/shaders/bookshelf/three165/RectAreaLightUniformsLib.js",
+      "localPath": "code/src/shaders/bookshelf/three165/RectAreaLightUniformsLib.js",
+      "bytes": 314232
+    },
+    {
+      "path": "src/shaders/threeui.css",
+      "localPath": "code/src/shaders/threeui.css",
+      "bytes": 40715
+    }
+  ],
+  "assets": [],
+  "usage": "<BookshelfScene />"
+}

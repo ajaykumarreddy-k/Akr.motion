@@ -1,0 +1,34 @@
+{
+  "id": "stream-convergence",
+  "label": "Stream Convergence",
+  "category": "Backgrounds",
+  "description": "Three chromatically separated violet wavefronts crossing a rotated fluid field with the exact authored vignette.",
+  "runtime": "Raw WebGL",
+  "importName": "StreamConvergenceBackground",
+  "sourceCommit": "SHA-256 f56c9d3d680d",
+  "origin": "Neuform export",
+  "previewImage": "preview.jpg",
+  "thumbnailUrl": "https://threeui.com/thumbnails/stream-convergence.jpg",
+  "sourceBundleUrl": "https://threeui.com/source-code/stream-convergence.json",
+  "variants": [],
+  "freeVariants": [],
+  "files": [
+    {
+      "path": "src/shaders/stream-convergence/StreamConvergenceBackground.tsx",
+      "localPath": "code/src/shaders/stream-convergence/StreamConvergenceBackground.tsx",
+      "bytes": 4190
+    },
+    {
+      "path": "src/shaders/stream-convergence/streamConvergenceShaders.ts",
+      "localPath": "code/src/shaders/stream-convergence/streamConvergenceShaders.ts",
+      "bytes": 2078
+    },
+    {
+      "path": "src/shaders/threeui.css",
+      "localPath": "code/src/shaders/threeui.css",
+      "bytes": 40715
+    }
+  ],
+  "assets": [],
+  "usage": "<StreamConvergenceBackground />"
+}

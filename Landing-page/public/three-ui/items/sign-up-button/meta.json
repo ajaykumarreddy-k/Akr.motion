@@ -1,0 +1,34 @@
+{
+  "id": "sign-up-button",
+  "label": "Sign Up Button",
+  "category": "Buttons",
+  "description": "A sculpted dark sign-up button with a glass potion orb, rising green bubbles, an opening envelope, a spinning ring, and fading procedural fingerprint marks after each press.",
+  "runtime": "DOM/CSS + Canvas 2D",
+  "importName": "SignUpButton",
+  "sourceCommit": "SHA-256 976fe58bea0d",
+  "origin": "Owner-supplied sign-up-button.html",
+  "previewImage": "preview.jpg",
+  "thumbnailUrl": "https://threeui.com/thumbnails/sign-up-button.jpg",
+  "sourceBundleUrl": "https://threeui.com/source-code/sign-up-button.json",
+  "variants": [],
+  "freeVariants": [],
+  "files": [
+    {
+      "path": "src/shaders/sign-up-button/SignUpButton.tsx",
+      "localPath": "code/src/shaders/sign-up-button/SignUpButton.tsx",
+      "bytes": 2381
+    },
+    {
+      "path": "src/shaders/sign-up-button/sources/sign-up-button.html",
+      "localPath": "code/src/shaders/sign-up-button/sources/sign-up-button.html",
+      "bytes": 25926
+    },
+    {
+      "path": "src/shaders/threeui.css",
+      "localPath": "code/src/shaders/threeui.css",
+      "bytes": 40715
+    }
+  ],
+  "assets": [],
+  "usage": "<SignUpButton />"
+}

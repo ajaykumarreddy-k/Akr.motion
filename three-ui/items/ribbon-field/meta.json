@@ -1,0 +1,34 @@
+{
+  "id": "ribbon-field",
+  "label": "Ribbon Field",
+  "category": "Backgrounds",
+  "description": "An exact cyan, indigo, and purple WebGL ribbon field resolved through an animated seven-pixel dot matrix.",
+  "runtime": "Raw WebGL",
+  "importName": "RibbonFieldBackground",
+  "sourceCommit": "SHA-256 1367c970ac4a",
+  "origin": "Neuform export",
+  "previewImage": "preview.jpg",
+  "thumbnailUrl": "https://threeui.com/thumbnails/ribbon-field.jpg",
+  "sourceBundleUrl": "https://threeui.com/source-code/ribbon-field.json",
+  "variants": [],
+  "freeVariants": [],
+  "files": [
+    {
+      "path": "src/shaders/ribbon-field/RibbonFieldBackground.tsx",
+      "localPath": "code/src/shaders/ribbon-field/RibbonFieldBackground.tsx",
+      "bytes": 4717
+    },
+    {
+      "path": "src/shaders/ribbon-field/ribbonFieldShaders.ts",
+      "localPath": "code/src/shaders/ribbon-field/ribbonFieldShaders.ts",
+      "bytes": 2907
+    },
+    {
+      "path": "src/shaders/threeui.css",
+      "localPath": "code/src/shaders/threeui.css",
+      "bytes": 40715
+    }
+  ],
+  "assets": [],
+  "usage": "<RibbonFieldBackground />"
+}

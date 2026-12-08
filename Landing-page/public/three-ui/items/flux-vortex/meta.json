@@ -1,0 +1,34 @@
+{
+  "id": "flux-vortex",
+  "label": "Flux Vortex",
+  "category": "Three.js",
+  "description": "A blooming Three.js particle vortex with spiral filaments and post-process glow.",
+  "runtime": "Three.js r160",
+  "importName": "FluxVortex",
+  "sourceCommit": "SHA-256 ec02a0cfd079",
+  "origin": "Neuform export",
+  "previewImage": "preview.jpg",
+  "thumbnailUrl": "https://threeui.com/thumbnails/flux-vortex.jpg",
+  "sourceBundleUrl": "https://threeui.com/source-code/flux-vortex.json",
+  "variants": [],
+  "freeVariants": [],
+  "files": [
+    {
+      "path": "src/shaders/neuform-isolated/NeuformBatchEffects.tsx",
+      "localPath": "code/src/shaders/neuform-isolated/NeuformBatchEffects.tsx",
+      "bytes": 41426
+    },
+    {
+      "path": "src/shaders/neuform-isolated/sources/flux-vortex.html",
+      "localPath": "code/src/shaders/neuform-isolated/sources/flux-vortex.html",
+      "bytes": 21560
+    },
+    {
+      "path": "src/shaders/threeui.css",
+      "localPath": "code/src/shaders/threeui.css",
+      "bytes": 40715
+    }
+  ],
+  "assets": [],
+  "usage": "<FluxVortex />"
+}

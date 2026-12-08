@@ -1,0 +1,53 @@
+{
+  "id": "globe-study",
+  "label": "Text Path Studies",
+  "category": "Text Animation",
+  "description": "Six interactive Canvas 2D typography studies spanning a globe, flowing outlines, morphing glyphs, cloth physics, ripples, and a particle sphere.",
+  "runtime": "Canvas 2D",
+  "importName": "TextPathStudies",
+  "sourceCommit": "SHA-256 2e21ae3b77c3 + e5d01ff0fc47",
+  "origin": "Text on a Path collection",
+  "previewImage": "preview.jpg",
+  "thumbnailUrl": "https://threeui.com/thumbnails/globe-study.jpg",
+  "sourceBundleUrl": "https://threeui.com/source-code/globe-study.json",
+  "variants": [
+    "globe-study",
+    "outline-typeflow",
+    "morphing-glyph-cloud",
+    "cloth-study",
+    "ripple-study",
+    "ball-study"
+  ],
+  "freeVariants": [
+    "globe-study",
+    "outline-typeflow",
+    "morphing-glyph-cloud",
+    "cloth-study",
+    "ripple-study",
+    "ball-study"
+  ],
+  "files": [
+    {
+      "path": "src/shaders/text-path-studies/TextPathStudies.tsx",
+      "localPath": "code/src/shaders/text-path-studies/TextPathStudies.tsx",
+      "bytes": 10892
+    },
+    {
+      "path": "src/shaders/text-path-studies/sources/text-on-a-path-ii.html",
+      "localPath": "code/src/shaders/text-path-studies/sources/text-on-a-path-ii.html",
+      "bytes": 62883
+    },
+    {
+      "path": "src/shaders/text-path-studies/sources/text-on-a-path.html",
+      "localPath": "code/src/shaders/text-path-studies/sources/text-on-a-path.html",
+      "bytes": 15502
+    },
+    {
+      "path": "src/shaders/threeui.css",
+      "localPath": "code/src/shaders/threeui.css",
+      "bytes": 40715
+    }
+  ],
+  "assets": [],
+  "usage": "<TextPathStudies />"
+}

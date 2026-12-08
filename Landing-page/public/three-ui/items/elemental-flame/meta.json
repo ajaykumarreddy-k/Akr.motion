@@ -1,0 +1,34 @@
+{
+  "id": "elemental-flame",
+  "label": "Fire Element",
+  "category": "Backgrounds",
+  "description": "Noise-driven flame ribbons and rising embers lick upward from the Claude mark edge.",
+  "runtime": "Raw WebGL2",
+  "importName": "ElementsBackground",
+  "sourceCommit": "SHA-256 7a6871fe99fa",
+  "origin": "Elemental Marks",
+  "previewImage": "preview.jpg",
+  "thumbnailUrl": "https://threeui.com/thumbnails/elemental-flame.jpg",
+  "sourceBundleUrl": "https://threeui.com/source-code/elemental-flame.json",
+  "variants": [],
+  "freeVariants": [],
+  "files": [
+    {
+      "path": "src/shaders/elements/ElementsBackground.tsx",
+      "localPath": "code/src/shaders/elements/ElementsBackground.tsx",
+      "bytes": 13838
+    },
+    {
+      "path": "src/shaders/elements/sources/elemental-marks.html",
+      "localPath": "code/src/shaders/elements/sources/elemental-marks.html",
+      "bytes": 34581
+    },
+    {
+      "path": "src/shaders/threeui.css",
+      "localPath": "code/src/shaders/threeui.css",
+      "bytes": 40715
+    }
+  ],
+  "assets": [],
+  "usage": "<ElementsBackground />"
+}

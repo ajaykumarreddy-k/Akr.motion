@@ -1,0 +1,39 @@
+{
+  "id": "complete-shelf-landing-page",
+  "label": "Complete Shelf",
+  "category": "Hero",
+  "description": "The complete Working Volumes bookshelf page with all seven tools, its responsive editorial interface, and authored Three.js presentation.",
+  "runtime": "Full HTML + DOM/CSS + Three.js r165",
+  "importName": "CompleteShelfLandingPage",
+  "sourceCommit": "SHA-256 606f200fed86",
+  "origin": "Owner-supplied HTML Pages source",
+  "previewImage": "preview.jpg",
+  "thumbnailUrl": "https://threeui.com/thumbnails/complete-shelf-landing-page.jpg",
+  "sourceBundleUrl": "https://threeui.com/source-code/complete-shelf-landing-page.json",
+  "variants": [],
+  "freeVariants": [],
+  "files": [
+    {
+      "path": "src/shaders/landing-pages/LandingPages.tsx",
+      "localPath": "code/src/shaders/landing-pages/LandingPages.tsx",
+      "bytes": 40525
+    },
+    {
+      "path": "src/shaders/landing-pages/LandingPageFrame.tsx",
+      "localPath": "code/src/shaders/landing-pages/LandingPageFrame.tsx",
+      "bytes": 6756
+    },
+    {
+      "path": "public/landing-pages/complete-shelf-v2.html",
+      "localPath": "code/public/landing-pages/complete-shelf-v2.html",
+      "bytes": 0
+    },
+    {
+      "path": "src/shaders/threeui.css",
+      "localPath": "code/src/shaders/threeui.css",
+      "bytes": 40715
+    }
+  ],
+  "assets": [],
+  "usage": "<CompleteShelfLandingPage />"
+}

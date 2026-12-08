@@ -1,0 +1,34 @@
+{
+  "id": "glass-ai-button",
+  "label": "Glass AI Button",
+  "category": "Buttons",
+  "description": "A translucent glass AI button with a deep-blue galaxy orb, luminous GPT 6 Sol lettering, a traced brain icon, and a particle burst on activation.",
+  "runtime": "Embedded Three.js r170 + custom GLSL + DOM/CSS",
+  "importName": "GlassAiButton",
+  "sourceCommit": "SHA-256 a484571de316",
+  "origin": "Owner-supplied glass-ai-button.html",
+  "previewImage": "preview.jpg",
+  "thumbnailUrl": "https://threeui.com/thumbnails/glass-ai-button.jpg",
+  "sourceBundleUrl": "https://threeui.com/source-code/glass-ai-button.json",
+  "variants": [],
+  "freeVariants": [],
+  "files": [
+    {
+      "path": "src/shaders/glass-ai-button/GlassAiButton.tsx",
+      "localPath": "code/src/shaders/glass-ai-button/GlassAiButton.tsx",
+      "bytes": 2455
+    },
+    {
+      "path": "src/shaders/glass-ai-button/sources/glass-ai-button.html",
+      "localPath": "code/src/shaders/glass-ai-button/sources/glass-ai-button.html",
+      "bytes": 739766
+    },
+    {
+      "path": "src/shaders/threeui.css",
+      "localPath": "code/src/shaders/threeui.css",
+      "bytes": 40715
+    }
+  ],
+  "assets": [],
+  "usage": "<GlassAiButton />"
+}

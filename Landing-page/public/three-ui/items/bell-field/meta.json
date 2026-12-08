@@ -1,0 +1,34 @@
+{
+  "id": "bell-field",
+  "label": "Bell Field",
+  "category": "Backgrounds",
+  "description": "A Chladni-inspired bell-mode field with authored nodal metal patterns, automatic strike rings, pointer drift, and rising foundry embers.",
+  "runtime": "Raw WebGL + Canvas 2D",
+  "importName": "BellFieldBackground",
+  "sourceCommit": "SHA-256 b56d6a6a51f2",
+  "origin": "Neuform export",
+  "previewImage": "preview.jpg",
+  "thumbnailUrl": "https://threeui.com/thumbnails/bell-field.jpg",
+  "sourceBundleUrl": "https://threeui.com/source-code/bell-field.json",
+  "variants": [],
+  "freeVariants": [],
+  "files": [
+    {
+      "path": "src/shaders/bell-field/BellFieldBackground.tsx",
+      "localPath": "code/src/shaders/bell-field/BellFieldBackground.tsx",
+      "bytes": 7085
+    },
+    {
+      "path": "src/shaders/bell-field/bellFieldShaders.ts",
+      "localPath": "code/src/shaders/bell-field/bellFieldShaders.ts",
+      "bytes": 3230
+    },
+    {
+      "path": "src/shaders/threeui.css",
+      "localPath": "code/src/shaders/threeui.css",
+      "bytes": 40715
+    }
+  ],
+  "assets": [],
+  "usage": "<BellFieldBackground />"
+}

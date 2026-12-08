@@ -1,0 +1,54 @@
+{
+  "id": "section-sublevel-studio-footers",
+  "label": "sublevel.studio \u00e2\u0080\u0094 Footers",
+  "category": "Sections",
+  "description": "sublevel.studio \u00e2\u0080\u0094 Footers. Responsive design extracted from the complete sublevel.studio page.",
+  "runtime": "WebGL + Canvas 2D + DOM",
+  "importName": "SectionSublevelStudioFooters",
+  "sourceCommit": "sha256:91db5c1bb779687990b01f226a02d7fe7cf7954a40ba8053c4d6b7abf82232e3",
+  "origin": "public/landing-pages/sublevel-studio.html",
+  "previewImage": "preview.jpg",
+  "thumbnailUrl": "https://threeui.com/thumbnails/section-sublevel-studio-footers.jpg",
+  "sourceBundleUrl": "https://threeui.com/source-code/section-sublevel-studio-footers.json",
+  "variants": [],
+  "freeVariants": [],
+  "files": [
+    {
+      "path": "src/shaders/landing-sections/SectionSublevelStudioFooters.tsx",
+      "localPath": "code/src/shaders/landing-sections/SectionSublevelStudioFooters.tsx",
+      "bytes": 285
+    },
+    {
+      "path": "src/shaders/landing-sections/ExtractedSection.tsx",
+      "localPath": "code/src/shaders/landing-sections/ExtractedSection.tsx",
+      "bytes": 2207
+    },
+    {
+      "path": "public/sections/section-sublevel-studio-footers.html",
+      "localPath": "code/public/sections/section-sublevel-studio-footers.html",
+      "bytes": 59102
+    },
+    {
+      "path": "public/sections/runtime.js",
+      "localPath": "code/public/sections/runtime.js",
+      "bytes": 5999
+    },
+    {
+      "path": "src/shaders/threeui.css",
+      "localPath": "code/src/shaders/threeui.css",
+      "bytes": 40715
+    }
+  ],
+  "assets": [
+    {
+      "path": "public/sections/assets/1fe75789047c272ee601be9a.png",
+      "url": "https://threeui.com/sections/assets/1fe75789047c272ee601be9a.png",
+      "mimeType": "image/png",
+      "bytes": 19735,
+      "sha256": "1fe75789047c272ee601be9acddc5e437ce32494091cf064cd75f2e85ad9b829",
+      "downloaded": true,
+      "localPath": "assets/public/sections/assets/1fe75789047c272ee601be9a.png"
+    }
+  ],
+  "usage": "<SectionSublevelStudioFooters section=\"section-sublevel-studio-footers\" />"
+}

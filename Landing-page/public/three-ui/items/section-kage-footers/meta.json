@@ -1,0 +1,122 @@
+{
+  "id": "section-kage-footers",
+  "label": "Kage \u00e2\u0080\u0094 Footers",
+  "category": "Sections",
+  "description": "Kage \u00e2\u0080\u0094 Footers. Responsive design extracted from the complete Kage page.",
+  "runtime": "Three.js + DOM + CSS",
+  "importName": "SectionKageFooters",
+  "sourceCommit": "sha256:c8e06b90397ac246baf0ab6f32f5f6b570acc6fe03c7009f711b579fb72d9f49",
+  "origin": "public/landing-pages/kage.html",
+  "previewImage": "preview.jpg",
+  "thumbnailUrl": "https://threeui.com/thumbnails/section-kage-footers.jpg",
+  "sourceBundleUrl": "https://threeui.com/source-code/section-kage-footers.json",
+  "variants": [],
+  "freeVariants": [],
+  "files": [
+    {
+      "path": "src/shaders/landing-sections/SectionKageFooters.tsx",
+      "localPath": "code/src/shaders/landing-sections/SectionKageFooters.tsx",
+      "bytes": 253
+    },
+    {
+      "path": "src/shaders/landing-sections/ExtractedSection.tsx",
+      "localPath": "code/src/shaders/landing-sections/ExtractedSection.tsx",
+      "bytes": 2207
+    },
+    {
+      "path": "public/sections/section-kage-footers.html",
+      "localPath": "code/public/sections/section-kage-footers.html",
+      "bytes": 115252
+    },
+    {
+      "path": "public/landing-pages/secret-pathways-assets/three.min.js",
+      "localPath": "code/public/landing-pages/secret-pathways-assets/three.min.js",
+      "bytes": 608081
+    },
+    {
+      "path": "public/sections/runtime.js",
+      "localPath": "code/public/sections/runtime.js",
+      "bytes": 5999
+    },
+    {
+      "path": "src/shaders/threeui.css",
+      "localPath": "code/src/shaders/threeui.css",
+      "bytes": 40715
+    }
+  ],
+  "assets": [
+    {
+      "path": "public/landing-pages/secret-pathways-assets/foreground/png/basalt-stones.webp",
+      "url": "https://threeui.com/landing-pages/secret-pathways-assets/foreground/png/basalt-stones.webp",
+      "mimeType": "image/webp",
+      "bytes": 167866,
+      "sha256": "150f1c87e181d651c318168c271bb65c9c8abac6dea6f2421fdd081c5b740471",
+      "downloaded": true,
+      "localPath": "assets/public/landing-pages/secret-pathways-assets/foreground/png/basalt-stones.webp"
+    },
+    {
+      "path": "public/landing-pages/secret-pathways-assets/foreground/png/garden-bush.webp",
+      "url": "https://threeui.com/landing-pages/secret-pathways-assets/foreground/png/garden-bush.webp",
+      "mimeType": "image/webp",
+      "bytes": 286406,
+      "sha256": "707e2516ebc0108041fe0ddc26d8bff0a69dc9700641f837765018b64e9ff15e",
+      "downloaded": true,
+      "localPath": "assets/public/landing-pages/secret-pathways-assets/foreground/png/garden-bush.webp"
+    },
+    {
+      "path": "public/landing-pages/secret-pathways-assets/foreground/png/tall-grass.webp",
+      "url": "https://threeui.com/landing-pages/secret-pathways-assets/foreground/png/tall-grass.webp",
+      "mimeType": "image/webp",
+      "bytes": 351644,
+      "sha256": "8db0b5fbd160a7225391a6283a99681e346e205f24191031657285ef85ef12d2",
+      "downloaded": true,
+      "localPath": "assets/public/landing-pages/secret-pathways-assets/foreground/png/tall-grass.webp"
+    },
+    {
+      "path": "public/sections/assets/21150b504f3aa78ba6dd04a6.woff2",
+      "url": "https://threeui.com/sections/assets/21150b504f3aa78ba6dd04a6.woff2",
+      "mimeType": "font/woff2",
+      "bytes": 14668,
+      "sha256": "21150b504f3aa78ba6dd04a6d11dd938fdc7c354f7e93ee2312fa18046d3aabd",
+      "downloaded": true,
+      "localPath": "assets/public/sections/assets/21150b504f3aa78ba6dd04a6.woff2"
+    },
+    {
+      "path": "public/sections/assets/256fa8037be67fd4a857a660.woff2",
+      "url": "https://threeui.com/sections/assets/256fa8037be67fd4a857a660.woff2",
+      "mimeType": "font/woff2",
+      "bytes": 14448,
+      "sha256": "256fa8037be67fd4a857a660c328a09e4696a0fb5de166f1357534a81f738556",
+      "downloaded": true,
+      "localPath": "assets/public/sections/assets/256fa8037be67fd4a857a660.woff2"
+    },
+    {
+      "path": "public/sections/assets/919f3ce938b0deabdf894554.woff2",
+      "url": "https://threeui.com/sections/assets/919f3ce938b0deabdf894554.woff2",
+      "mimeType": "font/woff2",
+      "bytes": 12644,
+      "sha256": "919f3ce938b0deabdf894554f466747c789806daddc1e3ab2a01d4cff4464382",
+      "downloaded": true,
+      "localPath": "assets/public/sections/assets/919f3ce938b0deabdf894554.woff2"
+    },
+    {
+      "path": "public/sections/assets/98e3406af6c57c1b730a1f04.woff2",
+      "url": "https://threeui.com/sections/assets/98e3406af6c57c1b730a1f04.woff2",
+      "mimeType": "font/woff2",
+      "bytes": 14760,
+      "sha256": "98e3406af6c57c1b730a1f043cf087689fb16d2dc0bc37feb7d5f1860f55d01e",
+      "downloaded": true,
+      "localPath": "assets/public/sections/assets/98e3406af6c57c1b730a1f04.woff2"
+    },
+    {
+      "path": "public/sections/assets/cbc780c47e7975372debee1c.woff2",
+      "url": "https://threeui.com/sections/assets/cbc780c47e7975372debee1c.woff2",
+      "mimeType": "font/woff2",
+      "bytes": 14032,
+      "sha256": "cbc780c47e7975372debee1cad74f54bc38a3d366840a74b0af33bdd9ce5e8cf",
+      "downloaded": true,
+      "localPath": "assets/public/sections/assets/cbc780c47e7975372debee1c.woff2"
+    }
+  ],
+  "usage": "<SectionKageFooters section=\"section-kage-footers\" />"
+}

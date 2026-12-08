@@ -1,0 +1,86 @@
+{
+  "id": "portal-field",
+  "label": "Portal Field",
+  "category": "Backgrounds",
+  "description": "Five ambient field backgrounds collected across Three.js, raw WebGL, and Canvas 2D renderers.",
+  "runtime": "Three.js r134 + Raw WebGL + Canvas 2D",
+  "importName": "PortalFieldCollection",
+  "sourceCommit": "SHA-256 f90e34f83d51",
+  "origin": "Neuform export + HTML Pages",
+  "previewImage": "preview.jpg",
+  "thumbnailUrl": "https://threeui.com/thumbnails/portal-field.jpg",
+  "sourceBundleUrl": "https://threeui.com/source-code/portal-field.json",
+  "variants": [
+    "portal-field",
+    "cloud-field",
+    "flow-field",
+    "bell-field",
+    "stream-convergence"
+  ],
+  "freeVariants": [
+    "portal-field",
+    "cloud-field",
+    "flow-field",
+    "bell-field",
+    "stream-convergence"
+  ],
+  "files": [
+    {
+      "path": "src/shaders/portal-field/PortalFieldCollection.tsx",
+      "localPath": "code/src/shaders/portal-field/PortalFieldCollection.tsx",
+      "bytes": 2929
+    },
+    {
+      "path": "src/shaders/neuform-isolated/NeuformBatchEffects.tsx",
+      "localPath": "code/src/shaders/neuform-isolated/NeuformBatchEffects.tsx",
+      "bytes": 41426
+    },
+    {
+      "path": "src/shaders/neuform-isolated/sources/portal-field.html",
+      "localPath": "code/src/shaders/neuform-isolated/sources/portal-field.html",
+      "bytes": 20206
+    },
+    {
+      "path": "src/shaders/neuform-isolated/sources/flow-field.html",
+      "localPath": "code/src/shaders/neuform-isolated/sources/flow-field.html",
+      "bytes": 10590
+    },
+    {
+      "path": "src/shaders/neuform-isolated/NeuformIsolatedEffects.tsx",
+      "localPath": "code/src/shaders/neuform-isolated/NeuformIsolatedEffects.tsx",
+      "bytes": 93888
+    },
+    {
+      "path": "src/shaders/neuform-isolated/sources/strata-cloud.html",
+      "localPath": "code/src/shaders/neuform-isolated/sources/strata-cloud.html",
+      "bytes": 23819
+    },
+    {
+      "path": "src/shaders/bell-field/BellFieldBackground.tsx",
+      "localPath": "code/src/shaders/bell-field/BellFieldBackground.tsx",
+      "bytes": 7085
+    },
+    {
+      "path": "src/shaders/bell-field/bellFieldShaders.ts",
+      "localPath": "code/src/shaders/bell-field/bellFieldShaders.ts",
+      "bytes": 3230
+    },
+    {
+      "path": "src/shaders/stream-convergence/StreamConvergenceBackground.tsx",
+      "localPath": "code/src/shaders/stream-convergence/StreamConvergenceBackground.tsx",
+      "bytes": 4190
+    },
+    {
+      "path": "src/shaders/stream-convergence/streamConvergenceShaders.ts",
+      "localPath": "code/src/shaders/stream-convergence/streamConvergenceShaders.ts",
+      "bytes": 2078
+    },
+    {
+      "path": "src/shaders/threeui.css",
+      "localPath": "code/src/shaders/threeui.css",
+      "bytes": 40715
+    }
+  ],
+  "assets": [],
+  "usage": "<PortalFieldCollection />"
+}

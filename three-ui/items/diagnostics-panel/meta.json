@@ -1,0 +1,38 @@
+{
+  "id": "diagnostics-panel",
+  "label": "Diagnostics Panel",
+  "category": "UI Elements",
+  "description": "Three diagnostic illustration variants \u00e2\u0080\u0094 layered planes, node cubes, and a flowing mesh \u00e2\u0080\u0094 each isolated without page chrome or copy.",
+  "runtime": "Canvas 2D",
+  "importName": "DiagnosticsPanel",
+  "sourceCommit": "SHA-256 6d05694bf006",
+  "origin": "Neuform export",
+  "previewImage": "preview.jpg",
+  "thumbnailUrl": "https://threeui.com/thumbnails/diagnostics-panel.jpg",
+  "sourceBundleUrl": "https://threeui.com/source-code/diagnostics-panel.json",
+  "variants": [
+    "layers",
+    "nodes",
+    "flow"
+  ],
+  "freeVariants": [],
+  "files": [
+    {
+      "path": "src/shaders/neuform-isolated/NeuformBatchEffects.tsx",
+      "localPath": "code/src/shaders/neuform-isolated/NeuformBatchEffects.tsx",
+      "bytes": 41426
+    },
+    {
+      "path": "src/shaders/neuform-isolated/sources/diagnostics-panel.html",
+      "localPath": "code/src/shaders/neuform-isolated/sources/diagnostics-panel.html",
+      "bytes": 21170
+    },
+    {
+      "path": "src/shaders/threeui.css",
+      "localPath": "code/src/shaders/threeui.css",
+      "bytes": 40715
+    }
+  ],
+  "assets": [],
+  "usage": "<DiagnosticsPanel />"
+}

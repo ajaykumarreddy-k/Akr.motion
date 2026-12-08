@@ -1,0 +1,39 @@
+{
+  "id": "sublevel-studio-landing-page",
+  "label": "sublevel.studio",
+  "category": "Landing Pages",
+  "description": "A digital studio and brand workshop presented as a tactile black-and-white operating system: modular project cells, a floating utility dock, service diagnostics, team profiles, lab experiments, and a terminal-like contact close.",
+  "runtime": "Full HTML + DOM/CSS + Three.js 0.160 + inlined media",
+  "importName": "SublevelStudioLandingPage",
+  "sourceCommit": "SHA-256 91db5c1bb779",
+  "origin": "Owner-supplied HTML Pages source",
+  "previewImage": "preview.jpg",
+  "thumbnailUrl": "https://threeui.com/thumbnails/sublevel-studio-landing-page.jpg",
+  "sourceBundleUrl": "https://threeui.com/source-code/sublevel-studio-landing-page.json",
+  "variants": [],
+  "freeVariants": [],
+  "files": [
+    {
+      "path": "src/shaders/landing-pages/LandingPages.tsx",
+      "localPath": "code/src/shaders/landing-pages/LandingPages.tsx",
+      "bytes": 40525
+    },
+    {
+      "path": "src/shaders/landing-pages/LandingPageFrame.tsx",
+      "localPath": "code/src/shaders/landing-pages/LandingPageFrame.tsx",
+      "bytes": 6756
+    },
+    {
+      "path": "public/landing-pages/sublevel-studio.html",
+      "localPath": "code/public/landing-pages/sublevel-studio.html",
+      "bytes": 0
+    },
+    {
+      "path": "src/shaders/threeui.css",
+      "localPath": "code/src/shaders/threeui.css",
+      "bytes": 40715
+    }
+  ],
+  "assets": [],
+  "usage": "<SublevelStudioLandingPage />"
+}

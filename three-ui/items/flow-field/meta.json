@@ -1,0 +1,34 @@
+{
+  "id": "flow-field",
+  "label": "Flow Field",
+  "category": "Backgrounds",
+  "description": "A warm Canvas 2D flow field with 2,500 simplex-driven amber, gold, and coral particle trails plus pointer repulsion.",
+  "runtime": "Canvas 2D",
+  "importName": "FlowField",
+  "sourceCommit": "SHA-256 78eaf8ce3431",
+  "origin": "HTML Pages",
+  "previewImage": "preview.jpg",
+  "thumbnailUrl": "https://threeui.com/thumbnails/flow-field.jpg",
+  "sourceBundleUrl": "https://threeui.com/source-code/flow-field.json",
+  "variants": [],
+  "freeVariants": [],
+  "files": [
+    {
+      "path": "src/shaders/neuform-isolated/NeuformBatchEffects.tsx",
+      "localPath": "code/src/shaders/neuform-isolated/NeuformBatchEffects.tsx",
+      "bytes": 41426
+    },
+    {
+      "path": "src/shaders/neuform-isolated/sources/flow-field.html",
+      "localPath": "code/src/shaders/neuform-isolated/sources/flow-field.html",
+      "bytes": 10590
+    },
+    {
+      "path": "src/shaders/threeui.css",
+      "localPath": "code/src/shaders/threeui.css",
+      "bytes": 40715
+    }
+  ],
+  "assets": [],
+  "usage": "<FlowField />"
+}

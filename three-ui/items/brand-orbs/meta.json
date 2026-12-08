@@ -1,0 +1,58 @@
+{
+  "id": "brand-orbs",
+  "label": "Brand Orbs",
+  "category": "UI Elements",
+  "description": "Twenty-three animated brand marks rebuilt as small and medium dimensional dot orbs for AI status, product activity, and compact loading states.",
+  "runtime": "Canvas 2D",
+  "importName": "BrandOrbs",
+  "sourceCommit": "SHA-256 c2733de8cf7b",
+  "origin": "HTML Pages \u00e2\u0080\u0094 inspired by Thinking Orbs",
+  "previewImage": "preview.jpg",
+  "thumbnailUrl": "https://threeui.com/thumbnails/brand-orbs.jpg",
+  "sourceBundleUrl": "https://threeui.com/source-code/brand-orbs.json",
+  "variants": [
+    "claude",
+    "openai",
+    "codex",
+    "cursor",
+    "gemini",
+    "figma",
+    "framer",
+    "react",
+    "swift",
+    "designcode",
+    "aura",
+    "dreamcut",
+    "ui",
+    "ux",
+    "css",
+    "ios",
+    "neuform",
+    "github",
+    "x",
+    "instagram",
+    "threads",
+    "linkedin",
+    "email"
+  ],
+  "freeVariants": [],
+  "files": [
+    {
+      "path": "src/shaders/brand-orbs/BrandOrbs.tsx",
+      "localPath": "code/src/shaders/brand-orbs/BrandOrbs.tsx",
+      "bytes": 7932
+    },
+    {
+      "path": "src/shaders/brand-orbs/sources/brand-orbs-v2.html",
+      "localPath": "code/src/shaders/brand-orbs/sources/brand-orbs-v2.html",
+      "bytes": 158401
+    },
+    {
+      "path": "src/shaders/threeui.css",
+      "localPath": "code/src/shaders/threeui.css",
+      "bytes": 40715
+    }
+  ],
+  "assets": [],
+  "usage": "<BrandOrbs />"
+}

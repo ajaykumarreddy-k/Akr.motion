@@ -1,0 +1,44 @@
+{
+  "id": "sylva-living-world",
+  "label": "Sylva Living World",
+  "category": "Three.js",
+  "description": "A scene-only procedural world that shifts from living green moss roots into mossy boughs in Sakura blossom, Maple autumn leaf, or Sequoia foliage \u00e2\u0080\u0094 each in its own light.",
+  "runtime": "Three.js r149",
+  "importName": "SylvaLivingWorldScene",
+  "sourceCommit": "SHA-256 fd922291297d",
+  "origin": "Owner-selected HTML Pages scene",
+  "previewImage": "preview.jpg",
+  "thumbnailUrl": "https://threeui.com/thumbnails/sylva-living-world.jpg",
+  "sourceBundleUrl": "https://threeui.com/source-code/sylva-living-world.json",
+  "variants": [
+    "living-green",
+    "sakura-sunset",
+    "maple-autumn",
+    "sequoia-mist"
+  ],
+  "freeVariants": [],
+  "files": [
+    {
+      "path": "src/shaders/sylva-living-world/SylvaLivingWorldScene.tsx",
+      "localPath": "code/src/shaders/sylva-living-world/SylvaLivingWorldScene.tsx",
+      "bytes": 79242
+    },
+    {
+      "path": "src/shaders/sylva-living-world/sources/inner-green-3d.html",
+      "localPath": "code/src/shaders/sylva-living-world/sources/inner-green-3d.html",
+      "bytes": 197914
+    },
+    {
+      "path": "src/shaders/sylva-living-world/sources/inner-green-assets/three.min.js",
+      "localPath": "code/src/shaders/sylva-living-world/sources/inner-green-assets/three.min.js",
+      "bytes": 608081
+    },
+    {
+      "path": "src/shaders/threeui.css",
+      "localPath": "code/src/shaders/threeui.css",
+      "bytes": 40715
+    }
+  ],
+  "assets": [],
+  "usage": "<SylvaLivingWorldScene />"
+}

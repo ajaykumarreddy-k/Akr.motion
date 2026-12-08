@@ -1,0 +1,34 @@
+{
+  "id": "morphing-glyph-cloud",
+  "label": "Morphing Glyph Cloud",
+  "category": "Text Animation",
+  "description": "A paired field of alphanumeric glyphs morphs between two radial symbol silhouettes with a lifted mid-turn scatter and pointer repulsion.",
+  "runtime": "Canvas 2D",
+  "importName": "MorphingGlyphCloud",
+  "sourceCommit": "SHA-256 2e21ae3b77c3",
+  "origin": "Text on a Path II",
+  "previewImage": "preview.jpg",
+  "thumbnailUrl": "https://threeui.com/thumbnails/morphing-glyph-cloud.jpg",
+  "sourceBundleUrl": "https://threeui.com/source-code/morphing-glyph-cloud.json",
+  "variants": [],
+  "freeVariants": [],
+  "files": [
+    {
+      "path": "src/shaders/text-path-studies/TextPathStudies.tsx",
+      "localPath": "code/src/shaders/text-path-studies/TextPathStudies.tsx",
+      "bytes": 10892
+    },
+    {
+      "path": "src/shaders/text-path-studies/sources/text-on-a-path-ii.html",
+      "localPath": "code/src/shaders/text-path-studies/sources/text-on-a-path-ii.html",
+      "bytes": 62883
+    },
+    {
+      "path": "src/shaders/threeui.css",
+      "localPath": "code/src/shaders/threeui.css",
+      "bytes": 40715
+    }
+  ],
+  "assets": [],
+  "usage": "<MorphingGlyphCloud />"
+}

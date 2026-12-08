@@ -1,0 +1,34 @@
+{
+  "id": "topo-field",
+  "label": "Topo Field",
+  "category": "Backgrounds",
+  "description": "A raw-WebGL topography field with flowing elevation bands.",
+  "runtime": "Raw WebGL",
+  "importName": "TopoField",
+  "sourceCommit": "SHA-256 70dbdaaec639",
+  "origin": "Neuform export",
+  "previewImage": "preview.jpg",
+  "thumbnailUrl": "https://threeui.com/thumbnails/topo-field.jpg",
+  "sourceBundleUrl": "https://threeui.com/source-code/topo-field.json",
+  "variants": [],
+  "freeVariants": [],
+  "files": [
+    {
+      "path": "src/shaders/neuform-isolated/NeuformBatchEffects.tsx",
+      "localPath": "code/src/shaders/neuform-isolated/NeuformBatchEffects.tsx",
+      "bytes": 41426
+    },
+    {
+      "path": "src/shaders/neuform-isolated/sources/topo-field.html",
+      "localPath": "code/src/shaders/neuform-isolated/sources/topo-field.html",
+      "bytes": 20227
+    },
+    {
+      "path": "src/shaders/threeui.css",
+      "localPath": "code/src/shaders/threeui.css",
+      "bytes": 40715
+    }
+  ],
+  "assets": [],
+  "usage": "<TopoField />"
+}

@@ -1,0 +1,160 @@
+{
+  "id": "kibori-assets",
+  "label": "Kibori",
+  "category": "3D Assets",
+  "description": "10 independent objects extracted from Kibori, with authored geometry and materials and a reusable Three.js factory.",
+  "runtime": "Three.js 0.169.0 + standalone object factories",
+  "importName": "KiboriAssets",
+  "sourceCommit": "sha256:81d3014c0d164775817d6f77b0641199f3ccc5d7d10f861e1d9192a7a0c7cf8e",
+  "origin": "public/landing-pages/kibori.html",
+  "previewImage": "preview.jpg",
+  "thumbnailUrl": "https://threeui.com/thumbnails/kibori-assets-asanoha.jpg",
+  "sourceBundleUrl": "https://threeui.com/source-code/kibori-assets.json",
+  "variants": [
+    "asanoha",
+    "seigaiha",
+    "through-tenon",
+    "yakisugi",
+    "oire-nomi",
+    "dogu-maki",
+    "urushi",
+    "hake",
+    "tansu",
+    "kanna"
+  ],
+  "freeVariants": [],
+  "files": [
+    {
+      "path": "public/3d-assets/seven/kibori/README.md",
+      "localPath": "code/public/3d-assets/seven/kibori/README.md",
+      "bytes": 1401
+    },
+    {
+      "path": "public/3d-assets/seven/kibori/asanoha/model.js",
+      "localPath": "code/public/3d-assets/seven/kibori/asanoha/model.js",
+      "bytes": 38142
+    },
+    {
+      "path": "public/3d-assets/seven/kibori/asanoha/preview.html",
+      "localPath": "code/public/3d-assets/seven/kibori/asanoha/preview.html",
+      "bytes": 1141
+    },
+    {
+      "path": "public/3d-assets/seven/kibori/dogu-maki/model.js",
+      "localPath": "code/public/3d-assets/seven/kibori/dogu-maki/model.js",
+      "bytes": 46475
+    },
+    {
+      "path": "public/3d-assets/seven/kibori/dogu-maki/preview.html",
+      "localPath": "code/public/3d-assets/seven/kibori/dogu-maki/preview.html",
+      "bytes": 1149
+    },
+    {
+      "path": "public/3d-assets/seven/kibori/hake/model.js",
+      "localPath": "code/public/3d-assets/seven/kibori/hake/model.js",
+      "bytes": 21543
+    },
+    {
+      "path": "public/3d-assets/seven/kibori/hake/preview.html",
+      "localPath": "code/public/3d-assets/seven/kibori/hake/preview.html",
+      "bytes": 1142
+    },
+    {
+      "path": "public/3d-assets/seven/kibori/kanna/model.js",
+      "localPath": "code/public/3d-assets/seven/kibori/kanna/model.js",
+      "bytes": 23754
+    },
+    {
+      "path": "public/3d-assets/seven/kibori/kanna/preview.html",
+      "localPath": "code/public/3d-assets/seven/kibori/kanna/preview.html",
+      "bytes": 1137
+    },
+    {
+      "path": "public/3d-assets/seven/kibori/oire-nomi/model.js",
+      "localPath": "code/public/3d-assets/seven/kibori/oire-nomi/model.js",
+      "bytes": 20205
+    },
+    {
+      "path": "public/3d-assets/seven/kibori/oire-nomi/preview.html",
+      "localPath": "code/public/3d-assets/seven/kibori/oire-nomi/preview.html",
+      "bytes": 1146
+    },
+    {
+      "path": "public/3d-assets/seven/kibori/seigaiha/model.js",
+      "localPath": "code/public/3d-assets/seven/kibori/seigaiha/model.js",
+      "bytes": 30492
+    },
+    {
+      "path": "public/3d-assets/seven/kibori/seigaiha/preview.html",
+      "localPath": "code/public/3d-assets/seven/kibori/seigaiha/preview.html",
+      "bytes": 1143
+    },
+    {
+      "path": "public/3d-assets/seven/kibori/tansu/model.js",
+      "localPath": "code/public/3d-assets/seven/kibori/tansu/model.js",
+      "bytes": 47461
+    },
+    {
+      "path": "public/3d-assets/seven/kibori/tansu/preview.html",
+      "localPath": "code/public/3d-assets/seven/kibori/tansu/preview.html",
+      "bytes": 1137
+    },
+    {
+      "path": "public/3d-assets/seven/kibori/through-tenon/model.js",
+      "localPath": "code/public/3d-assets/seven/kibori/through-tenon/model.js",
+      "bytes": 41485
+    },
+    {
+      "path": "public/3d-assets/seven/kibori/through-tenon/preview.html",
+      "localPath": "code/public/3d-assets/seven/kibori/through-tenon/preview.html",
+      "bytes": 1154
+    },
+    {
+      "path": "public/3d-assets/seven/kibori/urushi/model.js",
+      "localPath": "code/public/3d-assets/seven/kibori/urushi/model.js",
+      "bytes": 26404
+    },
+    {
+      "path": "public/3d-assets/seven/kibori/urushi/preview.html",
+      "localPath": "code/public/3d-assets/seven/kibori/urushi/preview.html",
+      "bytes": 1138
+    },
+    {
+      "path": "public/3d-assets/seven/kibori/yakisugi/model.js",
+      "localPath": "code/public/3d-assets/seven/kibori/yakisugi/model.js",
+      "bytes": 34258
+    },
+    {
+      "path": "public/3d-assets/seven/kibori/yakisugi/preview.html",
+      "localPath": "code/public/3d-assets/seven/kibori/yakisugi/preview.html",
+      "bytes": 1143
+    },
+    {
+      "path": "public/3d-assets/seven/runtime/style.css",
+      "localPath": "code/public/3d-assets/seven/runtime/style.css",
+      "bytes": 941
+    },
+    {
+      "path": "public/3d-assets/seven/runtime/viewer.js",
+      "localPath": "code/public/3d-assets/seven/runtime/viewer.js",
+      "bytes": 8216
+    },
+    {
+      "path": "src/shaders/kibori-assets/KiboriAssets.tsx",
+      "localPath": "code/src/shaders/kibori-assets/KiboriAssets.tsx",
+      "bytes": 491
+    },
+    {
+      "path": "src/shaders/seven-asset-frame/SevenAssetFrame.tsx",
+      "localPath": "code/src/shaders/seven-asset-frame/SevenAssetFrame.tsx",
+      "bytes": 2245
+    },
+    {
+      "path": "src/shaders/threeui.css",
+      "localPath": "code/src/shaders/threeui.css",
+      "bytes": 40715
+    }
+  ],
+  "assets": [],
+  "usage": "<KiboriAssets />"
+}

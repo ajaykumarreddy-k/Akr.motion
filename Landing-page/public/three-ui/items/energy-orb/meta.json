@@ -1,0 +1,55 @@
+{
+  "id": "energy-orb",
+  "label": "Globe",
+  "category": "Backgrounds",
+  "description": "Three interactive globe treatments: a smoky procedural energy sphere, a monochrome constellation sculpture, and a dusk network world with live flight arcs.",
+  "runtime": "Raw WebGL + Canvas 2D",
+  "importName": "GlobeCollection",
+  "sourceCommit": "SHA-256 03b1b8e2c440 / 3de7fdcb6239 / 7a88f26e4d8",
+  "origin": "HTML Pages + Neuform export",
+  "previewImage": "preview.jpg",
+  "thumbnailUrl": "https://threeui.com/thumbnails/energy-orb.jpg",
+  "sourceBundleUrl": "https://threeui.com/source-code/energy-orb.json",
+  "variants": [
+    "energy-orb",
+    "tangled-constellations",
+    "network-globe"
+  ],
+  "freeVariants": [
+    "energy-orb"
+  ],
+  "files": [
+    {
+      "path": "src/shaders/globe/GlobeCollection.tsx",
+      "localPath": "code/src/shaders/globe/GlobeCollection.tsx",
+      "bytes": 6900
+    },
+    {
+      "path": "src/shaders/energy-orb/EnergyOrb.tsx",
+      "localPath": "code/src/shaders/energy-orb/EnergyOrb.tsx",
+      "bytes": 9715
+    },
+    {
+      "path": "src/shaders/energy-orb/energyOrbShaders.ts",
+      "localPath": "code/src/shaders/energy-orb/energyOrbShaders.ts",
+      "bytes": 4787
+    },
+    {
+      "path": "src/shaders/globe/sources/tangled-constellations.html",
+      "localPath": "code/src/shaders/globe/sources/tangled-constellations.html",
+      "bytes": 20606
+    },
+    {
+      "path": "src/shaders/globe/sources/network-globe.html",
+      "localPath": "code/src/shaders/globe/sources/network-globe.html",
+      "bytes": 28518
+    },
+    {
+      "path": "src/shaders/threeui.css",
+      "localPath": "code/src/shaders/threeui.css",
+      "bytes": 40715
+    }
+  ],
+  "assets": [],
+  "usage": "<GlobeCollection />"
+}

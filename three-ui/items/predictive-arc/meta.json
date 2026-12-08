@@ -1,0 +1,113 @@
+{
+  "id": "predictive-arc",
+  "label": "Predictive Arc",
+  "category": "Backgrounds",
+  "description": "Eight animated arc, signal, ribbon, void, and halftone scenes collected in one Canvas 2D, raw-WebGL, and Three.js family.",
+  "runtime": "Canvas 2D + Raw WebGL + Three.js r128",
+  "importName": "PredictiveArcCanvas",
+  "sourceCommit": "SHA-256 fa86582fc870",
+  "origin": "Neuform export",
+  "previewImage": "preview.jpg",
+  "thumbnailUrl": "https://threeui.com/thumbnails/predictive-arc.jpg",
+  "sourceBundleUrl": "https://threeui.com/source-code/predictive-arc.json",
+  "variants": [
+    "predictive",
+    "data-pixel",
+    "signal-particles",
+    "override-grid",
+    "ribbon-field",
+    "void-field",
+    "halftone-flow",
+    "amber-halftone"
+  ],
+  "freeVariants": [
+    "ribbon-field",
+    "void-field",
+    "halftone-flow",
+    "amber-halftone"
+  ],
+  "files": [
+    {
+      "path": "src/shaders/predictive-arc/PredictiveArcCollection.tsx",
+      "localPath": "code/src/shaders/predictive-arc/PredictiveArcCollection.tsx",
+      "bytes": 2860
+    },
+    {
+      "path": "src/shaders/predictive-arc/PredictiveArcCanvas.tsx",
+      "localPath": "code/src/shaders/predictive-arc/PredictiveArcCanvas.tsx",
+      "bytes": 4365
+    },
+    {
+      "path": "src/shaders/predictive-arc/predictiveArcRenderer.ts",
+      "localPath": "code/src/shaders/predictive-arc/predictiveArcRenderer.ts",
+      "bytes": 4088
+    },
+    {
+      "path": "src/shaders/data-pixel-arc/DataPixelArcCanvas.tsx",
+      "localPath": "code/src/shaders/data-pixel-arc/DataPixelArcCanvas.tsx",
+      "bytes": 2376
+    },
+    {
+      "path": "src/shaders/data-pixel-arc/dataPixelArcRenderer.ts",
+      "localPath": "code/src/shaders/data-pixel-arc/dataPixelArcRenderer.ts",
+      "bytes": 4372
+    },
+    {
+      "path": "src/shaders/neuform-isolated/NeuformBatchEffects.tsx",
+      "localPath": "code/src/shaders/neuform-isolated/NeuformBatchEffects.tsx",
+      "bytes": 41426
+    },
+    {
+      "path": "src/shaders/neuform-isolated/sources/amber-halftone.html",
+      "localPath": "code/src/shaders/neuform-isolated/sources/amber-halftone.html",
+      "bytes": 16324
+    },
+    {
+      "path": "src/shaders/neuform-isolated/sources/signal-particles.html",
+      "localPath": "code/src/shaders/neuform-isolated/sources/signal-particles.html",
+      "bytes": 33027
+    },
+    {
+      "path": "src/shaders/neuform-isolated/sources/override-grid.html",
+      "localPath": "code/src/shaders/neuform-isolated/sources/override-grid.html",
+      "bytes": 14421
+    },
+    {
+      "path": "src/shaders/ribbon-field/RibbonFieldBackground.tsx",
+      "localPath": "code/src/shaders/ribbon-field/RibbonFieldBackground.tsx",
+      "bytes": 4717
+    },
+    {
+      "path": "src/shaders/ribbon-field/ribbonFieldShaders.ts",
+      "localPath": "code/src/shaders/ribbon-field/ribbonFieldShaders.ts",
+      "bytes": 2907
+    },
+    {
+      "path": "src/shaders/neuform-isolated/NeuformIsolatedEffects.tsx",
+      "localPath": "code/src/shaders/neuform-isolated/NeuformIsolatedEffects.tsx",
+      "bytes": 93888
+    },
+    {
+      "path": "src/shaders/neuform-isolated/sources/void-protocol.html",
+      "localPath": "code/src/shaders/neuform-isolated/sources/void-protocol.html",
+      "bytes": 21426
+    },
+    {
+      "path": "src/shaders/neuform-isolated/NeuformCraftEffects.tsx",
+      "localPath": "code/src/shaders/neuform-isolated/NeuformCraftEffects.tsx",
+      "bytes": 10720
+    },
+    {
+      "path": "src/shaders/neuform-isolated/sources/nexus-unified-flow.html",
+      "localPath": "code/src/shaders/neuform-isolated/sources/nexus-unified-flow.html",
+      "bytes": 15094
+    },
+    {
+      "path": "src/shaders/threeui.css",
+      "localPath": "code/src/shaders/threeui.css",
+      "bytes": 40715
+    }
+  ],
+  "assets": [],
+  "usage": "<PredictiveArcCanvas />"
+}

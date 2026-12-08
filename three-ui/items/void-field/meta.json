@@ -1,0 +1,34 @@
+{
+  "id": "void-field",
+  "label": "Void Field",
+  "category": "Backgrounds",
+  "description": "The exact transparent raw-WebGL void field, detached from the article and typography around it.",
+  "runtime": "Raw WebGL",
+  "importName": "VoidField",
+  "sourceCommit": "SHA-256 5238d91eda85",
+  "origin": "Neuform export",
+  "previewImage": "preview.jpg",
+  "thumbnailUrl": "https://threeui.com/thumbnails/void-field.jpg",
+  "sourceBundleUrl": "https://threeui.com/source-code/void-field.json",
+  "variants": [],
+  "freeVariants": [],
+  "files": [
+    {
+      "path": "src/shaders/neuform-isolated/NeuformIsolatedEffects.tsx",
+      "localPath": "code/src/shaders/neuform-isolated/NeuformIsolatedEffects.tsx",
+      "bytes": 93888
+    },
+    {
+      "path": "src/shaders/neuform-isolated/sources/void-protocol.html",
+      "localPath": "code/src/shaders/neuform-isolated/sources/void-protocol.html",
+      "bytes": 21426
+    },
+    {
+      "path": "src/shaders/threeui.css",
+      "localPath": "code/src/shaders/threeui.css",
+      "bytes": 40715
+    }
+  ],
+  "assets": [],
+  "usage": "<VoidField />"
+}

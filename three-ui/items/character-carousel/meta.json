@@ -1,0 +1,45 @@
+{
+  "id": "character-carousel",
+  "label": "Character Carousel",
+  "category": "UI Elements",
+  "description": "Two authored editorial character-card carousels collected as a light filmstrip and a dark responsive wave.",
+  "runtime": "DOM + CSS",
+  "importName": "CharacterCarousel",
+  "sourceCommit": "SHA-256 4c98939e0e2b",
+  "origin": "HTML Pages",
+  "previewImage": "preview.jpg",
+  "thumbnailUrl": "https://threeui.com/thumbnails/character-carousel.jpg",
+  "sourceBundleUrl": "https://threeui.com/source-code/character-carousel.json",
+  "variants": [
+    "character-filmstrip",
+    "character-wave"
+  ],
+  "freeVariants": [
+    "character-filmstrip",
+    "character-wave"
+  ],
+  "files": [
+    {
+      "path": "src/shaders/character-carousel/CharacterCarousel.tsx",
+      "localPath": "code/src/shaders/character-carousel/CharacterCarousel.tsx",
+      "bytes": 6289
+    },
+    {
+      "path": "src/shaders/character-carousel/sources/character-filmstrip.html",
+      "localPath": "code/src/shaders/character-carousel/sources/character-filmstrip.html",
+      "bytes": 266063
+    },
+    {
+      "path": "src/shaders/character-carousel/sources/character-wave.html",
+      "localPath": "code/src/shaders/character-carousel/sources/character-wave.html",
+      "bytes": 268690
+    },
+    {
+      "path": "src/shaders/threeui.css",
+      "localPath": "code/src/shaders/threeui.css",
+      "bytes": 40715
+    }
+  ],
+  "assets": [],
+  "usage": "<CharacterCarousel />"
+}

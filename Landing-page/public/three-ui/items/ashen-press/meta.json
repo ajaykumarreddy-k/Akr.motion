@@ -1,0 +1,34 @@
+{
+  "id": "ashen-press",
+  "label": "Ashen Press",
+  "category": "Three.js",
+  "description": "A tactile 3D art-book shelf with ten clothbound volumes, embedded illustrated plates, reflective oak furniture, a torn-paper detail reveal, and direct hover, select, flip, and drag interactions.",
+  "runtime": "Three.js r181 + custom GLSL + CanvasTexture",
+  "importName": "AshenPress",
+  "sourceCommit": "SHA-256 5fe2554e578a",
+  "origin": "Owner-supplied HTML Pages source",
+  "previewImage": "preview.jpg",
+  "thumbnailUrl": "https://threeui.com/thumbnails/ashen-press.jpg",
+  "sourceBundleUrl": "https://threeui.com/source-code/ashen-press.json",
+  "variants": [],
+  "freeVariants": [],
+  "files": [
+    {
+      "path": "src/shaders/ashen-press/sources/ashen-press.html",
+      "localPath": "code/src/shaders/ashen-press/sources/ashen-press.html",
+      "bytes": 1156000
+    },
+    {
+      "path": "src/shaders/ashen-press/AshenPress.tsx",
+      "localPath": "code/src/shaders/ashen-press/AshenPress.tsx",
+      "bytes": 2405
+    },
+    {
+      "path": "src/shaders/threeui.css",
+      "localPath": "code/src/shaders/threeui.css",
+      "bytes": 40715
+    }
+  ],
+  "assets": [],
+  "usage": "<AshenPress />"
+}

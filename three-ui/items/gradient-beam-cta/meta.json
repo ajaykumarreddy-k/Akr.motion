@@ -1,0 +1,34 @@
+{
+  "id": "gradient-beam-cta",
+  "label": "Gradient Beam CTA",
+  "category": "Buttons",
+  "description": "A dark builder CTA with a rotating orange edge beam, drifting dot texture, and responsive glow.",
+  "runtime": "DOM + CSS",
+  "importName": "GradientBeamCta",
+  "sourceCommit": "SHA-256 b546bd6201b9",
+  "origin": "Owner-selected HTML",
+  "previewImage": "preview.jpg",
+  "thumbnailUrl": "https://threeui.com/thumbnails/gradient-beam-cta.jpg",
+  "sourceBundleUrl": "https://threeui.com/source-code/gradient-beam-cta.json",
+  "variants": [],
+  "freeVariants": [],
+  "files": [
+    {
+      "path": "src/shaders/neuform-isolated/NeuformIsolatedEffects.tsx",
+      "localPath": "code/src/shaders/neuform-isolated/NeuformIsolatedEffects.tsx",
+      "bytes": 93888
+    },
+    {
+      "path": "src/shaders/neuform-isolated/sources/gradient-beam-cta.html",
+      "localPath": "code/src/shaders/neuform-isolated/sources/gradient-beam-cta.html",
+      "bytes": 6428
+    },
+    {
+      "path": "src/shaders/threeui.css",
+      "localPath": "code/src/shaders/threeui.css",
+      "bytes": 40715
+    }
+  ],
+  "assets": [],
+  "usage": "<GradientBeamCta />"
+}

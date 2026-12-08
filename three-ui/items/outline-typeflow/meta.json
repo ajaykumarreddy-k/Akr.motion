@@ -1,0 +1,34 @@
+{
+  "id": "outline-typeflow",
+  "label": "Outline Typeflow",
+  "category": "Text Animation",
+  "description": "A continuous ring of letters traces a multi-loop symbol outline, accelerating under the pointer and bursting outward on click.",
+  "runtime": "Canvas 2D",
+  "importName": "OutlineTypeflow",
+  "sourceCommit": "SHA-256 2e21ae3b77c3",
+  "origin": "Text on a Path II",
+  "previewImage": "preview.jpg",
+  "thumbnailUrl": "https://threeui.com/thumbnails/outline-typeflow.jpg",
+  "sourceBundleUrl": "https://threeui.com/source-code/outline-typeflow.json",
+  "variants": [],
+  "freeVariants": [],
+  "files": [
+    {
+      "path": "src/shaders/text-path-studies/TextPathStudies.tsx",
+      "localPath": "code/src/shaders/text-path-studies/TextPathStudies.tsx",
+      "bytes": 10892
+    },
+    {
+      "path": "src/shaders/text-path-studies/sources/text-on-a-path-ii.html",
+      "localPath": "code/src/shaders/text-path-studies/sources/text-on-a-path-ii.html",
+      "bytes": 62883
+    },
+    {
+      "path": "src/shaders/threeui.css",
+      "localPath": "code/src/shaders/threeui.css",
+      "bytes": 40715
+    }
+  ],
+  "assets": [],
+  "usage": "<OutlineTypeflow />"
+}

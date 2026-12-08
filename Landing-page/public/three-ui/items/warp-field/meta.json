@@ -1,0 +1,39 @@
+{
+  "id": "warp-field",
+  "label": "Warp Field",
+  "category": "Three.js",
+  "description": "Nexus\u00e2\u0080\u0099s focused hero warp: 400 emerald additive streaks and 40 luminous tiles streaming through an authored deep-space fog field.",
+  "runtime": "Three.js r128",
+  "importName": "WarpFieldBackground",
+  "sourceCommit": "SHA-256 bd7c486164d8",
+  "origin": "Neuform export",
+  "previewImage": "preview.jpg",
+  "thumbnailUrl": "https://threeui.com/thumbnails/warp-field.jpg",
+  "sourceBundleUrl": "https://threeui.com/source-code/warp-field.json",
+  "variants": [
+    "streaks",
+    "letters",
+    "keycaps",
+    "hyperspace"
+  ],
+  "freeVariants": [],
+  "files": [
+    {
+      "path": "src/shaders/warp-field/WarpFieldBackground.tsx",
+      "localPath": "code/src/shaders/warp-field/WarpFieldBackground.tsx",
+      "bytes": 1831
+    },
+    {
+      "path": "src/shaders/warp-field/warpFieldRenderer.ts",
+      "localPath": "code/src/shaders/warp-field/warpFieldRenderer.ts",
+      "bytes": 22681
+    },
+    {
+      "path": "src/shaders/threeui.css",
+      "localPath": "code/src/shaders/threeui.css",
+      "bytes": 40715
+    }
+  ],
+  "assets": [],
+  "usage": "<WarpFieldBackground />"
+}

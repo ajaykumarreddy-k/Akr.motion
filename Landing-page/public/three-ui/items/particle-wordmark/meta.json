@@ -1,0 +1,34 @@
+{
+  "id": "particle-wordmark",
+  "label": "Particle Wordmark",
+  "category": "Text Animation",
+  "description": "The Shaders wordmark materializes through a seeded field of drifting dots and squares, isolated from the source footer and synchronized across light and dark surfaces.",
+  "runtime": "Canvas 2D",
+  "importName": "ParticleWordmark",
+  "sourceCommit": "SHA-256 8d2cfccf1140",
+  "origin": "Owner-selected HTML",
+  "previewImage": "preview.jpg",
+  "thumbnailUrl": "https://threeui.com/thumbnails/particle-wordmark.jpg",
+  "sourceBundleUrl": "https://threeui.com/source-code/particle-wordmark.json",
+  "variants": [],
+  "freeVariants": [],
+  "files": [
+    {
+      "path": "src/shaders/neuform-isolated/NeuformIsolatedEffects.tsx",
+      "localPath": "code/src/shaders/neuform-isolated/NeuformIsolatedEffects.tsx",
+      "bytes": 93888
+    },
+    {
+      "path": "src/shaders/neuform-isolated/sources/epilude-footer.html",
+      "localPath": "code/src/shaders/neuform-isolated/sources/epilude-footer.html",
+      "bytes": 15643
+    },
+    {
+      "path": "src/shaders/threeui.css",
+      "localPath": "code/src/shaders/threeui.css",
+      "bytes": 40715
+    }
+  ],
+  "assets": [],
+  "usage": "<ParticleWordmark />"
+}

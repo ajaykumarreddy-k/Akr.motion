@@ -1,0 +1,34 @@
+{
+  "id": "generative-tree",
+  "label": "Generative Tree",
+  "category": "Backgrounds",
+  "description": "A painterly branching tree grows from warm sienna to golden tips, sways with pointer wind, and sheds soft ambient motes.",
+  "runtime": "Canvas 2D",
+  "importName": "GenerativeTree",
+  "sourceCommit": "SHA-256 8ea51733bddf",
+  "origin": "HTML Pages",
+  "previewImage": "preview.jpg",
+  "thumbnailUrl": "https://threeui.com/thumbnails/generative-tree.jpg",
+  "sourceBundleUrl": "https://threeui.com/source-code/generative-tree.json",
+  "variants": [],
+  "freeVariants": [],
+  "files": [
+    {
+      "path": "src/shaders/elements/GenerativeTree.tsx",
+      "localPath": "code/src/shaders/elements/GenerativeTree.tsx",
+      "bytes": 6354
+    },
+    {
+      "path": "src/shaders/elements/sources/generative-tree.html",
+      "localPath": "code/src/shaders/elements/sources/generative-tree.html",
+      "bytes": 20247
+    },
+    {
+      "path": "src/shaders/threeui.css",
+      "localPath": "code/src/shaders/threeui.css",
+      "bytes": 40715
+    }
+  ],
+  "assets": [],
+  "usage": "<GenerativeTree />"
+}

@@ -1,0 +1,96 @@
+{
+  "id": "skeuomorphic-toggle",
+  "label": "Skeuomorphic Toggle",
+  "category": "UI Elements",
+  "description": "Four takes on one switch: the preserved tactile skeuomorphic export plus flat modern, Three.js glass, and shader-lit treatments, each matching light and dark appearances automatically.",
+  "runtime": "DOM/CSS + Three.js + Raw WebGL",
+  "importName": "SkeuomorphicToggleCollection",
+  "sourceCommit": "SHA-256 3e19e7fec9ac",
+  "origin": "Preserved Neuform export + ThreeUI original variants",
+  "previewImage": "preview.jpg",
+  "thumbnailUrl": "https://threeui.com/thumbnails/skeuomorphic-toggle.jpg",
+  "sourceBundleUrl": "https://threeui.com/source-code/skeuomorphic-toggle.json",
+  "variants": [
+    "skeuomorphic-toggle",
+    "modern",
+    "glass",
+    "shader"
+  ],
+  "freeVariants": [
+    "skeuomorphic-toggle"
+  ],
+  "files": [
+    {
+      "path": "src/shaders/skeuomorphic-toggle/SkeuomorphicToggleCollection.tsx",
+      "localPath": "code/src/shaders/skeuomorphic-toggle/SkeuomorphicToggleCollection.tsx",
+      "bytes": 2333
+    },
+    {
+      "path": "src/shaders/skeuomorphic-toggle/ModernToggle.tsx",
+      "localPath": "code/src/shaders/skeuomorphic-toggle/ModernToggle.tsx",
+      "bytes": 5394
+    },
+    {
+      "path": "src/shaders/skeuomorphic-toggle/modern-toggle.css",
+      "localPath": "code/src/shaders/skeuomorphic-toggle/modern-toggle.css",
+      "bytes": 6316
+    },
+    {
+      "path": "src/shaders/skeuomorphic-toggle/GlassToggle.tsx",
+      "localPath": "code/src/shaders/skeuomorphic-toggle/GlassToggle.tsx",
+      "bytes": 5401
+    },
+    {
+      "path": "src/shaders/skeuomorphic-toggle/glassToggleScene.ts",
+      "localPath": "code/src/shaders/skeuomorphic-toggle/glassToggleScene.ts",
+      "bytes": 23841
+    },
+    {
+      "path": "src/shaders/skeuomorphic-toggle/glass-toggle.css",
+      "localPath": "code/src/shaders/skeuomorphic-toggle/glass-toggle.css",
+      "bytes": 2718
+    },
+    {
+      "path": "src/shaders/skeuomorphic-toggle/ShaderToggle.tsx",
+      "localPath": "code/src/shaders/skeuomorphic-toggle/ShaderToggle.tsx",
+      "bytes": 5253
+    },
+    {
+      "path": "src/shaders/skeuomorphic-toggle/shaderToggleScene.ts",
+      "localPath": "code/src/shaders/skeuomorphic-toggle/shaderToggleScene.ts",
+      "bytes": 6726
+    },
+    {
+      "path": "src/shaders/skeuomorphic-toggle/shaderToggleGlsl.ts",
+      "localPath": "code/src/shaders/skeuomorphic-toggle/shaderToggleGlsl.ts",
+      "bytes": 12519
+    },
+    {
+      "path": "src/shaders/skeuomorphic-toggle/shader-toggle.css",
+      "localPath": "code/src/shaders/skeuomorphic-toggle/shader-toggle.css",
+      "bytes": 2751
+    },
+    {
+      "path": "src/shaders/skeuomorphic-toggle/toggleMode.ts",
+      "localPath": "code/src/shaders/skeuomorphic-toggle/toggleMode.ts",
+      "bytes": 1870
+    },
+    {
+      "path": "src/shaders/neuform-isolated/NeuformBatchEffects.tsx",
+      "localPath": "code/src/shaders/neuform-isolated/NeuformBatchEffects.tsx",
+      "bytes": 41426
+    },
+    {
+      "path": "src/shaders/neuform-isolated/sources/skeuomorphic-toggle.html",
+      "localPath": "code/src/shaders/neuform-isolated/sources/skeuomorphic-toggle.html",
+      "bytes": 11066
+    },
+    {
+      "path": "src/shaders/threeui.css",
+      "localPath": "code/src/shaders/threeui.css",
+      "bytes": 40715
+    }
+  ],
+  "assets": [],
+  "usage": "<SkeuomorphicToggleCollection />"
+}

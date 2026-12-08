@@ -1,0 +1,34 @@
+{
+  "id": "interface-lines",
+  "label": "Interface Lines",
+  "category": "Backgrounds",
+  "description": "A faint interface line-field background for dense system UI stages.",
+  "runtime": "Canvas 2D",
+  "importName": "InterfaceLines",
+  "sourceCommit": "SHA-256 93ad384d1422",
+  "origin": "Neuform export",
+  "previewImage": "preview.jpg",
+  "thumbnailUrl": "https://threeui.com/thumbnails/interface-lines.jpg",
+  "sourceBundleUrl": "https://threeui.com/source-code/interface-lines.json",
+  "variants": [],
+  "freeVariants": [],
+  "files": [
+    {
+      "path": "src/shaders/neuform-isolated/NeuformBatchEffects.tsx",
+      "localPath": "code/src/shaders/neuform-isolated/NeuformBatchEffects.tsx",
+      "bytes": 41426
+    },
+    {
+      "path": "src/shaders/neuform-isolated/sources/interface-lines.html",
+      "localPath": "code/src/shaders/neuform-isolated/sources/interface-lines.html",
+      "bytes": 18496
+    },
+    {
+      "path": "src/shaders/threeui.css",
+      "localPath": "code/src/shaders/threeui.css",
+      "bytes": 40715
+    }
+  ],
+  "assets": [],
+  "usage": "<InterfaceLines />"
+}

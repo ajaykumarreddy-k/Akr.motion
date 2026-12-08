@@ -1,0 +1,61 @@
+{
+  "id": "woven-cloth",
+  "label": "Woven Cloth",
+  "category": "Three.js",
+  "description": "A Three.js woven-cloth simulation with Woven Cloth typography printed into its procedural textile so every letter deforms with the fabric, and three companion cloths woven around the same Verlet sheet.",
+  "runtime": "Three.js r160",
+  "importName": "WovenCloth",
+  "sourceCommit": "SHA-256 9bfd56ef7579",
+  "origin": "Neuform export with first-party companion cloths",
+  "previewImage": "preview.jpg",
+  "thumbnailUrl": "https://threeui.com/thumbnails/woven-cloth.jpg",
+  "sourceBundleUrl": "https://threeui.com/source-code/woven-cloth.json",
+  "variants": [
+    "woven-cloth",
+    "iridescent",
+    "atelier",
+    "washi"
+  ],
+  "freeVariants": [
+    "woven-cloth"
+  ],
+  "files": [
+    {
+      "path": "src/shaders/woven-cloth/WovenCloth.tsx",
+      "localPath": "code/src/shaders/woven-cloth/WovenCloth.tsx",
+      "bytes": 2993
+    },
+    {
+      "path": "src/shaders/neuform-isolated/NeuformCraftEffects.tsx",
+      "localPath": "code/src/shaders/neuform-isolated/NeuformCraftEffects.tsx",
+      "bytes": 10720
+    },
+    {
+      "path": "src/shaders/neuform-isolated/sources/lumina-weavers-cloth.html",
+      "localPath": "code/src/shaders/neuform-isolated/sources/lumina-weavers-cloth.html",
+      "bytes": 17470
+    },
+    {
+      "path": "src/shaders/woven-cloth/woven-cloth-iridescent.html",
+      "localPath": "code/src/shaders/woven-cloth/woven-cloth-iridescent.html",
+      "bytes": 21728
+    },
+    {
+      "path": "src/shaders/woven-cloth/woven-cloth-atelier.html",
+      "localPath": "code/src/shaders/woven-cloth/woven-cloth-atelier.html",
+      "bytes": 18979
+    },
+    {
+      "path": "src/shaders/woven-cloth/woven-cloth-washi.html",
+      "localPath": "code/src/shaders/woven-cloth/woven-cloth-washi.html",
+      "bytes": 18332
+    },
+    {
+      "path": "src/shaders/threeui.css",
+      "localPath": "code/src/shaders/threeui.css",
+      "bytes": 40715
+    }
+  ],
+  "assets": [],
+  "usage": "<WovenCloth />"
+}

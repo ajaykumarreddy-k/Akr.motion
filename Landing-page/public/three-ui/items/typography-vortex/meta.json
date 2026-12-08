@@ -1,0 +1,43 @@
+{
+  "id": "typography-vortex",
+  "label": "Typography Vortex",
+  "category": "Text Animation",
+  "description": "Sable\u00e2\u0080\u0099s complete rotating typography vortex with crisp prerendered rings, drifting glyphs, pointer dissolution, particle dust, and click suction \u00e2\u0080\u0094 with dark and light surfaces.",
+  "runtime": "Canvas 2D",
+  "importName": "TypographyVortexCanvas",
+  "sourceCommit": "5a736cd3c1f6f19802f61ebb10e1701b9f7aa26e",
+  "origin": "Sable V1",
+  "previewImage": "preview.jpg",
+  "thumbnailUrl": "https://threeui.com/thumbnails/typography-vortex.jpg",
+  "sourceBundleUrl": "https://threeui.com/source-code/typography-vortex.json",
+  "variants": [],
+  "freeVariants": [],
+  "files": [
+    {
+      "path": "src/shaders/typography-vortex/TypographyVortexCanvas.tsx",
+      "localPath": "code/src/shaders/typography-vortex/TypographyVortexCanvas.tsx",
+      "bytes": 1740
+    },
+    {
+      "path": "src/shaders/typography-vortex/typographyVortexRenderer.ts",
+      "localPath": "code/src/shaders/typography-vortex/typographyVortexRenderer.ts",
+      "bytes": 20303
+    },
+    {
+      "path": "src/shaders/threeui.css",
+      "localPath": "code/src/shaders/threeui.css",
+      "bytes": 40715
+    }
+  ],
+  "assets": [
+    {
+      "path": "src/shaders/fonts/fragment-mono.woff2",
+      "url": "https://threeui.com/src/shaders/fonts/fragment-mono.woff2",
+      "mimeType": "font/woff2",
+      "bytes": 15176,
+      "sha256": "4f4dc27f4a770c0d02fde800daa836c8adc0d1e423b28da74baaf0d1cc3ab96c",
+      "downloaded": false
+    }
+  ],
+  "usage": "<TypographyVortexCanvas />"
+}

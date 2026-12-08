@@ -1,0 +1,34 @@
+{
+  "id": "floating-dots-cta",
+  "label": "Floating Dots CTA",
+  "category": "Buttons",
+  "description": "A saturated blue CTA with a glass highlight and a continuous stream of floating light points.",
+  "runtime": "DOM + CSS",
+  "importName": "FloatingDotsCta",
+  "sourceCommit": "SHA-256 19c3fff99d67",
+  "origin": "Owner-selected HTML",
+  "previewImage": "preview.jpg",
+  "thumbnailUrl": "https://threeui.com/thumbnails/floating-dots-cta.jpg",
+  "sourceBundleUrl": "https://threeui.com/source-code/floating-dots-cta.json",
+  "variants": [],
+  "freeVariants": [],
+  "files": [
+    {
+      "path": "src/shaders/neuform-isolated/NeuformIsolatedEffects.tsx",
+      "localPath": "code/src/shaders/neuform-isolated/NeuformIsolatedEffects.tsx",
+      "bytes": 93888
+    },
+    {
+      "path": "src/shaders/neuform-isolated/sources/floating-dots-cta.html",
+      "localPath": "code/src/shaders/neuform-isolated/sources/floating-dots-cta.html",
+      "bytes": 9054
+    },
+    {
+      "path": "src/shaders/threeui.css",
+      "localPath": "code/src/shaders/threeui.css",
+      "bytes": 40715
+    }
+  ],
+  "assets": [],
+  "usage": "<FloatingDotsCta />"
+}

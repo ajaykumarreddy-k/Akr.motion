@@ -8,7 +8,9 @@ const LANDING_ROOT = path.resolve(__dirname, '..');
 const WORKSPACE_ROOT = path.resolve(LANDING_ROOT, '..');
 const RECRATION_DIR = path.join(WORKSPACE_ROOT, 'recration');
 const PROMPT_LIB_DIR = path.join(WORKSPACE_ROOT, 'Prompt-Lib');
+const THREE_UI_DIR = path.join(WORKSPACE_ROOT, 'three-ui');
 const PUBLIC_RECRATIONS_DIR = path.join(LANDING_ROOT, 'public', 'recrations');
+const PUBLIC_THREE_UI_DIR = path.join(LANDING_ROOT, 'public', 'three-ui');
 const PUBLIC_DATA_DIR = path.join(LANDING_ROOT, 'public', 'data');
 const PUBLIC_VENDOR_DIR = path.join(LANDING_ROOT, 'public', 'vendor');
 const GENERATED_DIR = path.join(LANDING_ROOT, 'src', 'generated');
@@ -280,6 +282,50 @@ async function collectMarkdownFiles(dir, baseDir) {
   return results;
 }
 
+async function copyDirRaw(src, dest) {
+  await fs.mkdir(dest, { recursive: true });
+  const entries = await fs.readdir(src, { withFileTypes: true });
+  for (const entry of entries) {
+    if (SKIP_COPY_NAMES.has(entry.name)) continue;
+    const srcPath = path.join(src, entry.name);
+    const destPath = path.join(dest, entry.name);
+    if (entry.isDirectory()) {
+      await copyDirRaw(srcPath, destPath);
+    } else if (entry.isFile()) {
+      await fs.copyFile(srcPath, destPath);
+    }
+  }
+}
+
+async function syncThreeUI() {
+  await fs.rm(PUBLIC_THREE_UI_DIR, { recursive: true, force: true });
+  if (!existsSync(THREE_UI_DIR)) return [];
+
+  await copyDirRaw(THREE_UI_DIR, PUBLIC_THREE_UI_DIR);
+
+  const rawCatalogPath = path.join(THREE_UI_DIR, 'catalog.json');
+  if (!existsSync(rawCatalogPath)) return [];
+  const rawCatalog = JSON.parse(await fs.readFile(rawCatalogPath, 'utf8'));
+
+  return rawCatalog.map((item) => ({
+    id: item.id,
+    label: item.label || item.id,
+    category: item.category || 'Other',
+    description: item.description || '',
+    runtime: item.runtime || '',
+    importName: item.importName || item.id,
+    usage: item.usage || `<${item.importName || item.id} />`,
+    variants: item.variants || [],
+    previewUrl: item.previewImage ? `/three-ui/items/${item.id}/${item.previewImage}` : '',
+    skillUrl: `/three-ui/items/${item.id}/SKILL.md`,
+    usageUrl: `/three-ui/items/${item.id}/usage.md`,
+    files: (item.files || []).map((f) => ({
+      path: f.path,
+      url: `/three-ui/items/${item.id}/${f.localPath}`,
+    })),
+  }));
+}
+
 async function main() {
   await fs.mkdir(GENERATED_DIR, { recursive: true });
   await fs.rm(PUBLIC_DATA_DIR, { recursive: true, force: true });
@@ -287,6 +333,14 @@ async function main() {
   await syncVendor();
   const recrations = await syncRecrations();
   const prompts = await collectMarkdownFiles(PROMPT_LIB_DIR, PROMPT_LIB_DIR);
+  const threeui = await syncThreeUI();
+  if (threeui.length > 0) {
+    await fs.writeFile(
+      path.join(PUBLIC_THREE_UI_DIR, 'ui-catalog.json'),
+      JSON.stringify(threeui),
+      'utf8'
+    );
+  }
 
   const rootReadmePath = path.join(WORKSPACE_ROOT, 'README.md');
   let rootReadmeUrl = '';
@@ -300,6 +354,11 @@ async function main() {
     generatedAt: new Date().toISOString(),
     projectName: 'akr.motion',
     rootReadmeUrl,
+    threeuiSkillUrl: existsSync(path.join(THREE_UI_DIR, 'reuse-skill-akrmade', 'SKILL.md'))
+      ? '/three-ui/reuse-skill-akrmade/SKILL.md'
+      : '',
+    threeuiCount: threeui.length,
+    threeuiCatalogUrl: threeui.length > 0 ? '/three-ui/ui-catalog.json' : '',
     recrations,
     prompts,
   };
@@ -311,7 +370,7 @@ async function main() {
   );
 
   console.log(
-    `[sync-catalog] Synced ${recrations.length} recrations and ${prompts.length} prompts into Landing-page.`
+    `[sync-catalog] Synced ${recrations.length} recrations, ${prompts.length} prompts, and ${threeui.length} three-ui items into Landing-page.`
   );
 }
 

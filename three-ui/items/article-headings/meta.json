@@ -1,0 +1,86 @@
+{
+  "id": "article-headings",
+  "label": "Article Headings",
+  "category": "Text Animation",
+  "description": "Three expressive text treatments collected in one family: a chromatic intro, a particle wordmark, and an audio-reactive identity lockup.",
+  "runtime": "DOM/CSS + Canvas 2D",
+  "importName": "TextAnimationCollection",
+  "sourceCommit": "5a736cd3c1f6f19802f61ebb10e1701b9f7aa26e / SHA-256 e14795f24ea8 / 8d2cfccf1140 / 26f0d8d04494 / 1545c354af8d",
+  "origin": "Sable V1 + owner-selected HTML + Neuform export",
+  "previewImage": "preview.jpg",
+  "thumbnailUrl": "https://threeui.com/thumbnails/article-headings.jpg",
+  "sourceBundleUrl": "https://threeui.com/source-code/article-headings.json",
+  "variants": [
+    "threeui-intro",
+    "particle-wordmark",
+    "audio-wordmark"
+  ],
+  "freeVariants": [
+    "threeui-intro",
+    "particle-wordmark",
+    "audio-wordmark"
+  ],
+  "files": [
+    {
+      "path": "src/shaders/article-headings/TextAnimationCollection.tsx",
+      "localPath": "code/src/shaders/article-headings/TextAnimationCollection.tsx",
+      "bytes": 2918
+    },
+    {
+      "path": "src/shaders/article-headings/ArticleHeadings.tsx",
+      "localPath": "code/src/shaders/article-headings/ArticleHeadings.tsx",
+      "bytes": 2004
+    },
+    {
+      "path": "src/shaders/article-headings/articleHeadingDecode.ts",
+      "localPath": "code/src/shaders/article-headings/articleHeadingDecode.ts",
+      "bytes": 3340
+    },
+    {
+      "path": "src/shaders/neuform-isolated/NeuformCraftEffects.tsx",
+      "localPath": "code/src/shaders/neuform-isolated/NeuformCraftEffects.tsx",
+      "bytes": 10720
+    },
+    {
+      "path": "src/shaders/neuform-isolated/sources/glassblown-neon.html",
+      "localPath": "code/src/shaders/neuform-isolated/sources/glassblown-neon.html",
+      "bytes": 17198
+    },
+    {
+      "path": "src/shaders/neuform-isolated/NeuformIsolatedEffects.tsx",
+      "localPath": "code/src/shaders/neuform-isolated/NeuformIsolatedEffects.tsx",
+      "bytes": 93888
+    },
+    {
+      "path": "src/shaders/neuform-isolated/sources/creator-studio-intro.html",
+      "localPath": "code/src/shaders/neuform-isolated/sources/creator-studio-intro.html",
+      "bytes": 57430
+    },
+    {
+      "path": "src/shaders/neuform-isolated/sources/epilude-footer.html",
+      "localPath": "code/src/shaders/neuform-isolated/sources/epilude-footer.html",
+      "bytes": 15643
+    },
+    {
+      "path": "src/shaders/neuform-isolated/sources/audio-wordmark.html",
+      "localPath": "code/src/shaders/neuform-isolated/sources/audio-wordmark.html",
+      "bytes": 17440
+    },
+    {
+      "path": "src/shaders/threeui.css",
+      "localPath": "code/src/shaders/threeui.css",
+      "bytes": 40715
+    }
+  ],
+  "assets": [
+    {
+      "path": "src/shaders/fonts/fragment-mono.woff2",
+      "url": "https://threeui.com/src/shaders/fonts/fragment-mono.woff2",
+      "mimeType": "font/woff2",
+      "bytes": 15176,
+      "sha256": "4f4dc27f4a770c0d02fde800daa836c8adc0d1e423b28da74baaf0d1cc3ab96c",
+      "downloaded": false
+    }
+  ],
+  "usage": "<TextAnimationCollection />"
+}

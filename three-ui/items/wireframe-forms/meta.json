@@ -1,0 +1,38 @@
+{
+  "id": "wireframe-forms",
+  "label": "Wireframe Forms",
+  "category": "UI Elements",
+  "description": "A family of rotating wireframe forms, with the cube, crossed cylinders, and nested sphere isolated as individual variants.",
+  "runtime": "Canvas 2D",
+  "importName": "WireframeForms",
+  "sourceCommit": "SHA-256 828c6a635b54",
+  "origin": "Neuform export",
+  "previewImage": "preview.jpg",
+  "thumbnailUrl": "https://threeui.com/thumbnails/wireframe-forms.jpg",
+  "sourceBundleUrl": "https://threeui.com/source-code/wireframe-forms.json",
+  "variants": [
+    "cube",
+    "cylinders",
+    "sphere"
+  ],
+  "freeVariants": [],
+  "files": [
+    {
+      "path": "src/shaders/neuform-isolated/NeuformBatchEffects.tsx",
+      "localPath": "code/src/shaders/neuform-isolated/NeuformBatchEffects.tsx",
+      "bytes": 41426
+    },
+    {
+      "path": "src/shaders/neuform-isolated/sources/wireframe-forms.html",
+      "localPath": "code/src/shaders/neuform-isolated/sources/wireframe-forms.html",
+      "bytes": 20626
+    },
+    {
+      "path": "src/shaders/threeui.css",
+      "localPath": "code/src/shaders/threeui.css",
+      "bytes": 40715
+    }
+  ],
+  "assets": [],
+  "usage": "<WireframeForms />"
+}

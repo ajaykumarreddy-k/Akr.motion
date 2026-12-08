@@ -1,0 +1,34 @@
+{
+  "id": "koi-studies",
+  "label": "Koi Studies",
+  "category": "CSS",
+  "description": "A tactile stack of three Japanese koi studies with CSS 3D depth, pointer tilt, drag and keyboard navigation, pixel-mask reveals, and animated halftone imagery.",
+  "runtime": "DOM + CSS 3D + Canvas 2D + WebGL",
+  "importName": "KoiStudies",
+  "sourceCommit": "SHA-256 32cf6493414a",
+  "origin": "Owner-supplied HTML Pages source",
+  "previewImage": "preview.jpg",
+  "thumbnailUrl": "https://threeui.com/thumbnails/koi-studies.jpg",
+  "sourceBundleUrl": "https://threeui.com/source-code/koi-studies.json",
+  "variants": [],
+  "freeVariants": [],
+  "files": [
+    {
+      "path": "src/shaders/koi-studies/KoiStudies.tsx",
+      "localPath": "code/src/shaders/koi-studies/KoiStudies.tsx",
+      "bytes": 1171
+    },
+    {
+      "path": "public/synthralos-halftone.html",
+      "localPath": "code/public/synthralos-halftone.html",
+      "bytes": 0
+    },
+    {
+      "path": "src/shaders/threeui.css",
+      "localPath": "code/src/shaders/threeui.css",
+      "bytes": 40715
+    }
+  ],
+  "assets": [],
+  "usage": "<KoiStudies />"
+}

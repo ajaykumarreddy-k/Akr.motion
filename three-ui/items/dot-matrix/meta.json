@@ -1,0 +1,34 @@
+{
+  "id": "dot-matrix",
+  "label": "Dot Matrix",
+  "category": "Three.js",
+  "description": "A cyan breathing dot matrix with radial depth fade and smoothed pointer drift, extracted from the exact Neuform uplink background.",
+  "runtime": "Three.js r128",
+  "importName": "DotMatrixBackground",
+  "sourceCommit": "SHA-256 de2d7aded998",
+  "origin": "Neuform export",
+  "previewImage": "preview.jpg",
+  "thumbnailUrl": "https://threeui.com/thumbnails/dot-matrix.jpg",
+  "sourceBundleUrl": "https://threeui.com/source-code/dot-matrix.json",
+  "variants": [],
+  "freeVariants": [],
+  "files": [
+    {
+      "path": "src/shaders/dot-matrix/DotMatrixBackground.tsx",
+      "localPath": "code/src/shaders/dot-matrix/DotMatrixBackground.tsx",
+      "bytes": 3754
+    },
+    {
+      "path": "src/shaders/dot-matrix/dotMatrixShaders.ts",
+      "localPath": "code/src/shaders/dot-matrix/dotMatrixShaders.ts",
+      "bytes": 1053
+    },
+    {
+      "path": "src/shaders/threeui.css",
+      "localPath": "code/src/shaders/threeui.css",
+      "bytes": 40715
+    }
+  ],
+  "assets": [],
+  "usage": "<DotMatrixBackground />"
+}

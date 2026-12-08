@@ -1,0 +1,71 @@
+{
+  "id": "elements",
+  "label": "Elements",
+  "category": "Backgrounds",
+  "description": "Water, lightning, fire, condensation, and a painterly generative tree collected as one elemental family across WebGL2 and Canvas 2D.",
+  "runtime": "Raw WebGL2 + Canvas 2D",
+  "importName": "ElementsCollection",
+  "sourceCommit": "SHA-256 7a6871fe99fa",
+  "origin": "Elemental Marks + HTML Pages + Neuform export",
+  "previewImage": "preview.jpg",
+  "thumbnailUrl": "https://threeui.com/thumbnails/elements.jpg",
+  "sourceBundleUrl": "https://threeui.com/source-code/elements.json",
+  "variants": [
+    "elemental-water",
+    "elemental-lightning",
+    "elemental-flame",
+    "condensation",
+    "generative-tree"
+  ],
+  "freeVariants": [
+    "elemental-water",
+    "elemental-lightning",
+    "elemental-flame",
+    "condensation",
+    "generative-tree"
+  ],
+  "files": [
+    {
+      "path": "src/shaders/elements/ElementsCollection.tsx",
+      "localPath": "code/src/shaders/elements/ElementsCollection.tsx",
+      "bytes": 1992
+    },
+    {
+      "path": "src/shaders/elements/ElementsBackground.tsx",
+      "localPath": "code/src/shaders/elements/ElementsBackground.tsx",
+      "bytes": 13838
+    },
+    {
+      "path": "src/shaders/elements/sources/elemental-marks.html",
+      "localPath": "code/src/shaders/elements/sources/elemental-marks.html",
+      "bytes": 34581
+    },
+    {
+      "path": "src/shaders/elements/GenerativeTree.tsx",
+      "localPath": "code/src/shaders/elements/GenerativeTree.tsx",
+      "bytes": 6354
+    },
+    {
+      "path": "src/shaders/elements/sources/generative-tree.html",
+      "localPath": "code/src/shaders/elements/sources/generative-tree.html",
+      "bytes": 20247
+    },
+    {
+      "path": "src/shaders/condensation/CondensationBackground.tsx",
+      "localPath": "code/src/shaders/condensation/CondensationBackground.tsx",
+      "bytes": 1803
+    },
+    {
+      "path": "src/shaders/condensation/condensationRenderer.ts",
+      "localPath": "code/src/shaders/condensation/condensationRenderer.ts",
+      "bytes": 6287
+    },
+    {
+      "path": "src/shaders/threeui.css",
+      "localPath": "code/src/shaders/threeui.css",
+      "bytes": 40715
+    }
+  ],
+  "assets": [],
+  "usage": "<ElementsCollection />"
+}

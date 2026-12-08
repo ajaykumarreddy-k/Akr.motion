@@ -1,0 +1,34 @@
+{
+  "id": "tactile-button",
+  "label": "Tactile Button",
+  "category": "Buttons",
+  "description": "The exact fluidic ambient background and tactile raw-WebGL button, isolated from page content.",
+  "runtime": "Raw WebGL + Canvas 2D",
+  "importName": "TactileButton",
+  "sourceCommit": "SHA-256 1811a6408fb0",
+  "origin": "Neuform export",
+  "previewImage": "preview.jpg",
+  "thumbnailUrl": "https://threeui.com/thumbnails/tactile-button.jpg",
+  "sourceBundleUrl": "https://threeui.com/source-code/tactile-button.json",
+  "variants": [],
+  "freeVariants": [],
+  "files": [
+    {
+      "path": "src/shaders/neuform-isolated/NeuformIsolatedEffects.tsx",
+      "localPath": "code/src/shaders/neuform-isolated/NeuformIsolatedEffects.tsx",
+      "bytes": 93888
+    },
+    {
+      "path": "src/shaders/neuform-isolated/sources/nexus-tactile.html",
+      "localPath": "code/src/shaders/neuform-isolated/sources/nexus-tactile.html",
+      "bytes": 17473
+    },
+    {
+      "path": "src/shaders/threeui.css",
+      "localPath": "code/src/shaders/threeui.css",
+      "bytes": 40715
+    }
+  ],
+  "assets": [],
+  "usage": "<TactileButton />"
+}

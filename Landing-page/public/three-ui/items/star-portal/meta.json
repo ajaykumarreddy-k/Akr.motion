@@ -1,0 +1,115 @@
+{
+  "id": "star-portal",
+  "label": "Shader Buttons",
+  "category": "Buttons",
+  "description": "Interactive shader, canvas, and material buttons with authored hover and press states.",
+  "runtime": "Raw WebGL + WebGL2 + Three.js + Canvas 2D + CSS",
+  "importName": "ShaderButtons",
+  "sourceCommit": "SHA-256 6f56c4f91814",
+  "origin": "Neuform + owner-selected HTML sources",
+  "previewImage": "preview.jpg",
+  "thumbnailUrl": "https://threeui.com/thumbnails/star-portal.jpg",
+  "sourceBundleUrl": "https://threeui.com/source-code/star-portal.json",
+  "variants": [
+    "star-portal",
+    "ignition-button",
+    "induction-button",
+    "plasma-button",
+    "tactile-button",
+    "thinking-button",
+    "raking-light-pill",
+    "liquid-glass",
+    "intelligence",
+    "holo-foil",
+    "particles",
+    "voice-orb",
+    "water",
+    "dither-hold",
+    "lava-lamp",
+    "gold",
+    "ink",
+    "glassy-split",
+    "generate-site",
+    "chrome-upload",
+    "book-a-demo",
+    "iridescent-glass",
+    "create-and-get-started",
+    "soft-surface",
+    "balloon",
+    "light-switch",
+    "start-growing",
+    "car-controls"
+  ],
+  "freeVariants": [
+    "star-portal",
+    "ignition-button",
+    "induction-button",
+    "plasma-button",
+    "tactile-button",
+    "thinking-button"
+  ],
+  "files": [
+    {
+      "path": "src/shaders/shader-buttons/ShaderButtons.tsx",
+      "localPath": "code/src/shaders/shader-buttons/ShaderButtons.tsx",
+      "bytes": 3627
+    },
+    {
+      "path": "src/shaders/shader-buttons/RakingLightPillButton.tsx",
+      "localPath": "code/src/shaders/shader-buttons/RakingLightPillButton.tsx",
+      "bytes": 10022
+    },
+    {
+      "path": "src/shaders/shader-buttons/SelectedButtonStudies.tsx",
+      "localPath": "code/src/shaders/shader-buttons/SelectedButtonStudies.tsx",
+      "bytes": 5103
+    },
+    {
+      "path": "src/shaders/neuform-isolated/NeuformIsolatedEffects.tsx",
+      "localPath": "code/src/shaders/neuform-isolated/NeuformIsolatedEffects.tsx",
+      "bytes": 93888
+    },
+    {
+      "path": "src/shaders/neuform-isolated/sources/imaginie-starfield.html",
+      "localPath": "code/src/shaders/neuform-isolated/sources/imaginie-starfield.html",
+      "bytes": 18018
+    },
+    {
+      "path": "src/shaders/neuform-isolated/sources/ignition-terminal.html",
+      "localPath": "code/src/shaders/neuform-isolated/sources/ignition-terminal.html",
+      "bytes": 12813
+    },
+    {
+      "path": "src/shaders/neuform-isolated/sources/valence-core.html",
+      "localPath": "code/src/shaders/neuform-isolated/sources/valence-core.html",
+      "bytes": 19010
+    },
+    {
+      "path": "src/shaders/neuform-isolated/sources/aetheris-labs.html",
+      "localPath": "code/src/shaders/neuform-isolated/sources/aetheris-labs.html",
+      "bytes": 15926
+    },
+    {
+      "path": "src/shaders/neuform-isolated/sources/nexus-tactile.html",
+      "localPath": "code/src/shaders/neuform-isolated/sources/nexus-tactile.html",
+      "bytes": 17473
+    },
+    {
+      "path": "src/shaders/neuform-isolated/sources/thinking-button.html",
+      "localPath": "code/src/shaders/neuform-isolated/sources/thinking-button.html",
+      "bytes": 11664
+    },
+    {
+      "path": "src/shaders/shader-buttons/sources/button-index.html",
+      "localPath": "code/src/shaders/shader-buttons/sources/button-index.html",
+      "bytes": 787537
+    },
+    {
+      "path": "src/shaders/threeui.css",
+      "localPath": "code/src/shaders/threeui.css",
+      "bytes": 40715
+    }
+  ],
+  "assets": [],
+  "usage": "<ShaderButtons />"
+}

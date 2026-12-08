@@ -1,7 +1,10 @@
 {
-  "generatedAt": "2026-12-08T21:09:35.424Z",
+  "generatedAt": "2026-12-08T21:55:24.424Z",
   "projectName": "akr.motion",
   "rootReadmeUrl": "/data/root-readme.md",
+  "threeuiSkillUrl": "/three-ui/reuse-skill-akrmade/SKILL.md",
+  "threeuiCount": 130,
+  "threeuiCatalogUrl": "/three-ui/ui-catalog.json",
   "recrations": [
     {
       "id": "3d-view-any-site",
@@ -187,7 +190,7 @@
       "filename": "Deploy-skill.md",
       "relativePath": "Skills/Deploy-skill.md",
       "title": "Deploy-skill",
-      "description": "Motion prompt specification (Skills/Deploy-skill.md)",
+      "description": "---",
       "contentUrl": "/data/prompts/skills-deploy-skill.md"
     }
   ]

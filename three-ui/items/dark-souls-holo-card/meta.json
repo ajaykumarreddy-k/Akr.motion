@@ -1,0 +1,42 @@
+{
+  "id": "dark-souls-holo-card",
+  "label": "Dark Souls Holo Card",
+  "category": "Hero",
+  "description": "The Ashen One holographic trading card beside a candlelit sword shrine, with engraved gold borders, layered foil, drifting embers, pointer-reactive lighting, and tactile tilt, rotation, and flip controls.",
+  "runtime": "Full HTML + Three.js r180 + custom GLSL + embedded models and textures",
+  "importName": "DarkSoulsHoloCard",
+  "sourceCommit": "SHA-256 4373734e87a1",
+  "origin": "Owner-supplied Dark Souls holo card HTML",
+  "previewImage": "preview.jpg",
+  "thumbnailUrl": "https://threeui.com/thumbnails/dark-souls-holo-card.jpg",
+  "sourceBundleUrl": "https://threeui.com/source-code/dark-souls-holo-card.json",
+  "variants": [
+    "ashen-one",
+    "cindermane"
+  ],
+  "freeVariants": [],
+  "files": [
+    {
+      "path": "src/shaders/dark-souls-holo-card/DarkSoulsHoloCard.tsx",
+      "localPath": "code/src/shaders/dark-souls-holo-card/DarkSoulsHoloCard.tsx",
+      "bytes": 3293
+    },
+    {
+      "path": "public/landing-pages/dark-souls-holo-card.html",
+      "localPath": "code/public/landing-pages/dark-souls-holo-card.html",
+      "bytes": 0
+    },
+    {
+      "path": "public/landing-pages/dark-souls-holo-card-cindermane.html",
+      "localPath": "code/public/landing-pages/dark-souls-holo-card-cindermane.html",
+      "bytes": 0
+    },
+    {
+      "path": "src/shaders/threeui.css",
+      "localPath": "code/src/shaders/threeui.css",
+      "bytes": 40715
+    }
+  ],
+  "assets": [],
+  "usage": "<DarkSoulsHoloCard />"
+}

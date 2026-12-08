@@ -1,0 +1,34 @@
+{
+  "id": "ripple-study",
+  "label": "Ripple",
+  "category": "Text Animation",
+  "description": "A full-frame 24 \u00c3\u0097 24 glyph field where clicks send weighted typographic wavefronts through the seeded character grid on synchronized light and dark surfaces.",
+  "runtime": "Canvas 2D",
+  "importName": "RippleStudy",
+  "sourceCommit": "SHA-256 e5d01ff0fc47",
+  "origin": "Text on a Path",
+  "previewImage": "preview.jpg",
+  "thumbnailUrl": "https://threeui.com/thumbnails/ripple-study.jpg",
+  "sourceBundleUrl": "https://threeui.com/source-code/ripple-study.json",
+  "variants": [],
+  "freeVariants": [],
+  "files": [
+    {
+      "path": "src/shaders/text-path-studies/TextPathStudies.tsx",
+      "localPath": "code/src/shaders/text-path-studies/TextPathStudies.tsx",
+      "bytes": 10892
+    },
+    {
+      "path": "src/shaders/text-path-studies/sources/text-on-a-path.html",
+      "localPath": "code/src/shaders/text-path-studies/sources/text-on-a-path.html",
+      "bytes": 15502
+    },
+    {
+      "path": "src/shaders/threeui.css",
+      "localPath": "code/src/shaders/threeui.css",
+      "bytes": 40715
+    }
+  ],
+  "assets": [],
+  "usage": "<RippleStudy />"
+}

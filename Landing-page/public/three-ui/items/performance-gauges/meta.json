@@ -1,0 +1,39 @@
+{
+  "id": "performance-gauges",
+  "label": "Performance Gauges",
+  "category": "CSS",
+  "description": "Four layered CSS instruments \u00e2\u0080\u0094 tachometer, speedometer, turbo boost, and EV power \u00e2\u0080\u0094 each isolated to one full-bleed dial with polar tick geometry, scale bands, and a self-testing needle sweep.",
+  "runtime": "DOM + CSS",
+  "importName": "PerformanceGauges",
+  "sourceCommit": "SHA-256 2dc25058fc85",
+  "origin": "Neuform export",
+  "previewImage": "preview.jpg",
+  "thumbnailUrl": "https://threeui.com/thumbnails/performance-gauges.jpg",
+  "sourceBundleUrl": "https://threeui.com/source-code/performance-gauges.json",
+  "variants": [
+    "tachometer",
+    "speedometer",
+    "boost",
+    "power"
+  ],
+  "freeVariants": [],
+  "files": [
+    {
+      "path": "src/shaders/neuform-isolated/NeuformIsolatedEffects.tsx",
+      "localPath": "code/src/shaders/neuform-isolated/NeuformIsolatedEffects.tsx",
+      "bytes": 93888
+    },
+    {
+      "path": "src/shaders/neuform-isolated/sources/performance-gauges.html",
+      "localPath": "code/src/shaders/neuform-isolated/sources/performance-gauges.html",
+      "bytes": 45113
+    },
+    {
+      "path": "src/shaders/threeui.css",
+      "localPath": "code/src/shaders/threeui.css",
+      "bytes": 40715
+    }
+  ],
+  "assets": [],
+  "usage": "<PerformanceGauges />"
+}

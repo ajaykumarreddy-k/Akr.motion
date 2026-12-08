@@ -1,0 +1,34 @@
+{
+  "id": "ember-storm",
+  "label": "Ember Storm",
+  "category": "Three.js",
+  "description": "The exact 12,000-particle Three.js ember vortex with additive heat grading, flicker, and visibility-aware lifecycle.",
+  "runtime": "Three.js r160",
+  "importName": "EmberStorm",
+  "sourceCommit": "SHA-256 e3badd0308b5",
+  "origin": "Neuform export",
+  "previewImage": "preview.jpg",
+  "thumbnailUrl": "https://threeui.com/thumbnails/ember-storm.jpg",
+  "sourceBundleUrl": "https://threeui.com/source-code/ember-storm.json",
+  "variants": [],
+  "freeVariants": [],
+  "files": [
+    {
+      "path": "src/shaders/neuform-isolated/NeuformCraftEffects.tsx",
+      "localPath": "code/src/shaders/neuform-isolated/NeuformCraftEffects.tsx",
+      "bytes": 10720
+    },
+    {
+      "path": "src/shaders/neuform-isolated/sources/aeonix-ember-storm.html",
+      "localPath": "code/src/shaders/neuform-isolated/sources/aeonix-ember-storm.html",
+      "bytes": 29441
+    },
+    {
+      "path": "src/shaders/threeui.css",
+      "localPath": "code/src/shaders/threeui.css",
+      "bytes": 40715
+    }
+  ],
+  "assets": [],
+  "usage": "<EmberStorm />"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "cloud-field",
+  "label": "Cloud Field",
+  "category": "Backgrounds",
+  "description": "The complete raw-WebGL cloud migration background isolated at its exact source renderer boundary.",
+  "runtime": "Raw WebGL",
+  "importName": "CloudField",
+  "sourceCommit": "SHA-256 c5a8085b413d",
+  "origin": "Neuform export",
+  "previewImage": "preview.jpg",
+  "thumbnailUrl": "https://threeui.com/thumbnails/cloud-field.jpg",
+  "sourceBundleUrl": "https://threeui.com/source-code/cloud-field.json",
+  "variants": [],
+  "freeVariants": [],
+  "files": [
+    {
+      "path": "src/shaders/neuform-isolated/NeuformIsolatedEffects.tsx",
+      "localPath": "code/src/shaders/neuform-isolated/NeuformIsolatedEffects.tsx",
+      "bytes": 93888
+    },
+    {
+      "path": "src/shaders/neuform-isolated/sources/strata-cloud.html",
+      "localPath": "code/src/shaders/neuform-isolated/sources/strata-cloud.html",
+      "bytes": 23819
+    },
+    {
+      "path": "src/shaders/threeui.css",
+      "localPath": "code/src/shaders/threeui.css",
+      "bytes": 40715
+    }
+  ],
+  "assets": [],
+  "usage": "<CloudField />"
+}

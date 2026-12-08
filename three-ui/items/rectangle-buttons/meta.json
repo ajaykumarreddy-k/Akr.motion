@@ -1,0 +1,187 @@
+{
+  "id": "rectangle-buttons",
+  "label": "Rectangle Buttons",
+  "category": "Buttons",
+  "description": "Twenty-four authored rectangle-button and animated CTA treatments collected into one family.",
+  "runtime": "DOM + CSS",
+  "importName": "RectangleButtons",
+  "sourceCommit": "SHA-256 ff30e28c2781",
+  "origin": "HTML Pages",
+  "previewImage": "preview.jpg",
+  "thumbnailUrl": "https://threeui.com/thumbnails/rectangle-buttons.jpg",
+  "sourceBundleUrl": "https://threeui.com/source-code/rectangle-buttons.json",
+  "variants": [
+    "dark-pill",
+    "launch-button",
+    "dot-border-button",
+    "floating-dots-cta",
+    "sliding-text-cta",
+    "gradient-beam-cta",
+    "gradient-pill-button",
+    "generate-button",
+    "glassmorphism-cta",
+    "spinning-border-button",
+    "gradient-cta",
+    "lumen-cta",
+    "lumen-cta-ghost",
+    "trochil-signal",
+    "attune-thermal",
+    "tideform-outline",
+    "understory-arrow-pill",
+    "meridian-keycap-primary",
+    "meridian-keycap-secondary",
+    "halvorsen-arrow-pill",
+    "aster-glass-access",
+    "aster-glass-arrow",
+    "ember-keycap",
+    "bloom-outline-button"
+  ],
+  "freeVariants": [
+    "launch-button",
+    "dot-border-button",
+    "floating-dots-cta",
+    "sliding-text-cta",
+    "gradient-beam-cta",
+    "gradient-pill-button",
+    "generate-button",
+    "glassmorphism-cta",
+    "spinning-border-button",
+    "gradient-cta",
+    "lumen-cta"
+  ],
+  "files": [
+    {
+      "path": "src/shaders/rectangle-buttons/RectangleButtons.tsx",
+      "localPath": "code/src/shaders/rectangle-buttons/RectangleButtons.tsx",
+      "bytes": 39715
+    },
+    {
+      "path": "src/shaders/section-elements/SectionElements.tsx",
+      "localPath": "code/src/shaders/section-elements/SectionElements.tsx",
+      "bytes": 35598
+    },
+    {
+      "path": "src/shaders/section-elements/section-elements.css",
+      "localPath": "code/src/shaders/section-elements/section-elements.css",
+      "bytes": 56857
+    },
+    {
+      "path": "src/shaders/neuform-isolated/NeuformIsolatedEffects.tsx",
+      "localPath": "code/src/shaders/neuform-isolated/NeuformIsolatedEffects.tsx",
+      "bytes": 93888
+    },
+    {
+      "path": "src/shaders/neuform-isolated/sources/launch-button.html",
+      "localPath": "code/src/shaders/neuform-isolated/sources/launch-button.html",
+      "bytes": 5289
+    },
+    {
+      "path": "src/shaders/neuform-isolated/sources/dot-border-button.html",
+      "localPath": "code/src/shaders/neuform-isolated/sources/dot-border-button.html",
+      "bytes": 12243
+    },
+    {
+      "path": "src/shaders/neuform-isolated/sources/floating-dots-cta.html",
+      "localPath": "code/src/shaders/neuform-isolated/sources/floating-dots-cta.html",
+      "bytes": 9054
+    },
+    {
+      "path": "src/shaders/neuform-isolated/sources/sliding-text-cta.html",
+      "localPath": "code/src/shaders/neuform-isolated/sources/sliding-text-cta.html",
+      "bytes": 5846
+    },
+    {
+      "path": "src/shaders/neuform-isolated/sources/gradient-beam-cta.html",
+      "localPath": "code/src/shaders/neuform-isolated/sources/gradient-beam-cta.html",
+      "bytes": 6428
+    },
+    {
+      "path": "src/shaders/neuform-isolated/sources/gradient-pill-button.html",
+      "localPath": "code/src/shaders/neuform-isolated/sources/gradient-pill-button.html",
+      "bytes": 5828
+    },
+    {
+      "path": "src/shaders/neuform-isolated/sources/generate-button.html",
+      "localPath": "code/src/shaders/neuform-isolated/sources/generate-button.html",
+      "bytes": 15542
+    },
+    {
+      "path": "src/shaders/neuform-isolated/sources/glassmorphism-cta.html",
+      "localPath": "code/src/shaders/neuform-isolated/sources/glassmorphism-cta.html",
+      "bytes": 8068
+    },
+    {
+      "path": "src/shaders/neuform-isolated/sources/spinning-border-button.html",
+      "localPath": "code/src/shaders/neuform-isolated/sources/spinning-border-button.html",
+      "bytes": 5607
+    },
+    {
+      "path": "src/shaders/neuform-isolated/sources/gradient-cta.html",
+      "localPath": "code/src/shaders/neuform-isolated/sources/gradient-cta.html",
+      "bytes": 5356
+    },
+    {
+      "path": "src/shaders/lumen-cta/LumenCta.tsx",
+      "localPath": "code/src/shaders/lumen-cta/LumenCta.tsx",
+      "bytes": 2229
+    },
+    {
+      "path": "src/shaders/lumen-cta/lumen-cta.css",
+      "localPath": "code/src/shaders/lumen-cta/lumen-cta.css",
+      "bytes": 2938
+    },
+    {
+      "path": "src/shaders/lumen-cta/sources/lumen.html",
+      "localPath": "code/src/shaders/lumen-cta/sources/lumen.html",
+      "bytes": 33252
+    },
+    {
+      "path": "src/shaders/threeui.css",
+      "localPath": "code/src/shaders/threeui.css",
+      "bytes": 40715
+    }
+  ],
+  "assets": [
+    {
+      "path": "src/shaders/section-elements/assets/sf-light.woff2",
+      "url": "https://threeui.com/src/shaders/section-elements/assets/sf-light.woff2",
+      "mimeType": "font/woff2",
+      "bytes": 42420,
+      "sha256": "839aeb08fa40d65bb15375f966694ba84ea734a86307e6894005a85597e8ff98",
+      "downloaded": false
+    },
+    {
+      "path": "src/shaders/section-elements/assets/sf-regular.woff2",
+      "url": "https://threeui.com/src/shaders/section-elements/assets/sf-regular.woff2",
+      "mimeType": "font/woff2",
+      "bytes": 36296,
+      "sha256": "14a89688aab531bfbf3ace6d2e80f3bab95e9bbd8d6a96c6a5a8fcdcd3dba0f2",
+      "downloaded": false
+    },
+    {
+      "path": "src/shaders/section-elements/assets/sf-medium.woff2",
+      "url": "https://threeui.com/src/shaders/section-elements/assets/sf-medium.woff2",
+      "mimeType": "font/woff2",
+      "bytes": 41808,
+      "sha256": "ef8ab5de42a601c6258d5a196ca95b41153c30050fc8dcae01ac2124d7883cf6",
+      "downloaded": false
+    },
+    {
+      "path": "src/shaders/section-elements/assets/sf-semibold.woff2",
+      "url": "https://threeui.com/src/shaders/section-elements/assets/sf-semibold.woff2",
+      "mimeType": "font/woff2",
+      "bytes": 42084,
+      "sha256": "4a2bbcd0a3f5772503ad26bf9d3d1147c8a03841f8613a71005948a55058faa3",
+      "downloaded": false
+    },
+    {
+      "path": "src/shaders/section-elements/assets/sf-bold.woff2",
+      "url": "https://threeui.com/src/shaders/section-elements/assets/sf-bold.woff2",
+      "mimeType": "font/woff2",
+      "bytes": 40116,
+      "sha256": "bf987268f3fe5aa2497ba50e446a24d27c2983ef14e708251b89b2bc695e52c9",
+      "downloaded": false
+    }
+  ],
+  "usage": "<RectangleButtons />"
+}

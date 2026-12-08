@@ -1,0 +1,39 @@
+{
+  "id": "vanta-rift-expedition-button",
+  "label": "Vanta Rift \u00c2\u00b7 Expedition Button",
+  "category": "Buttons",
+  "description": "A compact expedition button with the authored rolling label and arrow.",
+  "runtime": "Authored HTML, CSS and JavaScript",
+  "importName": "VantaRiftExpeditionButton",
+  "sourceCommit": "sha256:3eae5e171983789934d83685d683ba966cc1be11496df7064797792aa1c19036",
+  "origin": "public/buttons/vanta-rift-expedition-button.html",
+  "previewImage": "preview.jpg",
+  "thumbnailUrl": "https://threeui.com/thumbnails/vanta-rift-expedition-button.jpg",
+  "sourceBundleUrl": "https://threeui.com/source-code/vanta-rift-expedition-button.json",
+  "variants": [],
+  "freeVariants": [],
+  "files": [
+    {
+      "path": "src/shaders/aura-weekly-november-2026/VantaRiftExpeditionButton.tsx",
+      "localPath": "code/src/shaders/aura-weekly-november-2026/VantaRiftExpeditionButton.tsx",
+      "bytes": 304
+    },
+    {
+      "path": "src/shaders/aura-weekly-november-2026/AuraWeeklyDocument.tsx",
+      "localPath": "code/src/shaders/aura-weekly-november-2026/AuraWeeklyDocument.tsx",
+      "bytes": 652
+    },
+    {
+      "path": "public/buttons/vanta-rift-expedition-button.html",
+      "localPath": "code/public/buttons/vanta-rift-expedition-button.html",
+      "bytes": 3361
+    },
+    {
+      "path": "src/shaders/threeui.css",
+      "localPath": "code/src/shaders/threeui.css",
+      "bytes": 40715
+    }
+  ],
+  "assets": [],
+  "usage": "<VantaRiftExpeditionButton />"
+}

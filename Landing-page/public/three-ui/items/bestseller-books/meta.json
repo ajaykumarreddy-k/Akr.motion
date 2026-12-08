@@ -1,0 +1,129 @@
+{
+  "id": "bestseller-books",
+  "label": "Bestseller Books",
+  "category": "3D Assets",
+  "description": "Three dimensional field manuals with animated artwork, layered paper edges, and a gently opening cover. Extracted from bestsellers-book-showcase.",
+  "runtime": "CSS 3D + cover video",
+  "importName": "BestsellerBooks",
+  "sourceCommit": "sha256:7c1ed1ca4a4c58f1c33956c84edd8f7ba450ea0312df718701e634a207568138",
+  "origin": "Extracted from bestsellers-book-showcase",
+  "previewImage": "preview.jpg",
+  "thumbnailUrl": "https://threeui.com/thumbnails/bestseller-books.jpg",
+  "sourceBundleUrl": "https://threeui.com/source-code/bestseller-books.json",
+  "variants": [],
+  "freeVariants": [],
+  "files": [
+    {
+      "path": "src/shaders/bestseller-books/BestsellerBooks.tsx",
+      "localPath": "code/src/shaders/bestseller-books/BestsellerBooks.tsx",
+      "bytes": 343
+    },
+    {
+      "path": "src/shaders/book-asset-host/BookAssetHost.tsx",
+      "localPath": "code/src/shaders/book-asset-host/BookAssetHost.tsx",
+      "bytes": 2098
+    },
+    {
+      "path": "public/3d-assets/books/bestsellers/assets.js",
+      "localPath": "code/public/3d-assets/books/bestsellers/assets.js",
+      "bytes": 0
+    },
+    {
+      "path": "public/3d-assets/books/bestsellers/book.css",
+      "localPath": "code/public/3d-assets/books/bestsellers/book.css",
+      "bytes": 0
+    },
+    {
+      "path": "public/3d-assets/books/bestsellers/editions.js",
+      "localPath": "code/public/3d-assets/books/bestsellers/editions.js",
+      "bytes": 0
+    },
+    {
+      "path": "public/3d-assets/books/bestsellers/preview.html",
+      "localPath": "code/public/3d-assets/books/bestsellers/preview.html",
+      "bytes": 0
+    },
+    {
+      "path": "public/3d-assets/books/bestsellers/viewer.js",
+      "localPath": "code/public/3d-assets/books/bestsellers/viewer.js",
+      "bytes": 0
+    },
+    {
+      "path": "public/3d-assets/books/runtime/style.css",
+      "localPath": "code/public/3d-assets/books/runtime/style.css",
+      "bytes": 0
+    },
+    {
+      "path": "public/3d-assets/books/runtime/resources.js",
+      "localPath": "code/public/3d-assets/books/runtime/resources.js",
+      "bytes": 0
+    },
+    {
+      "path": "public/3d-assets/books/bestsellers/README.md",
+      "localPath": "code/public/3d-assets/books/bestsellers/README.md",
+      "bytes": 0
+    },
+    {
+      "path": "src/shaders/threeui.css",
+      "localPath": "code/src/shaders/threeui.css",
+      "bytes": 40715
+    }
+  ],
+  "assets": [
+    {
+      "path": "public/3d-assets/books/bestsellers/assets/5f73c2c9094bbeef04fdc241909a4672235142882112ec15c6d130f89bf5fd16.jpg",
+      "url": "https://threeui.com/3d-assets/books/bestsellers/assets/5f73c2c9094bbeef04fdc241909a4672235142882112ec15c6d130f89bf5fd16.jpg",
+      "mimeType": "image/jpeg",
+      "bytes": 201635,
+      "sha256": "5f73c2c9094bbeef04fdc241909a4672235142882112ec15c6d130f89bf5fd16",
+      "downloaded": true,
+      "localPath": "assets/public/3d-assets/books/bestsellers/assets/5f73c2c9094bbeef04fdc241909a4672235142882112ec15c6d130f89bf5fd16.jpg"
+    },
+    {
+      "path": "public/3d-assets/books/bestsellers/assets/6b3318cc6a7da610e3a55369131b20a2419cda826d558da09da284f09582956d.mp4",
+      "url": "https://threeui.com/3d-assets/books/bestsellers/assets/6b3318cc6a7da610e3a55369131b20a2419cda826d558da09da284f09582956d.mp4",
+      "mimeType": "video/mp4",
+      "bytes": 714922,
+      "sha256": "6b3318cc6a7da610e3a55369131b20a2419cda826d558da09da284f09582956d",
+      "downloaded": true,
+      "localPath": "assets/public/3d-assets/books/bestsellers/assets/6b3318cc6a7da610e3a55369131b20a2419cda826d558da09da284f09582956d.mp4"
+    },
+    {
+      "path": "public/3d-assets/books/bestsellers/assets/76a7b0b20e4992f91bb5febf2fa8edd2d33fd4b7bb0cda5f8ae0fffdff9d5a7e.mp4",
+      "url": "https://threeui.com/3d-assets/books/bestsellers/assets/76a7b0b20e4992f91bb5febf2fa8edd2d33fd4b7bb0cda5f8ae0fffdff9d5a7e.mp4",
+      "mimeType": "video/mp4",
+      "bytes": 644687,
+      "sha256": "76a7b0b20e4992f91bb5febf2fa8edd2d33fd4b7bb0cda5f8ae0fffdff9d5a7e",
+      "downloaded": true,
+      "localPath": "assets/public/3d-assets/books/bestsellers/assets/76a7b0b20e4992f91bb5febf2fa8edd2d33fd4b7bb0cda5f8ae0fffdff9d5a7e.mp4"
+    },
+    {
+      "path": "public/3d-assets/books/bestsellers/assets/99df6a45ad1f9dd7e47b65c064df0ae58c7c22069fadd9aa896754c3bad27123.jpg",
+      "url": "https://threeui.com/3d-assets/books/bestsellers/assets/99df6a45ad1f9dd7e47b65c064df0ae58c7c22069fadd9aa896754c3bad27123.jpg",
+      "mimeType": "image/jpeg",
+      "bytes": 290078,
+      "sha256": "99df6a45ad1f9dd7e47b65c064df0ae58c7c22069fadd9aa896754c3bad27123",
+      "downloaded": true,
+      "localPath": "assets/public/3d-assets/books/bestsellers/assets/99df6a45ad1f9dd7e47b65c064df0ae58c7c22069fadd9aa896754c3bad27123.jpg"
+    },
+    {
+      "path": "public/3d-assets/books/bestsellers/assets/aabcdc51e4d9f6c4cbf6656bbd3447d6b50814507395f9e5bd0efecd7c1b22b3.mp4",
+      "url": "https://threeui.com/3d-assets/books/bestsellers/assets/aabcdc51e4d9f6c4cbf6656bbd3447d6b50814507395f9e5bd0efecd7c1b22b3.mp4",
+      "mimeType": "video/mp4",
+      "bytes": 483143,
+      "sha256": "aabcdc51e4d9f6c4cbf6656bbd3447d6b50814507395f9e5bd0efecd7c1b22b3",
+      "downloaded": true,
+      "localPath": "assets/public/3d-assets/books/bestsellers/assets/aabcdc51e4d9f6c4cbf6656bbd3447d6b50814507395f9e5bd0efecd7c1b22b3.mp4"
+    },
+    {
+      "path": "public/3d-assets/books/bestsellers/assets/eafc13621b9605d30356b7d4396072b2593a46e0c47c96d17ba60ca03d98f925.jpg",
+      "url": "https://threeui.com/3d-assets/books/bestsellers/assets/eafc13621b9605d30356b7d4396072b2593a46e0c47c96d17ba60ca03d98f925.jpg",
+      "mimeType": "image/jpeg",
+      "bytes": 284674,
+      "sha256": "eafc13621b9605d30356b7d4396072b2593a46e0c47c96d17ba60ca03d98f925",
+      "downloaded": true,
+      "localPath": "assets/public/3d-assets/books/bestsellers/assets/eafc13621b9605d30356b7d4396072b2593a46e0c47c96d17ba60ca03d98f925.jpg"
+    }
+  ],
+  "usage": "<BestsellerBooks />"
+}

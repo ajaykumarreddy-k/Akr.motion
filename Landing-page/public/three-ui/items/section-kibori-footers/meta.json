@@ -1,0 +1,176 @@
+{
+  "id": "section-kibori-footers",
+  "label": "Kibori \u00e2\u0080\u0094 Have Something Made",
+  "category": "Sections",
+  "description": "A paper-textured studio footer with a moving torn edge, project invitation and newsletter form.",
+  "runtime": "Canvas 2D + DOM + CSS",
+  "importName": "SectionKiboriFooters",
+  "sourceCommit": "sha256:81d3014c0d164775817d6f77b0641199f3ccc5d7d10f861e1d9192a7a0c7cf8e",
+  "origin": "public/landing-pages/kibori.html",
+  "previewImage": "preview.jpg",
+  "thumbnailUrl": "https://threeui.com/thumbnails/section-kibori-footers.jpg",
+  "sourceBundleUrl": "https://threeui.com/source-code/section-kibori-footers.json",
+  "variants": [],
+  "freeVariants": [],
+  "files": [
+    {
+      "path": "src/shaders/landing-sections/SectionKiboriFooters.tsx",
+      "localPath": "code/src/shaders/landing-sections/SectionKiboriFooters.tsx",
+      "bytes": 271
+    },
+    {
+      "path": "src/shaders/landing-sections/ExtractedSection.tsx",
+      "localPath": "code/src/shaders/landing-sections/ExtractedSection.tsx",
+      "bytes": 2207
+    },
+    {
+      "path": "public/sections/section-kibori-footers.html",
+      "localPath": "code/public/sections/section-kibori-footers.html",
+      "bytes": 18337
+    },
+    {
+      "path": "public/sections/runtime.js",
+      "localPath": "code/public/sections/runtime.js",
+      "bytes": 5999
+    },
+    {
+      "path": "public/sections/section-kibori-footers-paper.js",
+      "localPath": "code/public/sections/section-kibori-footers-paper.js",
+      "bytes": 30345
+    },
+    {
+      "path": "src/shaders/threeui.css",
+      "localPath": "code/src/shaders/threeui.css",
+      "bytes": 40715
+    }
+  ],
+  "assets": [
+    {
+      "path": "public/landing-pages/kibori-assets/290e6267dd833bf5.woff2",
+      "url": "https://threeui.com/landing-pages/kibori-assets/290e6267dd833bf5.woff2",
+      "mimeType": "font/woff2",
+      "bytes": 11604,
+      "sha256": "290e6267dd833bf5f899eba4c29ad0a9b09dbe53f6075b18af38057159e1ff20",
+      "downloaded": true,
+      "localPath": "assets/public/landing-pages/kibori-assets/290e6267dd833bf5.woff2"
+    },
+    {
+      "path": "public/landing-pages/kibori-assets/3fdae1011669e390.woff2",
+      "url": "https://threeui.com/landing-pages/kibori-assets/3fdae1011669e390.woff2",
+      "mimeType": "font/woff2",
+      "bytes": 11764,
+      "sha256": "3fdae1011669e390ea55e782040804de1778292af1471d6fabc72533bdfbfe2b",
+      "downloaded": true,
+      "localPath": "assets/public/landing-pages/kibori-assets/3fdae1011669e390.woff2"
+    },
+    {
+      "path": "public/landing-pages/kibori-assets/547ad9fdaeb0ae43.woff2",
+      "url": "https://threeui.com/landing-pages/kibori-assets/547ad9fdaeb0ae43.woff2",
+      "mimeType": "font/woff2",
+      "bytes": 4972,
+      "sha256": "547ad9fdaeb0ae43487f4b8a02e47c36553c0c0cb73c8aa98f93b7b615f6b55d",
+      "downloaded": true,
+      "localPath": "assets/public/landing-pages/kibori-assets/547ad9fdaeb0ae43.woff2"
+    },
+    {
+      "path": "public/landing-pages/kibori-assets/5a51946dfffa8297.woff2",
+      "url": "https://threeui.com/landing-pages/kibori-assets/5a51946dfffa8297.woff2",
+      "mimeType": "font/woff2",
+      "bytes": 22128,
+      "sha256": "5a51946dfffa82972bc98745359c46761515641fda557c25116459a9f83da4a7",
+      "downloaded": true,
+      "localPath": "assets/public/landing-pages/kibori-assets/5a51946dfffa8297.woff2"
+    },
+    {
+      "path": "public/landing-pages/kibori-assets/5eb09b5ac0e28b67.woff2",
+      "url": "https://threeui.com/landing-pages/kibori-assets/5eb09b5ac0e28b67.woff2",
+      "mimeType": "font/woff2",
+      "bytes": 21032,
+      "sha256": "5eb09b5ac0e28b67c2f041c8ba6d244604ca0c0980d65912ab2d47fed84ddc31",
+      "downloaded": true,
+      "localPath": "assets/public/landing-pages/kibori-assets/5eb09b5ac0e28b67.woff2"
+    },
+    {
+      "path": "public/landing-pages/kibori-assets/6744a7f509ebc6ab.woff2",
+      "url": "https://threeui.com/landing-pages/kibori-assets/6744a7f509ebc6ab.woff2",
+      "mimeType": "font/woff2",
+      "bytes": 35000,
+      "sha256": "6744a7f509ebc6ab220a6cd4ea77e898adf014f03d88dcda5d45d8a9feefb4e9",
+      "downloaded": true,
+      "localPath": "assets/public/landing-pages/kibori-assets/6744a7f509ebc6ab.woff2"
+    },
+    {
+      "path": "public/landing-pages/kibori-assets/8909904ab6c872eb.woff2",
+      "url": "https://threeui.com/landing-pages/kibori-assets/8909904ab6c872eb.woff2",
+      "mimeType": "font/woff2",
+      "bytes": 23664,
+      "sha256": "8909904ab6c872eb994093482a88a28eca2cd95912d7b6fecd72103b0dc07edc",
+      "downloaded": true,
+      "localPath": "assets/public/landing-pages/kibori-assets/8909904ab6c872eb.woff2"
+    },
+    {
+      "path": "public/landing-pages/kibori-assets/c15ddd00a9927b56.woff2",
+      "url": "https://threeui.com/landing-pages/kibori-assets/c15ddd00a9927b56.woff2",
+      "mimeType": "font/woff2",
+      "bytes": 7776,
+      "sha256": "c15ddd00a9927b56f5c655a41f976f79bd848a20cce91fc14227751872a1cc27",
+      "downloaded": true,
+      "localPath": "assets/public/landing-pages/kibori-assets/c15ddd00a9927b56.woff2"
+    },
+    {
+      "path": "public/landing-pages/kibori-assets/d0014821252a8a77.woff2",
+      "url": "https://threeui.com/landing-pages/kibori-assets/d0014821252a8a77.woff2",
+      "mimeType": "font/woff2",
+      "bytes": 12384,
+      "sha256": "d0014821252a8a770bf7551641572f239a8ede83d75652d84fef0c3627751baf",
+      "downloaded": true,
+      "localPath": "assets/public/landing-pages/kibori-assets/d0014821252a8a77.woff2"
+    },
+    {
+      "path": "public/landing-pages/kibori-assets/eadedd9e13c25824.woff2",
+      "url": "https://threeui.com/landing-pages/kibori-assets/eadedd9e13c25824.woff2",
+      "mimeType": "font/woff2",
+      "bytes": 5264,
+      "sha256": "eadedd9e13c2582430a9fb1519eb86152fdabb483a6f66d90f8d8a52e977a1b7",
+      "downloaded": true,
+      "localPath": "assets/public/landing-pages/kibori-assets/eadedd9e13c25824.woff2"
+    },
+    {
+      "path": "public/landing-pages/kibori-assets/ef572f9187a8be01.woff2",
+      "url": "https://threeui.com/landing-pages/kibori-assets/ef572f9187a8be01.woff2",
+      "mimeType": "font/woff2",
+      "bytes": 10232,
+      "sha256": "ef572f9187a8be018d9d9c2c6b77c1f6cb2af4199f02fc16c292ea10ab25a2cc",
+      "downloaded": true,
+      "localPath": "assets/public/landing-pages/kibori-assets/ef572f9187a8be01.woff2"
+    },
+    {
+      "path": "public/landing-pages/kibori-assets/f0bb586459ce8f09.woff2",
+      "url": "https://threeui.com/landing-pages/kibori-assets/f0bb586459ce8f09.woff2",
+      "mimeType": "font/woff2",
+      "bytes": 7712,
+      "sha256": "f0bb586459ce8f09b238285040f17e3e9e9538b2c5a7aae0775194e33c36c3c3",
+      "downloaded": true,
+      "localPath": "assets/public/landing-pages/kibori-assets/f0bb586459ce8f09.woff2"
+    },
+    {
+      "path": "public/landing-pages/kibori-assets/kibori-atelier-seal-v2.webp",
+      "url": "https://threeui.com/landing-pages/kibori-assets/kibori-atelier-seal-v2.webp",
+      "mimeType": "image/webp",
+      "bytes": 199154,
+      "sha256": "9632d913de9cae7ff0868e7a483fbd4cd919a539c840e5f8541a74935fb5136c",
+      "downloaded": true,
+      "localPath": "assets/public/landing-pages/kibori-assets/kibori-atelier-seal-v2.webp"
+    },
+    {
+      "path": "public/landing-pages/kibori-assets/kibori-workshop-print-v2.webp",
+      "url": "https://threeui.com/landing-pages/kibori-assets/kibori-workshop-print-v2.webp",
+      "mimeType": "image/webp",
+      "bytes": 1631460,
+      "sha256": "dc88d8a5843d37abb762101b03b054bb92e81629b258b6749062173836f3e8b5",
+      "downloaded": true,
+      "localPath": "assets/public/landing-pages/kibori-assets/kibori-workshop-print-v2.webp"
+    }
+  ],
+  "usage": "<SectionKiboriFooters section=\"section-kibori-footers\" />"
+}

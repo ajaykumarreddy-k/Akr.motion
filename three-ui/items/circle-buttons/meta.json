@@ -1,0 +1,38 @@
+{
+  "id": "circle-buttons",
+  "label": "Circle Buttons",
+  "category": "Buttons",
+  "description": "Three compact circular icon controls using the exact Dark Glass, Launch, and Dot Border material systems.",
+  "runtime": "DOM + CSS",
+  "importName": "CircleButtons",
+  "sourceCommit": "SHA-256 2e85693f7ada",
+  "origin": "ThreeUI",
+  "previewImage": "preview.jpg",
+  "thumbnailUrl": "https://threeui.com/thumbnails/circle-buttons.jpg",
+  "sourceBundleUrl": "https://threeui.com/source-code/circle-buttons.json",
+  "variants": [
+    "play",
+    "plus",
+    "mail"
+  ],
+  "freeVariants": [],
+  "files": [
+    {
+      "path": "src/shaders/circle-buttons/CircleButtons.tsx",
+      "localPath": "code/src/shaders/circle-buttons/CircleButtons.tsx",
+      "bytes": 3428
+    },
+    {
+      "path": "src/shaders/circle-buttons/circle-buttons.css",
+      "localPath": "code/src/shaders/circle-buttons/circle-buttons.css",
+      "bytes": 10905
+    },
+    {
+      "path": "src/shaders/threeui.css",
+      "localPath": "code/src/shaders/threeui.css",
+      "bytes": 40715
+    }
+  ],
+  "assets": [],
+  "usage": "<CircleButtons />"
+}

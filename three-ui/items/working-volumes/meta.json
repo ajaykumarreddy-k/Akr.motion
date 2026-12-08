@@ -1,0 +1,103 @@
+{
+  "id": "working-volumes",
+  "label": "Working Volumes",
+  "category": "3D Assets",
+  "description": "Seven cloth-bound field guides with embossed foil, original cover artwork, endpapers, ribbons, and flexible reading spreads. Extracted from complete-shelf-landing-page.",
+  "runtime": "Three.js + authored book materials",
+  "importName": "WorkingVolumes",
+  "sourceCommit": "sha256:606f200fed8602c243f40a11c8c364f0e625c57f80e7c97dc76419da207f198e",
+  "origin": "Extracted from complete-shelf-landing-page",
+  "previewImage": "preview.jpg",
+  "thumbnailUrl": "https://threeui.com/thumbnails/working-volumes.jpg",
+  "sourceBundleUrl": "https://threeui.com/source-code/working-volumes.json",
+  "variants": [],
+  "freeVariants": [],
+  "files": [
+    {
+      "path": "src/shaders/working-volumes/WorkingVolumes.tsx",
+      "localPath": "code/src/shaders/working-volumes/WorkingVolumes.tsx",
+      "bytes": 338
+    },
+    {
+      "path": "src/shaders/book-asset-host/BookAssetHost.tsx",
+      "localPath": "code/src/shaders/book-asset-host/BookAssetHost.tsx",
+      "bytes": 2098
+    },
+    {
+      "path": "public/3d-assets/books/complete/assets.js",
+      "localPath": "code/public/3d-assets/books/complete/assets.js",
+      "bytes": 0
+    },
+    {
+      "path": "public/3d-assets/books/complete/fonts.js",
+      "localPath": "code/public/3d-assets/books/complete/fonts.js",
+      "bytes": 0
+    },
+    {
+      "path": "public/3d-assets/books/complete/model.js",
+      "localPath": "code/public/3d-assets/books/complete/model.js",
+      "bytes": 0
+    },
+    {
+      "path": "public/3d-assets/books/complete/preview.html",
+      "localPath": "code/public/3d-assets/books/complete/preview.html",
+      "bytes": 0
+    },
+    {
+      "path": "public/3d-assets/books/runtime/style.css",
+      "localPath": "code/public/3d-assets/books/runtime/style.css",
+      "bytes": 0
+    },
+    {
+      "path": "public/3d-assets/books/runtime/resources.js",
+      "localPath": "code/public/3d-assets/books/runtime/resources.js",
+      "bytes": 0
+    },
+    {
+      "path": "public/3d-assets/books/runtime/viewer.js",
+      "localPath": "code/public/3d-assets/books/runtime/viewer.js",
+      "bytes": 0
+    },
+    {
+      "path": "public/3d-assets/books/runtime/fonts/inter-OFL.txt",
+      "localPath": "code/public/3d-assets/books/runtime/fonts/inter-OFL.txt",
+      "bytes": 0
+    },
+    {
+      "path": "public/3d-assets/books/complete/README.md",
+      "localPath": "code/public/3d-assets/books/complete/README.md",
+      "bytes": 0
+    },
+    {
+      "path": "public/3d-assets/books/runtime/framing.js",
+      "localPath": "code/public/3d-assets/books/runtime/framing.js",
+      "bytes": 0
+    },
+    {
+      "path": "src/shaders/threeui.css",
+      "localPath": "code/src/shaders/threeui.css",
+      "bytes": 40715
+    }
+  ],
+  "assets": [
+    {
+      "path": "public/3d-assets/books/complete/assets/30536331bc911f1e9310f2ea44dca373201b83f2b11dac4434f8acf07018e963.webp",
+      "url": "https://threeui.com/3d-assets/books/complete/assets/30536331bc911f1e9310f2ea44dca373201b83f2b11dac4434f8acf07018e963.webp",
+      "mimeType": "image/webp",
+      "bytes": 440958,
+      "sha256": "30536331bc911f1e9310f2ea44dca373201b83f2b11dac4434f8acf07018e963",
+      "downloaded": true,
+      "localPath": "assets/public/3d-assets/books/complete/assets/30536331bc911f1e9310f2ea44dca373201b83f2b11dac4434f8acf07018e963.webp"
+    },
+    {
+      "path": "public/3d-assets/books/runtime/fonts/c940764593d0fe5d596be327ca7558855e018039fb78509aa21921fd3644c3e4.woff2",
+      "url": "https://threeui.com/3d-assets/books/runtime/fonts/c940764593d0fe5d596be327ca7558855e018039fb78509aa21921fd3644c3e4.woff2",
+      "mimeType": "font/woff2",
+      "bytes": 48432,
+      "sha256": "c940764593d0fe5d596be327ca7558855e018039fb78509aa21921fd3644c3e4",
+      "downloaded": true,
+      "localPath": "assets/public/3d-assets/books/runtime/fonts/c940764593d0fe5d596be327ca7558855e018039fb78509aa21921fd3644c3e4.woff2"
+    }
+  ],
+  "usage": "<WorkingVolumes />"
+}

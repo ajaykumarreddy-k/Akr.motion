@@ -1,0 +1,77 @@
+{
+  "id": "eclipse-descent-button",
+  "label": "ECLIPSE \u00c2\u00b7 Descent Button",
+  "category": "Buttons",
+  "description": "ECLIPSE \u00c2\u00b7 Descent Button. An independent component with the source page\u00e2\u0080\u0099s styling and interactions.",
+  "runtime": "Authored HTML, CSS and JavaScript",
+  "importName": "EclipseDescentButton",
+  "sourceCommit": "sha256:9eb8c48e8446b8f6bdd59f60740225dc87cfa0ec906c35c223866215af5c8d77",
+  "origin": "public/buttons/eclipse-descent-button.html",
+  "previewImage": "preview.jpg",
+  "thumbnailUrl": "https://threeui.com/thumbnails/eclipse-descent-button.jpg",
+  "sourceBundleUrl": "https://threeui.com/source-code/eclipse-descent-button.json",
+  "variants": [],
+  "freeVariants": [],
+  "files": [
+    {
+      "path": "src/shaders/aura-weekly-november-2026/EclipseDescentButton.tsx",
+      "localPath": "code/src/shaders/aura-weekly-november-2026/EclipseDescentButton.tsx",
+      "bytes": 287
+    },
+    {
+      "path": "src/shaders/aura-weekly-november-2026/AuraWeeklyDocument.tsx",
+      "localPath": "code/src/shaders/aura-weekly-november-2026/AuraWeeklyDocument.tsx",
+      "bytes": 652
+    },
+    {
+      "path": "public/buttons/eclipse-descent-button.html",
+      "localPath": "code/public/buttons/eclipse-descent-button.html",
+      "bytes": 4174
+    },
+    {
+      "path": "public/landing-pages/week-2026-11-10/bf5b26673eeed42ba8e7ea6fc6ca1393.js",
+      "localPath": "code/public/landing-pages/week-2026-11-10/bf5b26673eeed42ba8e7ea6fc6ca1393.js",
+      "bytes": 69788
+    },
+    {
+      "path": "public/landing-pages/week-2026-11-10/eclipse-tailwind.css",
+      "localPath": "code/public/landing-pages/week-2026-11-10/eclipse-tailwind.css",
+      "bytes": 4804
+    },
+    {
+      "path": "src/shaders/threeui.css",
+      "localPath": "code/src/shaders/threeui.css",
+      "bytes": 40715
+    }
+  ],
+  "assets": [
+    {
+      "path": "public/landing-pages/week-2026-11-10/178d0f930125341603e504ab16560859.woff2",
+      "url": "https://threeui.com/landing-pages/week-2026-11-10/178d0f930125341603e504ab16560859.woff2",
+      "mimeType": "font/woff2",
+      "bytes": 17056,
+      "sha256": "178d0f930125341603e504ab1656085988323015bdf13fec43638c660b7f8f43",
+      "downloaded": true,
+      "localPath": "assets/public/landing-pages/week-2026-11-10/178d0f930125341603e504ab16560859.woff2"
+    },
+    {
+      "path": "public/landing-pages/week-2026-11-10/9ff6a2c02879c532183b999a9aa587cf.woff2",
+      "url": "https://threeui.com/landing-pages/week-2026-11-10/9ff6a2c02879c532183b999a9aa587cf.woff2",
+      "mimeType": "font/woff2",
+      "bytes": 17272,
+      "sha256": "9ff6a2c02879c532183b999a9aa587cfe7513708bd72165e272f51880cfd320f",
+      "downloaded": true,
+      "localPath": "assets/public/landing-pages/week-2026-11-10/9ff6a2c02879c532183b999a9aa587cf.woff2"
+    },
+    {
+      "path": "public/landing-pages/week-2026-11-10/cac58f70be69827fa626ee28f0e54b78.woff2",
+      "url": "https://threeui.com/landing-pages/week-2026-11-10/cac58f70be69827fa626ee28f0e54b78.woff2",
+      "mimeType": "font/woff2",
+      "bytes": 17264,
+      "sha256": "cac58f70be69827fa626ee28f0e54b78a85abd5f9104bbbec9eef2d05e6248ff",
+      "downloaded": true,
+      "localPath": "assets/public/landing-pages/week-2026-11-10/cac58f70be69827fa626ee28f0e54b78.woff2"
+    }
+  ],
+  "usage": "<EclipseDescentButton />"
+}

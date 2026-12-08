@@ -1,0 +1,34 @@
+{
+  "id": "orb-gallery",
+  "label": "Orb Gallery",
+  "category": "UI Elements",
+  "description": "A slowly turning sphere of interface references, built from 190 non-overlapping gallery plates with hover lift, focus dimming, and inertial drag rotation.",
+  "runtime": "Three.js r149 + embedded WebP atlas + DOM/CSS",
+  "importName": "OrbGallery",
+  "sourceCommit": "SHA-256 fff1d451248b",
+  "origin": "Owner-supplied HTML Pages source",
+  "previewImage": "preview.jpg",
+  "thumbnailUrl": "https://threeui.com/thumbnails/orb-gallery.jpg",
+  "sourceBundleUrl": "https://threeui.com/source-code/orb-gallery.json",
+  "variants": [],
+  "freeVariants": [],
+  "files": [
+    {
+      "path": "src/shaders/orb-gallery/sources/orb-gallery.html",
+      "localPath": "code/src/shaders/orb-gallery/sources/orb-gallery.html",
+      "bytes": 929062
+    },
+    {
+      "path": "src/shaders/orb-gallery/OrbGallery.tsx",
+      "localPath": "code/src/shaders/orb-gallery/OrbGallery.tsx",
+      "bytes": 2389
+    },
+    {
+      "path": "src/shaders/threeui.css",
+      "localPath": "code/src/shaders/threeui.css",
+      "bytes": 40715
+    }
+  ],
+  "assets": [],
+  "usage": "<OrbGallery />"
+}

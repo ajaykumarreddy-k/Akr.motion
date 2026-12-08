@@ -1,0 +1,34 @@
+{
+  "id": "dot-border-button",
+  "label": "Dot Border Button",
+  "category": "Buttons",
+  "description": "A bright creation CTA framed by four corner dots and sequentially drawn dashed border segments.",
+  "runtime": "DOM + CSS",
+  "importName": "DotBorderButton",
+  "sourceCommit": "SHA-256 102432f7d612",
+  "origin": "Owner-selected HTML",
+  "previewImage": "preview.jpg",
+  "thumbnailUrl": "https://threeui.com/thumbnails/dot-border-button.jpg",
+  "sourceBundleUrl": "https://threeui.com/source-code/dot-border-button.json",
+  "variants": [],
+  "freeVariants": [],
+  "files": [
+    {
+      "path": "src/shaders/neuform-isolated/NeuformIsolatedEffects.tsx",
+      "localPath": "code/src/shaders/neuform-isolated/NeuformIsolatedEffects.tsx",
+      "bytes": 93888
+    },
+    {
+      "path": "src/shaders/neuform-isolated/sources/dot-border-button.html",
+      "localPath": "code/src/shaders/neuform-isolated/sources/dot-border-button.html",
+      "bytes": 12243
+    },
+    {
+      "path": "src/shaders/threeui.css",
+      "localPath": "code/src/shaders/threeui.css",
+      "bytes": 40715
+    }
+  ],
+  "assets": [],
+  "usage": "<DotBorderButton />"
+}

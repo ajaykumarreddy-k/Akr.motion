@@ -1,0 +1,34 @@
+{
+  "id": "character-wave",
+  "label": "Character Wave",
+  "category": "UI Elements",
+  "description": "A dark dimensional character-card wave with colored tiles, responsive horizontal-to-vertical motion, and orientation toggling.",
+  "runtime": "DOM + CSS",
+  "importName": "CharacterWave",
+  "sourceCommit": "SHA-256 6726cf0db527",
+  "origin": "HTML Pages",
+  "previewImage": "preview.jpg",
+  "thumbnailUrl": "https://threeui.com/thumbnails/character-wave.jpg",
+  "sourceBundleUrl": "https://threeui.com/source-code/character-wave.json",
+  "variants": [],
+  "freeVariants": [],
+  "files": [
+    {
+      "path": "src/shaders/character-carousel/CharacterCarousel.tsx",
+      "localPath": "code/src/shaders/character-carousel/CharacterCarousel.tsx",
+      "bytes": 6289
+    },
+    {
+      "path": "src/shaders/character-carousel/sources/character-wave.html",
+      "localPath": "code/src/shaders/character-carousel/sources/character-wave.html",
+      "bytes": 268690
+    },
+    {
+      "path": "src/shaders/threeui.css",
+      "localPath": "code/src/shaders/threeui.css",
+      "bytes": 40715
+    }
+  ],
+  "assets": [],
+  "usage": "<CharacterWave />"
+}

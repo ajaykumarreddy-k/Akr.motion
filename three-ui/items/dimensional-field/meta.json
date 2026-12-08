@@ -1,0 +1,34 @@
+{
+  "id": "dimensional-field",
+  "label": "Dimensional Field",
+  "category": "Three.js",
+  "description": "The exact dimensional architecture background with both authored ShaderMaterials and complete Three.js scene.",
+  "runtime": "Three.js r128",
+  "importName": "DimensionalField",
+  "sourceCommit": "SHA-256 04043ca75f25",
+  "origin": "Neuform export",
+  "previewImage": "preview.jpg",
+  "thumbnailUrl": "https://threeui.com/thumbnails/dimensional-field.jpg",
+  "sourceBundleUrl": "https://threeui.com/source-code/dimensional-field.json",
+  "variants": [],
+  "freeVariants": [],
+  "files": [
+    {
+      "path": "src/shaders/neuform-isolated/NeuformIsolatedEffects.tsx",
+      "localPath": "code/src/shaders/neuform-isolated/NeuformIsolatedEffects.tsx",
+      "bytes": 93888
+    },
+    {
+      "path": "src/shaders/neuform-isolated/sources/vanguard-dimensional.html",
+      "localPath": "code/src/shaders/neuform-isolated/sources/vanguard-dimensional.html",
+      "bytes": 20699
+    },
+    {
+      "path": "src/shaders/threeui.css",
+      "localPath": "code/src/shaders/threeui.css",
+      "bytes": 40715
+    }
+  ],
+  "assets": [],
+  "usage": "<DimensionalField />"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "crt",
+  "label": "CRT",
+  "category": "Backgrounds",
+  "description": "One sharpened curved-glass CRT tube driving four screens: the Matrix-era boot terminal, a monochrome film leader, a noise-torn blue signal fault, and an 8-bit console title.",
+  "runtime": "Raw WebGL + Canvas 2D",
+  "importName": "CrtBackground",
+  "sourceCommit": "SHA-256 860a1eb1d4c9",
+  "origin": "Neuform export",
+  "previewImage": "preview.jpg",
+  "thumbnailUrl": "https://threeui.com/thumbnails/crt.jpg",
+  "sourceBundleUrl": "https://threeui.com/source-code/crt.json",
+  "variants": [
+    "terminal",
+    "cinematic",
+    "blue-screen",
+    "nintendo"
+  ],
+  "freeVariants": [],
+  "files": [
+    {
+      "path": "src/shaders/crt/CrtBackground.tsx",
+      "localPath": "code/src/shaders/crt/CrtBackground.tsx",
+      "bytes": 1947
+    },
+    {
+      "path": "src/shaders/crt/crtRenderer.ts",
+      "localPath": "code/src/shaders/crt/crtRenderer.ts",
+      "bytes": 12561
+    },
+    {
+      "path": "src/shaders/crt/crtShaders.ts",
+      "localPath": "code/src/shaders/crt/crtShaders.ts",
+      "bytes": 3800
+    },
+    {
+      "path": "src/shaders/crt/crtScreens.ts",
+      "localPath": "code/src/shaders/crt/crtScreens.ts",
+      "bytes": 22165
+    },
+    {
+      "path": "src/shaders/threeui.css",
+      "localPath": "code/src/shaders/threeui.css",
+      "bytes": 40715
+    }
+  ],
+  "assets": [],
+  "usage": "<CrtBackground />"
+}

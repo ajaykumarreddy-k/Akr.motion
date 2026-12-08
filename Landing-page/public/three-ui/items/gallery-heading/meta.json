@@ -1,0 +1,39 @@
+{
+  "id": "gallery-heading",
+  "label": "Gallery Heading",
+  "category": "Text Animation",
+  "description": "An oversized headline ringed by twelve 4:3 plates \u00e2\u0080\u0094 one flat colour each, shaded by a procedural noise field rather than a gradient \u00e2\u0080\u0094 that hold still until the pointer arrives, then orbit. Four galleries, each with its own field, typography, and direction.",
+  "runtime": "Canvas 2D",
+  "importName": "GalleryHeading",
+  "sourceCommit": "SHA-256 8e42d2d5b497",
+  "origin": "Owner-selected HTML",
+  "previewImage": "preview.jpg",
+  "thumbnailUrl": "https://threeui.com/thumbnails/gallery-heading.jpg",
+  "sourceBundleUrl": "https://threeui.com/source-code/gallery-heading.json",
+  "variants": [
+    "rising-diagonal",
+    "falling-diagonal",
+    "horizontal-sweep",
+    "vertical-loop"
+  ],
+  "freeVariants": [],
+  "files": [
+    {
+      "path": "src/shaders/neuform-isolated/NeuformIsolatedEffects.tsx",
+      "localPath": "code/src/shaders/neuform-isolated/NeuformIsolatedEffects.tsx",
+      "bytes": 93888
+    },
+    {
+      "path": "src/shaders/neuform-isolated/sources/gallery-heading.html",
+      "localPath": "code/src/shaders/neuform-isolated/sources/gallery-heading.html",
+      "bytes": 19335
+    },
+    {
+      "path": "src/shaders/threeui.css",
+      "localPath": "code/src/shaders/threeui.css",
+      "bytes": 40715
+    }
+  ],
+  "assets": [],
+  "usage": "<GalleryHeading />"
+}

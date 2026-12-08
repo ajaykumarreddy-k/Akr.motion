@@ -1,0 +1,49 @@
+{
+  "id": "marcus-book-a-shoot",
+  "label": "Marcus \u00c2\u00b7 Book a Shoot",
+  "category": "Buttons",
+  "description": "Marcus \u00c2\u00b7 Book a Shoot. An independent component with the source page\u00e2\u0080\u0099s styling and interactions.",
+  "runtime": "Authored HTML, CSS and JavaScript",
+  "importName": "MarcusBookAShoot",
+  "sourceCommit": "sha256:104cfec61d33a83053af4cfb2e6ab8ab2aec5f68ac6056831d5545a7ae08f70f",
+  "origin": "public/buttons/marcus-book-a-shoot.html",
+  "previewImage": "preview.jpg",
+  "thumbnailUrl": "https://threeui.com/thumbnails/marcus-book-a-shoot.jpg",
+  "sourceBundleUrl": "https://threeui.com/source-code/marcus-book-a-shoot.json",
+  "variants": [],
+  "freeVariants": [],
+  "files": [
+    {
+      "path": "src/shaders/aura-weekly-november-2026/MarcusBookAShoot.tsx",
+      "localPath": "code/src/shaders/aura-weekly-november-2026/MarcusBookAShoot.tsx",
+      "bytes": 277
+    },
+    {
+      "path": "src/shaders/aura-weekly-november-2026/AuraWeeklyDocument.tsx",
+      "localPath": "code/src/shaders/aura-weekly-november-2026/AuraWeeklyDocument.tsx",
+      "bytes": 652
+    },
+    {
+      "path": "public/buttons/marcus-book-a-shoot.html",
+      "localPath": "code/public/buttons/marcus-book-a-shoot.html",
+      "bytes": 2491
+    },
+    {
+      "path": "src/shaders/threeui.css",
+      "localPath": "code/src/shaders/threeui.css",
+      "bytes": 40715
+    }
+  ],
+  "assets": [
+    {
+      "path": "public/landing-pages/week-2026-11-03/c940764593d0fe5d596be327ca755885.woff2",
+      "url": "https://threeui.com/landing-pages/week-2026-11-03/c940764593d0fe5d596be327ca755885.woff2",
+      "mimeType": "font/woff2",
+      "bytes": 48432,
+      "sha256": "c940764593d0fe5d596be327ca7558855e018039fb78509aa21921fd3644c3e4",
+      "downloaded": true,
+      "localPath": "assets/public/landing-pages/week-2026-11-03/c940764593d0fe5d596be327ca755885.woff2"
+    }
+  ],
+  "usage": "<MarcusBookAShoot />"
+}

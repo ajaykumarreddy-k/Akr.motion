@@ -1,0 +1,92 @@
+{
+  "id": "constellation-field",
+  "label": "Constellation Field",
+  "category": "Backgrounds",
+  "description": "A family of particle networks, gateways, interface lines, defense traces, and topographic fields gathered into one configurable collection.",
+  "runtime": "Canvas 2D + Raw WebGL",
+  "importName": "ConstellationField",
+  "sourceCommit": "SHA-256 1920ad4fe34f",
+  "origin": "Neuform export",
+  "previewImage": "preview.jpg",
+  "thumbnailUrl": "https://threeui.com/thumbnails/constellation-field.jpg",
+  "sourceBundleUrl": "https://threeui.com/source-code/constellation-field.json",
+  "variants": [
+    "constellation-field",
+    "particle-drift",
+    "particle-network",
+    "gateway-flow",
+    "connectivity-graph",
+    "interface-lines",
+    "defense-lines",
+    "topo-field"
+  ],
+  "freeVariants": [
+    "constellation-field",
+    "particle-drift",
+    "particle-network",
+    "gateway-flow",
+    "connectivity-graph",
+    "interface-lines",
+    "defense-lines",
+    "topo-field"
+  ],
+  "files": [
+    {
+      "path": "src/shaders/constellation-field/ConstellationField.tsx",
+      "localPath": "code/src/shaders/constellation-field/ConstellationField.tsx",
+      "bytes": 1229
+    },
+    {
+      "path": "src/shaders/neuform-isolated/NeuformBatchEffects.tsx",
+      "localPath": "code/src/shaders/neuform-isolated/NeuformBatchEffects.tsx",
+      "bytes": 41426
+    },
+    {
+      "path": "src/shaders/neuform-isolated/sources/constellation-field.html",
+      "localPath": "code/src/shaders/neuform-isolated/sources/constellation-field.html",
+      "bytes": 17100
+    },
+    {
+      "path": "src/shaders/neuform-isolated/sources/particle-drift.html",
+      "localPath": "code/src/shaders/neuform-isolated/sources/particle-drift.html",
+      "bytes": 14811
+    },
+    {
+      "path": "src/shaders/neuform-isolated/sources/particle-network.html",
+      "localPath": "code/src/shaders/neuform-isolated/sources/particle-network.html",
+      "bytes": 13776
+    },
+    {
+      "path": "src/shaders/neuform-isolated/sources/gateway-flow.html",
+      "localPath": "code/src/shaders/neuform-isolated/sources/gateway-flow.html",
+      "bytes": 17251
+    },
+    {
+      "path": "src/shaders/neuform-isolated/sources/connectivity-graph.html",
+      "localPath": "code/src/shaders/neuform-isolated/sources/connectivity-graph.html",
+      "bytes": 13241
+    },
+    {
+      "path": "src/shaders/neuform-isolated/sources/interface-lines.html",
+      "localPath": "code/src/shaders/neuform-isolated/sources/interface-lines.html",
+      "bytes": 18496
+    },
+    {
+      "path": "src/shaders/neuform-isolated/sources/defense-lines.html",
+      "localPath": "code/src/shaders/neuform-isolated/sources/defense-lines.html",
+      "bytes": 14543
+    },
+    {
+      "path": "src/shaders/neuform-isolated/sources/topo-field.html",
+      "localPath": "code/src/shaders/neuform-isolated/sources/topo-field.html",
+      "bytes": 20227
+    },
+    {
+      "path": "src/shaders/threeui.css",
+      "localPath": "code/src/shaders/threeui.css",
+      "bytes": 40715
+    }
+  ],
+  "assets": [],
+  "usage": "<ConstellationField />"
+}

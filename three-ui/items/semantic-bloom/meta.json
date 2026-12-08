@@ -1,0 +1,34 @@
+{
+  "id": "semantic-bloom",
+  "label": "Semantic Bloom",
+  "category": "Text Animation",
+  "description": "A customizable Codex wordmark that draws a viscous particle organism toward its letters, illuminating the text as the network searches and reconnects.",
+  "runtime": "Canvas 2D + DOM/CSS",
+  "importName": "SemanticBloom",
+  "sourceCommit": "SHA-256 0e48ec9ed2c3",
+  "origin": "Owner-selected HTML",
+  "previewImage": "preview.jpg",
+  "thumbnailUrl": "https://threeui.com/thumbnails/semantic-bloom.jpg",
+  "sourceBundleUrl": "https://threeui.com/source-code/semantic-bloom.json",
+  "variants": [],
+  "freeVariants": [],
+  "files": [
+    {
+      "path": "src/shaders/semantic-bloom/SemanticBloom.tsx",
+      "localPath": "code/src/shaders/semantic-bloom/SemanticBloom.tsx",
+      "bytes": 6630
+    },
+    {
+      "path": "src/shaders/semantic-bloom/sources/design-f0ebbe02-7d8a-41fd-9041-a1124185c27b.html",
+      "localPath": "code/src/shaders/semantic-bloom/sources/design-f0ebbe02-7d8a-41fd-9041-a1124185c27b.html",
+      "bytes": 15151
+    },
+    {
+      "path": "src/shaders/threeui.css",
+      "localPath": "code/src/shaders/threeui.css",
+      "bytes": 40715
+    }
+  ],
+  "assets": [],
+  "usage": "<SemanticBloom />"
+}

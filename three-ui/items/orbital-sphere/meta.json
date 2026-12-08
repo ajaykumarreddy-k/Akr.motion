@@ -1,0 +1,34 @@
+{
+  "id": "orbital-sphere",
+  "label": "Orbital Sphere",
+  "category": "Three.js",
+  "description": "A violet particle synthesis sphere with six encrypted orbital rings and luminous data nodes.",
+  "runtime": "Three.js r128",
+  "importName": "OrbitalSphereBackground",
+  "sourceCommit": "SHA-256 2fde5ec9da60",
+  "origin": "Neuform export",
+  "previewImage": "preview.jpg",
+  "thumbnailUrl": "https://threeui.com/thumbnails/orbital-sphere.jpg",
+  "sourceBundleUrl": "https://threeui.com/source-code/orbital-sphere.json",
+  "variants": [],
+  "freeVariants": [],
+  "files": [
+    {
+      "path": "src/shaders/orbital-sphere/OrbitalSphereBackground.tsx",
+      "localPath": "code/src/shaders/orbital-sphere/OrbitalSphereBackground.tsx",
+      "bytes": 1808
+    },
+    {
+      "path": "src/shaders/orbital-sphere/orbitalSphereRenderer.ts",
+      "localPath": "code/src/shaders/orbital-sphere/orbitalSphereRenderer.ts",
+      "bytes": 5665
+    },
+    {
+      "path": "src/shaders/threeui.css",
+      "localPath": "code/src/shaders/threeui.css",
+      "bytes": 40715
+    }
+  ],
+  "assets": [],
+  "usage": "<OrbitalSphereBackground />"
+}

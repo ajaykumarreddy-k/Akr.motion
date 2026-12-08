@@ -1,0 +1,56 @@
+{
+  "id": "matrix-field",
+  "label": "Laser",
+  "category": "Backgrounds",
+  "description": "Four pointer-reactive laser scenes spanning a preserved matrix junction, atmospheric blade, vanishing array, and halftone relay.",
+  "runtime": "Raw WebGL",
+  "importName": "LaserCollection",
+  "sourceCommit": "SHA-256 70cc015d5175",
+  "origin": "ThreeUI original variants + preserved Neuform export",
+  "previewImage": "preview.jpg",
+  "thumbnailUrl": "https://threeui.com/thumbnails/matrix-field.jpg",
+  "sourceBundleUrl": "https://threeui.com/source-code/matrix-field.json",
+  "variants": [
+    "matrix-field",
+    "atmospheric-blade",
+    "vanishing-array",
+    "halftone-relay"
+  ],
+  "freeVariants": [
+    "matrix-field"
+  ],
+  "files": [
+    {
+      "path": "src/shaders/laser/LaserCollection.tsx",
+      "localPath": "code/src/shaders/laser/LaserCollection.tsx",
+      "bytes": 1194
+    },
+    {
+      "path": "src/shaders/laser/LaserVariants.tsx",
+      "localPath": "code/src/shaders/laser/LaserVariants.tsx",
+      "bytes": 8797
+    },
+    {
+      "path": "src/shaders/laser/laserShaders.ts",
+      "localPath": "code/src/shaders/laser/laserShaders.ts",
+      "bytes": 8654
+    },
+    {
+      "path": "src/shaders/neuform-isolated/NeuformBatchEffects.tsx",
+      "localPath": "code/src/shaders/neuform-isolated/NeuformBatchEffects.tsx",
+      "bytes": 41426
+    },
+    {
+      "path": "src/shaders/neuform-isolated/sources/matrix-field.html",
+      "localPath": "code/src/shaders/neuform-isolated/sources/matrix-field.html",
+      "bytes": 21070
+    },
+    {
+      "path": "src/shaders/threeui.css",
+      "localPath": "code/src/shaders/threeui.css",
+      "bytes": 40715
+    }
+  ],
+  "assets": [],
+  "usage": "<LaserCollection />"
+}

@@ -1,0 +1,72 @@
+{
+  "id": "structure-flow",
+  "label": "Structure Flow",
+  "category": "Three.js",
+  "description": "Thirteen authored Three.js field studies collected as one family, spanning particle domes, horizons, orbital systems, matrices, topology, fluid fields, embers, and vortexes.",
+  "runtime": "Three.js r128\u00e2\u0080\u0093r160",
+  "importName": "StructureFlowCollection",
+  "sourceCommit": "SHA-256 40eb5bac81e3",
+  "origin": "Neuform export",
+  "previewImage": "preview.jpg",
+  "thumbnailUrl": "https://threeui.com/thumbnails/structure-flow.jpg",
+  "sourceBundleUrl": "https://threeui.com/source-code/structure-flow.json",
+  "variants": [
+    "structure-flow",
+    "emerald-horizon",
+    "orbital-sphere",
+    "dot-matrix",
+    "expanse-field",
+    "logic-core",
+    "dimensional-field",
+    "data-field",
+    "topology-field",
+    "nebula",
+    "fluid-field",
+    "ember-storm",
+    "flux-vortex"
+  ],
+  "freeVariants": [
+    "structure-flow",
+    "emerald-horizon",
+    "orbital-sphere",
+    "dot-matrix",
+    "expanse-field",
+    "logic-core",
+    "dimensional-field",
+    "data-field",
+    "topology-field",
+    "nebula",
+    "fluid-field",
+    "ember-storm",
+    "flux-vortex"
+  ],
+  "files": [
+    {
+      "path": "src/shaders/structure-flow/StructureFlowCollection.tsx",
+      "localPath": "code/src/shaders/structure-flow/StructureFlowCollection.tsx",
+      "bytes": 6508
+    },
+    {
+      "path": "src/shaders/structure-flow/StructureFlowBackground.tsx",
+      "localPath": "code/src/shaders/structure-flow/StructureFlowBackground.tsx",
+      "bytes": 2020
+    },
+    {
+      "path": "src/shaders/structure-flow/structureFlowRenderer.ts",
+      "localPath": "code/src/shaders/structure-flow/structureFlowRenderer.ts",
+      "bytes": 2212
+    },
+    {
+      "path": "src/shaders/structure-flow/three128.d.ts",
+      "localPath": "code/src/shaders/structure-flow/three128.d.ts",
+      "bytes": 87
+    },
+    {
+      "path": "src/shaders/threeui.css",
+      "localPath": "code/src/shaders/threeui.css",
+      "bytes": 40715
+    }
+  ],
+  "assets": [],
+  "usage": "<StructureFlowCollection />"
+}

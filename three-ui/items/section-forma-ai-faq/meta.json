@@ -1,0 +1,76 @@
+{
+  "id": "section-forma-ai-faq",
+  "label": "Forma AI \u00c2\u00b7 FAQ",
+  "category": "Sections",
+  "description": "Forma AI \u00c2\u00b7 FAQ. An independent component with the source page\u00e2\u0080\u0099s styling and interactions.",
+  "runtime": "Authored HTML, CSS and JavaScript",
+  "importName": "SectionFormaAiFaq",
+  "sourceCommit": "sha256:ab402c768279d39ef791085c29a0b33babe8d69baa5cff9f4a286f484387a934",
+  "origin": "public/sections/section-forma-ai-faq.html",
+  "previewImage": "preview.jpg",
+  "thumbnailUrl": "https://threeui.com/thumbnails/section-forma-ai-faq.jpg",
+  "sourceBundleUrl": "https://threeui.com/source-code/section-forma-ai-faq.json",
+  "variants": [],
+  "freeVariants": [],
+  "files": [
+    {
+      "path": "src/shaders/aura-weekly-november-2026/SectionFormaAiFaq.tsx",
+      "localPath": "code/src/shaders/aura-weekly-november-2026/SectionFormaAiFaq.tsx",
+      "bytes": 273
+    },
+    {
+      "path": "src/shaders/aura-weekly-november-2026/AuraWeeklyDocument.tsx",
+      "localPath": "code/src/shaders/aura-weekly-november-2026/AuraWeeklyDocument.tsx",
+      "bytes": 652
+    },
+    {
+      "path": "public/sections/section-forma-ai-faq.html",
+      "localPath": "code/public/sections/section-forma-ai-faq.html",
+      "bytes": 16860
+    },
+    {
+      "path": "src/shaders/threeui.css",
+      "localPath": "code/src/shaders/threeui.css",
+      "bytes": 40715
+    }
+  ],
+  "assets": [
+    {
+      "path": "public/landing-pages/aura-2026-10-27-assets/005c23a688a89e53843cb646.woff2",
+      "url": "https://threeui.com/landing-pages/aura-2026-10-27-assets/005c23a688a89e53843cb646.woff2",
+      "mimeType": "font/woff2",
+      "bytes": 21808,
+      "sha256": "005c23a688a89e53843cb6462147189fbe2750bc3fa0bdb624d94420d1ae6db4",
+      "downloaded": true,
+      "localPath": "assets/public/landing-pages/aura-2026-10-27-assets/005c23a688a89e53843cb646.woff2"
+    },
+    {
+      "path": "public/landing-pages/aura-2026-10-27-assets/3ad961651e2e88185af10641.woff2",
+      "url": "https://threeui.com/landing-pages/aura-2026-10-27-assets/3ad961651e2e88185af10641.woff2",
+      "mimeType": "font/woff2",
+      "bytes": 27660,
+      "sha256": "3ad961651e2e88185af10641727c9372412853073ab9521c8eb0099540ac555b",
+      "downloaded": true,
+      "localPath": "assets/public/landing-pages/aura-2026-10-27-assets/3ad961651e2e88185af10641.woff2"
+    },
+    {
+      "path": "public/landing-pages/aura-2026-10-27-assets/702e0b0597b963d619f7df7e.woff2",
+      "url": "https://threeui.com/landing-pages/aura-2026-10-27-assets/702e0b0597b963d619f7df7e.woff2",
+      "mimeType": "font/woff2",
+      "bytes": 28912,
+      "sha256": "702e0b0597b963d619f7df7eb2d436395a19fd3431c019ebb967be029015afb4",
+      "downloaded": true,
+      "localPath": "assets/public/landing-pages/aura-2026-10-27-assets/702e0b0597b963d619f7df7e.woff2"
+    },
+    {
+      "path": "public/landing-pages/aura-2026-10-27-assets/dfb97834ffca48e0b6e3c9f1.woff2",
+      "url": "https://threeui.com/landing-pages/aura-2026-10-27-assets/dfb97834ffca48e0b6e3c9f1.woff2",
+      "mimeType": "font/woff2",
+      "bytes": 21832,
+      "sha256": "dfb97834ffca48e0b6e3c9f175ed0a18d65b80f333b0537445e93ccb4f67f74d",
+      "downloaded": true,
+      "localPath": "assets/public/landing-pages/aura-2026-10-27-assets/dfb97834ffca48e0b6e3c9f1.woff2"
+    }
+  ],
+  "usage": "<SectionFormaAiFaq />"
+}

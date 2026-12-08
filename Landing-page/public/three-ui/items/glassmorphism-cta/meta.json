@@ -1,0 +1,34 @@
+{
+  "id": "glassmorphism-cta",
+  "label": "Glassmorphism CTA",
+  "category": "Buttons",
+  "description": "A glass pill CTA with a revolving highlight, advisor portrait, and a glowing generative-action icon.",
+  "runtime": "DOM + CSS",
+  "importName": "GlassmorphismCta",
+  "sourceCommit": "SHA-256 badf81beed19",
+  "origin": "Owner-selected HTML",
+  "previewImage": "preview.jpg",
+  "thumbnailUrl": "https://threeui.com/thumbnails/glassmorphism-cta.jpg",
+  "sourceBundleUrl": "https://threeui.com/source-code/glassmorphism-cta.json",
+  "variants": [],
+  "freeVariants": [],
+  "files": [
+    {
+      "path": "src/shaders/neuform-isolated/NeuformIsolatedEffects.tsx",
+      "localPath": "code/src/shaders/neuform-isolated/NeuformIsolatedEffects.tsx",
+      "bytes": 93888
+    },
+    {
+      "path": "src/shaders/neuform-isolated/sources/glassmorphism-cta.html",
+      "localPath": "code/src/shaders/neuform-isolated/sources/glassmorphism-cta.html",
+      "bytes": 8068
+    },
+    {
+      "path": "src/shaders/threeui.css",
+      "localPath": "code/src/shaders/threeui.css",
+      "bytes": 40715
+    }
+  ],
+  "assets": [],
+  "usage": "<GlassmorphismCta />"
+}

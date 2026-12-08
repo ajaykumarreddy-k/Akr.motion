@@ -1,0 +1,34 @@
+{
+  "id": "engraved-certificate",
+  "label": "Engraved Certificate",
+  "category": "UI Elements",
+  "description": "A responsive engraved certificate: plate field, dual guilloche rosettes, and a drifting harmonic pass that auto-cycles through four cam states.",
+  "runtime": "Canvas 2D + DOM/CSS",
+  "importName": "EngravedCertificate",
+  "sourceCommit": "SHA-256 dc48266f23df",
+  "origin": "Neuform export",
+  "previewImage": "preview.jpg",
+  "thumbnailUrl": "https://threeui.com/thumbnails/engraved-certificate.jpg",
+  "sourceBundleUrl": "https://threeui.com/source-code/engraved-certificate.json",
+  "variants": [],
+  "freeVariants": [],
+  "files": [
+    {
+      "path": "src/shaders/neuform-isolated/NeuformCraftEffects.tsx",
+      "localPath": "code/src/shaders/neuform-isolated/NeuformCraftEffects.tsx",
+      "bytes": 10720
+    },
+    {
+      "path": "src/shaders/neuform-isolated/sources/kinetic-lathe-certificate.html",
+      "localPath": "code/src/shaders/neuform-isolated/sources/kinetic-lathe-certificate.html",
+      "bytes": 15442
+    },
+    {
+      "path": "src/shaders/threeui.css",
+      "localPath": "code/src/shaders/threeui.css",
+      "bytes": 40715
+    }
+  ],
+  "assets": [],
+  "usage": "<EngravedCertificate />"
+}

@@ -1,0 +1,75 @@
+{
+  "id": "gallery",
+  "label": "Gallery",
+  "category": "UI Elements",
+  "description": "The isolated Vantrix hero image ribbon: sixteen curved editorial panels orbiting a vertical cylindrical rail on a quiet paper grid.",
+  "runtime": "Three.js r149",
+  "importName": "Gallery",
+  "sourceCommit": "SHA-256 f7a576d4db08",
+  "origin": "Aura local HTML",
+  "previewImage": "preview.jpg",
+  "thumbnailUrl": "https://threeui.com/thumbnails/gallery.jpg",
+  "sourceBundleUrl": "https://threeui.com/source-code/gallery.json",
+  "variants": [],
+  "freeVariants": [],
+  "files": [
+    {
+      "path": "src/shaders/gallery/Gallery.tsx",
+      "localPath": "code/src/shaders/gallery/Gallery.tsx",
+      "bytes": 6310
+    },
+    {
+      "path": "src/shaders/gallery/gallery.css",
+      "localPath": "code/src/shaders/gallery/gallery.css",
+      "bytes": 356
+    },
+    {
+      "path": "src/shaders/threeui.css",
+      "localPath": "code/src/shaders/threeui.css",
+      "bytes": 40715
+    }
+  ],
+  "assets": [
+    {
+      "path": "src/shaders/gallery/assets/gallery-1.webp",
+      "url": "https://threeui.com/src/shaders/gallery/assets/gallery-1.webp",
+      "mimeType": "image/webp",
+      "bytes": 85466,
+      "sha256": "86810ac01c6e9fc4d0944f4709c0495541fbb0916ba994d36bd8cf22f1a7f06c",
+      "downloaded": false
+    },
+    {
+      "path": "src/shaders/gallery/assets/gallery-2.webp",
+      "url": "https://threeui.com/src/shaders/gallery/assets/gallery-2.webp",
+      "mimeType": "image/webp",
+      "bytes": 185898,
+      "sha256": "7c777c14efb761dbccbbb3e8b8ff13920231964944c2038472a2ffa4d99c395d",
+      "downloaded": false
+    },
+    {
+      "path": "src/shaders/gallery/assets/gallery-3.webp",
+      "url": "https://threeui.com/src/shaders/gallery/assets/gallery-3.webp",
+      "mimeType": "image/webp",
+      "bytes": 275230,
+      "sha256": "8a11b3e5ba715ffbbd881947094563baae2540b407674bd0a15891037e15bba9",
+      "downloaded": false
+    },
+    {
+      "path": "src/shaders/gallery/assets/gallery-4.webp",
+      "url": "https://threeui.com/src/shaders/gallery/assets/gallery-4.webp",
+      "mimeType": "image/webp",
+      "bytes": 391108,
+      "sha256": "6c09469827c02ff16e4041fc1da82efdc9e59832b59ec29cc0cbe761b0862518",
+      "downloaded": false
+    },
+    {
+      "path": "src/shaders/gallery/assets/gallery-5.webp",
+      "url": "https://threeui.com/src/shaders/gallery/assets/gallery-5.webp",
+      "mimeType": "image/webp",
+      "bytes": 187614,
+      "sha256": "2b1aec480447e45c5b717363def6ef96bc38443179dc6f97ea25a0f8461c07b7",
+      "downloaded": false
+    }
+  ],
+  "usage": "<Gallery />"
+}

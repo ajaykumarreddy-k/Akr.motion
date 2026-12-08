@@ -1,0 +1,52 @@
+{
+  "id": "landscape",
+  "label": "Landscape",
+  "category": "Three.js",
+  "description": "A tower-free procedural terrain whose light, sky, fog, stars, rain, lightning, snow, grass, and stones move through seven authored environment states.",
+  "runtime": "Three.js r149",
+  "importName": "LandscapeScene",
+  "sourceCommit": "e8aab488464bcd44471c390cf309597c6f3adb05",
+  "origin": "MengTo/towers",
+  "previewImage": "preview.jpg",
+  "thumbnailUrl": "https://threeui.com/thumbnails/landscape-sunrise.jpg",
+  "sourceBundleUrl": "https://threeui.com/source-code/landscape.json",
+  "variants": [
+    "sunrise",
+    "noon",
+    "sunset",
+    "night",
+    "rain",
+    "storm",
+    "snow"
+  ],
+  "freeVariants": [],
+  "files": [
+    {
+      "path": "src/shaders/landscape/LandscapeScene.tsx",
+      "localPath": "code/src/shaders/landscape/LandscapeScene.tsx",
+      "bytes": 2080
+    },
+    {
+      "path": "src/shaders/japanese-tower/Towers.html",
+      "localPath": "code/src/shaders/japanese-tower/Towers.html",
+      "bytes": 2426306
+    },
+    {
+      "path": "scripts/generate-landscape.mjs",
+      "localPath": "code/scripts/generate-landscape.mjs",
+      "bytes": 3702
+    },
+    {
+      "path": "public/landscape.html",
+      "localPath": "code/public/landscape.html",
+      "bytes": 0
+    },
+    {
+      "path": "src/shaders/threeui.css",
+      "localPath": "code/src/shaders/threeui.css",
+      "bytes": 40715
+    }
+  ],
+  "assets": [],
+  "usage": "<LandscapeScene />"
+}

@@ -1,0 +1,58 @@
+{
+  "id": "animated-top-dock",
+  "label": "Animated Top Dock",
+  "category": "CSS",
+  "description": "Sable\u00e2\u0080\u0099s proximity-spring menu in four fits: the authored centred dock, a modern command bar, a fitted pixel-terminal strip, and a vertical refracting Three.js glass rail.",
+  "runtime": "DOM + CSS + WebGL + Three.js r128",
+  "importName": "AnimatedTopDock",
+  "sourceCommit": "5a736cd3c1f6f19802f61ebb10e1701b9f7aa26e",
+  "origin": "Sable V1 + ThreeUI original",
+  "previewImage": "preview.jpg",
+  "thumbnailUrl": "https://threeui.com/thumbnails/animated-top-dock.jpg",
+  "sourceBundleUrl": "https://threeui.com/source-code/animated-top-dock.json",
+  "variants": [
+    "sable",
+    "modern",
+    "retro",
+    "glass"
+  ],
+  "freeVariants": [],
+  "files": [
+    {
+      "path": "src/shaders/animated-top-dock/AnimatedTopDock.tsx",
+      "localPath": "code/src/shaders/animated-top-dock/AnimatedTopDock.tsx",
+      "bytes": 16200
+    },
+    {
+      "path": "src/shaders/animated-top-dock/topDockController.ts",
+      "localPath": "code/src/shaders/animated-top-dock/topDockController.ts",
+      "bytes": 10664
+    },
+    {
+      "path": "src/shaders/animated-top-dock/retroPixelField.ts",
+      "localPath": "code/src/shaders/animated-top-dock/retroPixelField.ts",
+      "bytes": 7469
+    },
+    {
+      "path": "src/shaders/animated-top-dock/glassParticleField.ts",
+      "localPath": "code/src/shaders/animated-top-dock/glassParticleField.ts",
+      "bytes": 11896
+    },
+    {
+      "path": "src/shaders/threeui.css",
+      "localPath": "code/src/shaders/threeui.css",
+      "bytes": 40715
+    }
+  ],
+  "assets": [
+    {
+      "path": "src/shaders/fonts/fragment-mono.woff2",
+      "url": "https://threeui.com/src/shaders/fonts/fragment-mono.woff2",
+      "mimeType": "font/woff2",
+      "bytes": 15176,
+      "sha256": "4f4dc27f4a770c0d02fde800daa836c8adc0d1e423b28da74baaf0d1cc3ab96c",
+      "downloaded": false
+    }
+  ],
+  "usage": "<AnimatedTopDock />"
+}
