@@ -37,29 +37,12 @@ const ICON_THEMES = {
   'zoom-animate-in': { bg: 'linear-gradient(135deg, #0EA5E9 0%, #38BDF8 100%)', fg: '#FFFFFF', Icon: Maximize2 },
 };
 
-const LANDING_FONTS = ['Inter', 'Google Sans', 'Space Grotesk', 'Montserrat', 'Playfair Display', 'JetBrains Mono'];
-
 export default function App() {
   const [activeStudio, setActiveStudio] = useState(null);
   const [activePrompt, setActivePrompt] = useState(null);
   const [searchOpen, setSearchOpen] = useState(false);
   const [query, setQuery] = useState('');
   const [copiedCmd, setCopiedCmd] = useState(false);
-  const [uiFont, setUiFont] = useState('Inter');
-
-  useEffect(() => {
-    if (uiFont !== 'Inter') {
-      const id = 'lp-gfont-' + uiFont.replace(/[^a-z0-9]/gi, '-').toLowerCase();
-      if (!document.getElementById(id)) {
-        const link = document.createElement('link');
-        link.id = id;
-        link.rel = 'stylesheet';
-        link.href = `https://fonts.googleapis.com/css2?family=${encodeURIComponent(uiFont)}:wght@400;500;600;700&display=swap`;
-        document.head.appendChild(link);
-      }
-    }
-    document.body.style.fontFamily = `'${uiFont}', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif`;
-  }, [uiFont]);
 
   useEffect(() => {
     const applyHash = () => {
@@ -174,17 +157,6 @@ export default function App() {
                 README
               </button>
             )}
-            <select
-              value={uiFont}
-              onChange={(e) => setUiFont(e.target.value)}
-              title="Change Landing Page Font"
-              className="secondary-btn"
-              style={{ padding: '4px 8px', fontSize: 12, borderRadius: 999 }}
-            >
-              {LANDING_FONTS.map((f) => (
-                <option key={f} value={f}>Font: {f}</option>
-              ))}
-            </select>
             <button
               className="icon-btn"
               onClick={() => setSearchOpen(true)}
