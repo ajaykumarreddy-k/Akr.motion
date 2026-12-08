@@ -8,7 +8,7 @@ const LANDING_ROOT = path.resolve(__dirname, '..');
 const WORKSPACE_ROOT = path.resolve(LANDING_ROOT, '..');
 const RECRATION_DIR = path.join(WORKSPACE_ROOT, 'recration');
 const PROMPT_LIB_DIR = path.join(WORKSPACE_ROOT, 'Prompt-Lib');
-const THREE_UI_DIR = path.join(WORKSPACE_ROOT, 'three-ui');
+const THREE_UI_DIR = path.join(PROMPT_LIB_DIR, 'three-ui');
 const PUBLIC_RECRATIONS_DIR = path.join(LANDING_ROOT, 'public', 'recrations');
 const PUBLIC_THREE_UI_DIR = path.join(LANDING_ROOT, 'public', 'three-ui');
 const PUBLIC_DATA_DIR = path.join(LANDING_ROOT, 'public', 'data');
@@ -256,6 +256,7 @@ async function collectMarkdownFiles(dir, baseDir) {
   for (const entry of entries) {
     const fullPath = path.join(dir, entry.name);
     if (entry.isDirectory()) {
+      if (entry.name === 'three-ui') continue;
       results.push(...(await collectMarkdownFiles(fullPath, baseDir)));
     } else if (entry.isFile() && entry.name.toLowerCase().endsWith('.md')) {
       const rel = path.relative(baseDir, fullPath).replace(/\\/g, '/');

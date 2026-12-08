@@ -1,0 +1,27 @@
+@font-face {
+  font-family: 'GoogleBoardFont';
+  src: url('/recrations/google-board-vision/vendor/Inter-Variable.woff2') format('woff2');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.gb-wrap {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  place-items: center;
+  background: #FFFFFF;
+}
+
+canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}

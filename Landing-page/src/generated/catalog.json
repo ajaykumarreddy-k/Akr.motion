@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T21:55:24.424Z",
+  "generatedAt": "2026-12-08T23:10:25.322Z",
   "projectName": "akr.motion",
   "rootReadmeUrl": "/data/root-readme.md",
   "threeuiSkillUrl": "/three-ui/reuse-skill-akrmade/SKILL.md",
@@ -40,6 +40,30 @@
       "outputs": [],
       "clientRenderSupported": true,
       "readmeUrl": "/data/readmes/apple-in.md"
+    },
+    {
+      "id": "google-board-vision",
+      "slug": "google-board-vision",
+      "folderName": "google-board-vision",
+      "title": "Google Board Vision",
+      "description": "16:9 (1280×720 default, 1920×1080 FHD) @ 60 FPS (20.20s, 1212 frames) WebGL2 + GSAP kinetic recreation of the Google Workspace AI Drops motion film.",
+      "tags": [
+        "WebGL2",
+        "GSAP",
+        "60 FPS",
+        "16:9"
+      ],
+      "entryUrl": "/recrations/google-board-vision/index.html",
+      "outputs": [
+        {
+          "name": "google_board_vision_60fps.mp4",
+          "url": "/recrations/google-board-vision/output/google_board_vision_60fps.mp4",
+          "type": "video",
+          "sizeBytes": 1602915
+        }
+      ],
+      "clientRenderSupported": true,
+      "readmeUrl": "/data/readmes/google-board-vision.md"
     },
     {
       "id": "lanch-test-1",

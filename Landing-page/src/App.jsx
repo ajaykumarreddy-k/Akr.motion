@@ -35,6 +35,7 @@ const ThreeUIGallery = lazy(() =>
 const ICON_THEMES = {
   '3d-view-any-site': { bg: 'linear-gradient(135deg, #18181B 0%, #3F3F46 100%)', fg: '#FFFFFF', Icon: Film },
   'apple-in': { bg: 'linear-gradient(135deg, #2563EB 0%, #60A5FA 100%)', fg: '#FFFFFF', Icon: Layers },
+  'google-board-vision': { bg: 'linear-gradient(135deg, #4285F4 0%, #9C7AF2 100%)', fg: '#FFFFFF', Icon: Sparkles },
   'lanch-test-1': { bg: 'linear-gradient(135deg, #F2381A 0%, #FB7185 100%)', fg: '#FFFFFF', Icon: Sparkles },
   'ribbon-text': { bg: 'linear-gradient(135deg, #7C3AED 0%, #EC4899 100%)', fg: '#FFFFFF', Icon: Ribbon },
   'ribbon-on-num-and-text': { bg: 'linear-gradient(135deg, #2F13AE 0%, #FC7CDE 100%)', fg: '#FFFFFF', Icon: Ribbon },
