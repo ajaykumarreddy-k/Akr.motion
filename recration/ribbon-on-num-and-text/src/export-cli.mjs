@@ -17,12 +17,15 @@ function findPkg(relPath) {
 
 function parseArgs() {
   const args = process.argv.slice(2);
-  const opts = { width: 1280, height: 720, fps: 30, out: path.join(ROOT, 'output', 'typography_02_720p.mp4') };
+  const opts = { config: {}, width: 1280, height: 720, fps: 60, out: path.join(ROOT, 'output', 'ribbon_num_60fps.mp4') };
   for (let i = 0; i < args.length; i++) {
-    if (args[i] === '--width' && args[i + 1]) opts.width = Number(args[++i]);
-    else if (args[i] === '--height' && args[i + 1]) opts.height = Number(args[++i]);
-    else if (args[i] === '--fps' && args[i + 1]) opts.fps = Number(args[++i]);
-    else if (args[i] === '--out' && args[i + 1]) opts.out = path.resolve(ROOT, args[++i]);
+    if (args[i] === '--config' && args[i + 1]) {
+      const parsed = JSON.parse(fs.readFileSync(args[++i], 'utf8'));
+      opts.config = parsed.config || parsed;
+      if (parsed.width) opts.width = Number(parsed.width);
+      if (parsed.height) opts.height = Number(parsed.height);
+      if (parsed.fps) opts.fps = Number(parsed.fps);
+    } else if (args[i] === '--out' && args[i + 1]) opts.out = path.resolve(ROOT, args[++i]);
   }
   return opts;
 }
@@ -54,8 +57,10 @@ async function main() {
 
   const page = await browser.newPage({ viewport: { width: opts.width, height: opts.height }, deviceScaleFactor: 1 });
   await page.goto(`http://127.0.0.1:${port}/render.html`, { waitUntil: 'networkidle' });
-  await page.waitForFunction(() => window.__T02_READY__ === true, { timeout: 60000 });
-  await page.evaluate(({ w, h }) => window.setupRender({ width: w, height: h }), { w: opts.width, h: opts.height });
+  await page.waitForFunction(() => window.__RN_READY__ === true, { timeout: 60000 });
+  await page.evaluate(({ w, h, cfg }) => window.setupComposition({ width: w, height: h, config: cfg }), {
+    w: opts.width, h: opts.height, cfg: opts.config,
+  });
 
   const duration = await page.evaluate(() => window.getDuration());
   const totalFrames = Math.round(duration * opts.fps);
@@ -67,7 +72,7 @@ async function main() {
   const ff = spawn(ffmpegPath, [
     '-y', '-f', 'image2pipe', '-vcodec', 'png', '-r', String(opts.fps), '-i', 'pipe:0',
     ...(hasAudio ? ['-i', audioPath, '-c:a', 'aac', '-b:a', '128k', '-shortest'] : []),
-    '-c:v', 'libx264', '-preset', 'medium', '-crf', '18', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', opts.out,
+    '-c:v', 'libx264', '-preset', 'medium', '-crf', '16', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', opts.out,
   ], { stdio: ['pipe', 'ignore', 'pipe'] });
 
   let ffErr = '';
@@ -77,7 +82,7 @@ async function main() {
     await page.evaluate((t) => window.seekFrame(t), f / opts.fps);
     const png = await page.screenshot({ type: 'png' });
     if (!ff.stdin.write(png)) await new Promise((r) => ff.stdin.once('drain', r));
-    if (f % 300 === 0 || f === totalFrames - 1) console.log(`Progress: ${Math.round(((f + 1) / totalFrames) * 100)}% (${f + 1}/${totalFrames})`);
+    if (f % 100 === 0 || f === totalFrames - 1) console.log(`Progress: ${Math.round(((f + 1) / totalFrames) * 100)}% (${f + 1}/${totalFrames})`);
   }
   ff.stdin.end();
   const code = await new Promise((r) => ff.on('close', r));

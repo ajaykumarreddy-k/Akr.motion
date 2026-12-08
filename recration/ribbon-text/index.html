@@ -345,6 +345,7 @@
             <option value="Oswald">Oswald</option>
             <option value="__custom__">Custom Google Font...</option>
           </select>
+        <label style="display:inline-flex;align-items:center;gap:6px;margin-top:6px;padding:6px 10px;border-radius:7px;background:#1b2232;color:#e2e8f0;border:1px solid #2a344c;font-size:11.5px;cursor:pointer;">Upload Custom Font (.ttf/.otf/.woff2)<input id="font-upload" type="file" accept=".ttf,.otf,.woff,.woff2" style="display:none" /></label>
         </div>
         <div class="row" id="font-custom-row" style="display:none;">
           <span>Font Name</span>
@@ -635,6 +636,36 @@
 
     renderCards();
     recompile();
+  </script>
+
+  <script>
+    (function() {
+      const up = document.getElementById('font-upload');
+      const sel = document.getElementById('font-select');
+      if (!up || !sel) return;
+      up.addEventListener('change', async (e) => {
+        const file = e.target.files && e.target.files[0];
+        if (!file) return;
+        const buf = await file.arrayBuffer();
+        const family = 'Custom_' + file.name.replace(/\.[^.]+$/, '').replace(/[^a-zA-Z0-9]/g, '_') + '_' + Date.now().toString(36);
+        const face = new FontFace(family, buf);
+        await face.load();
+        document.fonts.add(face);
+        const frame = document.getElementById('preview-frame');
+        if (frame && frame.contentDocument && frame.contentDocument.fonts) {
+          const f2 = new FontFace(family, buf.slice(0));
+          await f2.load();
+          frame.contentDocument.fonts.add(f2);
+        }
+        const opt = document.createElement('option');
+        opt.value = family;
+        opt.textContent = file.name + ' (Custom)';
+        sel.appendChild(opt);
+        sel.value = family;
+        sel.dispatchEvent(new Event('change'));
+        up.value = '';
+      });
+    })();
   </script>
 </body>
 

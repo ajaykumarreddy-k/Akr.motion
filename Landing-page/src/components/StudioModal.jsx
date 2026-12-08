@@ -10,24 +10,57 @@ export function StudioModal({ item, onClose }) {
   const [readme, setReadme] = useState(item.readme || '');
   const [readmeLoading, setReadmeLoading] = useState(false);
   const [studioFont, setStudioFont] = useState('Default');
+  const [customFonts, setCustomFonts] = useState([]);
   const iframeRef = useRef(null);
 
   const applyStudioFont = (fontName) => {
     setStudioFont(fontName);
     const doc = iframeRef.current?.contentDocument;
     if (!doc || fontName === 'Default') return;
-    const id = 'modal-gfont-' + fontName.replace(/[^a-z0-9]/gi, '-').toLowerCase();
-    if (!doc.getElementById(id)) {
-      const link = doc.createElement('link');
-      link.id = id;
-      link.rel = 'stylesheet';
-      link.href = `https://fonts.googleapis.com/css2?family=${encodeURIComponent(fontName)}:wght@400;500;600;700&display=swap`;
-      doc.head.appendChild(link);
+    if (!fontName.startsWith('Custom_')) {
+      const id = 'modal-gfont-' + fontName.replace(/[^a-z0-9]/gi, '-').toLowerCase();
+      if (!doc.getElementById(id)) {
+        const link = doc.createElement('link');
+        link.id = id;
+        link.rel = 'stylesheet';
+        link.href = `https://fonts.googleapis.com/css2?family=${encodeURIComponent(fontName)}:wght@400;500;600;700&display=swap`;
+        doc.head.appendChild(link);
+      }
     }
     const rootStyle = doc.documentElement.style;
     rootStyle.setProperty('--ty-font', `'${fontName}', sans-serif`);
     rootStyle.setProperty('--st-font', `'${fontName}', sans-serif`);
     doc.body.style.fontFamily = `'${fontName}', sans-serif`;
+    const innerSel = doc.getElementById('font-select');
+    if (innerSel) {
+      if (!Array.from(innerSel.options).some((o) => o.value === fontName)) {
+        const opt = doc.createElement('option');
+        opt.value = fontName;
+        opt.textContent = fontName;
+        innerSel.appendChild(opt);
+      }
+      innerSel.value = fontName;
+      innerSel.dispatchEvent(new Event('change'));
+    }
+  };
+
+  const handleFontUpload = async (e) => {
+    const file = e.target.files?.[0];
+    if (!file) return;
+    const buf = await file.arrayBuffer();
+    const family = `Custom_${file.name.replace(/\.[^.]+$/, '').replace(/[^a-zA-Z0-9]/g, '_')}_${Date.now().toString(36)}`;
+    const face = new FontFace(family, buf);
+    await face.load();
+    document.fonts.add(face);
+    const doc = iframeRef.current?.contentDocument;
+    if (doc) {
+      const innerFace = new FontFace(family, buf.slice(0));
+      await innerFace.load();
+      doc.fonts.add(innerFace);
+    }
+    setCustomFonts((prev) => [...prev, { value: family, label: file.name }]);
+    applyStudioFont(family);
+    e.target.value = '';
   };
 
   // Lazy-fetch README only when the user opens the README tab
@@ -88,17 +121,35 @@ export function StudioModal({ item, onClose }) {
 
           <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
             {tab === 'studio' && item.entryUrl && (
-              <select
-                value={studioFont}
-                onChange={(e) => applyStudioFont(e.target.value)}
-                title="Change Studio Font"
-                className="secondary-btn"
-                style={{ padding: '4px 8px', fontSize: 12 }}
-              >
-                {STUDIO_FONTS.map((f) => (
-                  <option key={f} value={f}>Font: {f}</option>
-                ))}
-              </select>
+              <>
+                <select
+                  value={studioFont}
+                  onChange={(e) => applyStudioFont(e.target.value)}
+                  title="Change Studio Font"
+                  className="secondary-btn"
+                  style={{ padding: '4px 8px', fontSize: 12 }}
+                >
+                  {STUDIO_FONTS.map((f) => (
+                    <option key={f} value={f}>Font: {f}</option>
+                  ))}
+                  {customFonts.map((cf) => (
+                    <option key={cf.value} value={cf.value}>Custom: {cf.label}</option>
+                  ))}
+                </select>
+                <label
+                  className="secondary-btn"
+                  style={{ padding: '4px 8px', fontSize: 12, cursor: 'pointer' }}
+                  title="Upload custom .ttf, .otf, .woff, or .woff2 font"
+                >
+                  Upload Font
+                  <input
+                    type="file"
+                    accept=".ttf,.otf,.woff,.woff2"
+                    style={{ display: 'none' }}
+                    onChange={handleFontUpload}
+                  />
+                </label>
+              </>
             )}
             {item.entryUrl && (
               <a

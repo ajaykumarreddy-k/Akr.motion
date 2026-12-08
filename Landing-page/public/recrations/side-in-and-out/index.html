@@ -200,7 +200,8 @@
           <h1>Side-In &amp; Out (16:9)</h1>
           <p class="sub">CONCEPTZILLA preset · Edit every text, color, font &amp; wipe.</p>
         </div>
-        <button id="reset-btn">Reset</button>
+        <label style="padding:6px 10px;border-radius:7px;background:#1b2232;color:#e2e8f0;border:1px solid #2a344c;font-size:11.5px;cursor:pointer;">Upload Font<input id="sio-font-upload" type="file" accept=".ttf,.otf,.woff,.woff2" style="display:none" /></label>
+          <button id="reset-btn">Reset</button>
       </div>
 
       <div class="tabs">
@@ -539,6 +540,31 @@
         body: JSON.stringify({ width, height, fps: 60, config: state }),
       });
     });
+  </script>
+
+  <script>
+    (function() {
+      const up = document.getElementById('sio-font-upload');
+      if (!up) return;
+      up.addEventListener('change', async (e) => {
+        const file = e.target.files && e.target.files[0];
+        if (!file) return;
+        const buf = await file.arrayBuffer();
+        const family = 'Custom_' + file.name.replace(/\.[^.]+$/, '').replace(/[^a-zA-Z0-9]/g, '_') + '_' + Date.now().toString(36);
+        const face = new FontFace(family, buf);
+        await face.load();
+        document.fonts.add(face);
+        document.querySelectorAll('.b-font').forEach((s) => {
+          const opt = document.createElement('option');
+          opt.value = family;
+          opt.textContent = file.name + ' (Custom)';
+          s.appendChild(opt);
+          s.value = family;
+          s.dispatchEvent(new Event('change'));
+        });
+        up.value = '';
+      });
+    })();
   </script>
 </body>
 </html>

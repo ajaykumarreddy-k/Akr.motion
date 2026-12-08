@@ -30,6 +30,7 @@ const ICON_THEMES = {
   'apple-in': { bg: 'linear-gradient(135deg, #2563EB 0%, #60A5FA 100%)', fg: '#FFFFFF', Icon: Layers },
   'lanch-test-1': { bg: 'linear-gradient(135deg, #F2381A 0%, #FB7185 100%)', fg: '#FFFFFF', Icon: Sparkles },
   'ribbon-text': { bg: 'linear-gradient(135deg, #7C3AED 0%, #EC4899 100%)', fg: '#FFFFFF', Icon: Ribbon },
+  'ribbon-on-num-and-text': { bg: 'linear-gradient(135deg, #2F13AE 0%, #FC7CDE 100%)', fg: '#FFFFFF', Icon: Ribbon },
   'side-in-and-out': { bg: 'linear-gradient(135deg, #09090B 0%, #27272A 100%)', fg: '#FFFFFF', Icon: MoveHorizontal },
   'typography-01': { bg: 'linear-gradient(135deg, #F4F4F5 0%, #E4E4E7 100%)', fg: '#151515', Icon: Type },
   'typography-02': { bg: 'linear-gradient(135deg, #6366F1 0%, #EC4899 100%)', fg: '#FFFFFF', Icon: Type },

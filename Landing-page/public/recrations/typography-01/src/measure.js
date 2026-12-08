@@ -19,7 +19,7 @@ export async function setFontFamily(fontName) {
         link.href = `https://fonts.googleapis.com/css2?family=${encodeURIComponent(clean)}:wght@400;600;700;800&display=swap`;
         document.head.appendChild(link);
       }
-      try { await document.fonts.load(`700 96px '${clean}'`); } catch {}
+      try { await document.fonts.load(`700 96px '${clean}'`); } catch { }
     }
   }
   await waitForFonts();
@@ -30,7 +30,7 @@ const measureCtx = measureCanvas ? measureCanvas.getContext('2d') : null;
 
 export async function waitForFonts() {
   if (typeof document !== 'undefined' && document.fonts) {
-    try { await document.fonts.load(`700 96px ${activeFontFamily}`); } catch {}
+    try { await document.fonts.load(`700 96px ${activeFontFamily}`); } catch { }
     await document.fonts.ready;
   }
 }

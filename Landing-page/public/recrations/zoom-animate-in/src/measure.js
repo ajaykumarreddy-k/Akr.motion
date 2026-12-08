@@ -19,7 +19,7 @@ export async function setFontFamily(fontName) {
         link.href = `https://fonts.googleapis.com/css2?family=${encodeURIComponent(clean)}:ital,wght@0,600;0,700;1,700;1,800&display=swap`;
         document.head.appendChild(link);
       }
-      try { await document.fonts.load(`700 96px '${clean}'`); } catch {}
+      try { await document.fonts.load(`700 96px '${clean}'`); } catch { }
     }
   }
   await waitForFonts();
@@ -35,7 +35,7 @@ export async function waitForFonts() {
         document.fonts.load(`700 96px ${activeFontFamily}`),
         document.fonts.load(`italic 800 96px ${activeFontFamily}`),
       ]);
-    } catch {}
+    } catch { }
     await document.fonts.ready;
   }
 }

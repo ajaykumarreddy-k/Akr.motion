@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T18:39:21.232Z",
+  "generatedAt": "2026-12-08T19:20:14.815Z",
   "projectName": "akr.motion",
   "rootReadmeUrl": "/data/root-readme.md",
   "recrations": [
@@ -53,6 +53,30 @@
       "outputs": [],
       "clientRenderSupported": true,
       "readmeUrl": "/data/readmes/lanch-test-1.md"
+    },
+    {
+      "id": "ribbon-on-num-and-text",
+      "slug": "ribbon-on-num-and-text",
+      "folderName": "ribbon-on-num-and-text",
+      "title": "Ribbon on Number & Text",
+      "description": "16:9 (1280×720 default, 1920×1080 FHD) @ 60 FPS (5.89s, 353 frames) WebGL2 + GSAP centripetal Catmull-Rom weaving ribbon over giant auto-fitting numerals/text (222 default) with customizable marquee text, size slider, colors, font selector, and speed.",
+      "tags": [
+        "WebGL2",
+        "GSAP",
+        "60 FPS",
+        "16:9"
+      ],
+      "entryUrl": "/recrations/ribbon-on-num-and-text/index.html",
+      "outputs": [
+        {
+          "name": "ribbon_num_60fps.mp4",
+          "url": "/recrations/ribbon-on-num-and-text/output/ribbon_num_60fps.mp4",
+          "type": "video",
+          "sizeBytes": 4087497
+        }
+      ],
+      "clientRenderSupported": true,
+      "readmeUrl": "/data/readmes/ribbon-on-num-and-text.md"
     },
     {
       "id": "ribbon-text",
