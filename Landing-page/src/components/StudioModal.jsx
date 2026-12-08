@@ -1,5 +1,7 @@
-import React, { useEffect, useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { X, Download, Play, Sparkles, ExternalLink } from 'lucide-react';
+
+const STUDIO_FONTS = ['Default', 'Google Sans', 'Inter', 'Space Grotesk', 'Bebas Neue', 'Playfair Display', 'JetBrains Mono', 'Montserrat', 'Oswald'];
 
 export function StudioModal({ item, onClose }) {
   const hasOutputs = item.outputs && item.outputs.length > 0;
@@ -7,6 +9,26 @@ export function StudioModal({ item, onClose }) {
   const [tab, setTab] = useState(defaultTab);
   const [readme, setReadme] = useState(item.readme || '');
   const [readmeLoading, setReadmeLoading] = useState(false);
+  const [studioFont, setStudioFont] = useState('Default');
+  const iframeRef = useRef(null);
+
+  const applyStudioFont = (fontName) => {
+    setStudioFont(fontName);
+    const doc = iframeRef.current?.contentDocument;
+    if (!doc || fontName === 'Default') return;
+    const id = 'modal-gfont-' + fontName.replace(/[^a-z0-9]/gi, '-').toLowerCase();
+    if (!doc.getElementById(id)) {
+      const link = doc.createElement('link');
+      link.id = id;
+      link.rel = 'stylesheet';
+      link.href = `https://fonts.googleapis.com/css2?family=${encodeURIComponent(fontName)}:wght@400;500;600;700&display=swap`;
+      doc.head.appendChild(link);
+    }
+    const rootStyle = doc.documentElement.style;
+    rootStyle.setProperty('--ty-font', `'${fontName}', sans-serif`);
+    rootStyle.setProperty('--st-font', `'${fontName}', sans-serif`);
+    doc.body.style.fontFamily = `'${fontName}', sans-serif`;
+  };
 
   // Lazy-fetch README only when the user opens the README tab
   useEffect(() => {
@@ -65,6 +87,19 @@ export function StudioModal({ item, onClose }) {
           </div>
 
           <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
+            {tab === 'studio' && item.entryUrl && (
+              <select
+                value={studioFont}
+                onChange={(e) => applyStudioFont(e.target.value)}
+                title="Change Studio Font"
+                className="secondary-btn"
+                style={{ padding: '4px 8px', fontSize: 12 }}
+              >
+                {STUDIO_FONTS.map((f) => (
+                  <option key={f} value={f}>Font: {f}</option>
+                ))}
+              </select>
+            )}
             {item.entryUrl && (
               <a
                 href={item.entryUrl}
@@ -87,6 +122,7 @@ export function StudioModal({ item, onClose }) {
           <div style={{ flex: 1, minHeight: 0, position: 'relative' }}>
             {item.entryUrl ? (
               <iframe
+                ref={iframeRef}
                 src={item.entryUrl}
                 title={item.title}
                 className="studio-iframe"

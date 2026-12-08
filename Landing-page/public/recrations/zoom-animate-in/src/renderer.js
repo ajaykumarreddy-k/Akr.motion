@@ -1,4 +1,4 @@
-import { FONT_FAMILY, LETTER_SPACING } from './measure.js';
+import { getFontFamily, LETTER_SPACING } from './measure.js';
 
 const VERT_SRC = `#version 300 es
 in vec2 a_pos;
@@ -119,7 +119,7 @@ export class ZoomAnimateRenderer {
 
     const superScale = 3.5;
     const tmp = document.createElement('canvas').getContext('2d');
-    tmp.font = `${fontStyle} ${fontSize}px ${FONT_FAMILY}`;
+    tmp.font = `${fontStyle} ${fontSize}px ${getFontFamily()}`;
     if ('letterSpacing' in tmp) tmp.letterSpacing = LETTER_SPACING;
     const w = Math.max(8, tmp.measureText(text).width);
     const padX = Math.ceil(fontSize * 0.28);
@@ -132,7 +132,7 @@ export class ZoomAnimateRenderer {
     c.height = Math.min(2048, Math.ceil(logicalH * superScale));
     const ctx = c.getContext('2d');
     ctx.scale(superScale, superScale);
-    ctx.font = `${fontStyle} ${fontSize}px ${FONT_FAMILY}`;
+    ctx.font = `${fontStyle} ${fontSize}px ${getFontFamily()}`;
     if ('letterSpacing' in ctx) ctx.letterSpacing = LETTER_SPACING;
     ctx.fillStyle = '#FFFFFF';
     ctx.textAlign = 'center';

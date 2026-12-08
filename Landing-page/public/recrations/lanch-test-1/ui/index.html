@@ -376,6 +376,15 @@
       <input id="site-url" type="text" placeholder="Paste any website URL (e.g. https://akr-vid.vercel.app)" />
       <button id="btn-analyze" class="btn-secondary">Analyze Site</button>
       <button id="btn-ai-modal" class="btn-secondary">AI Prompt / Paste</button>
+      <select id="font-select" style="width:auto;padding:7px 10px;border-radius:8px;background:#181b24;color:#fff;border:1px solid #2b3040;font-size:12px;">
+        <option value="Google Sans">Font: Google Sans</option>
+        <option value="Inter">Font: Inter</option>
+        <option value="Space Grotesk">Font: Space Grotesk</option>
+        <option value="Bebas Neue">Font: Bebas Neue</option>
+        <option value="Playfair Display">Font: Playfair Display</option>
+        <option value="JetBrains Mono">Font: JetBrains Mono</option>
+        <option value="Montserrat">Font: Montserrat</option>
+      </select>
     </div>
     <div class="actions">
       <button id="btn-draft" class="btn-secondary">Draft MP4 (30fps)</button>
@@ -805,6 +814,18 @@ Return ONLY valid JSON (no markdown explanation) using these exact keys:
     }
     document.getElementById('btn-draft').onclick = () => startRender('draft');
     document.getElementById('btn-render').onclick = () => startRender('final');
+    document.getElementById('font-select').addEventListener('change', (e) => {
+      const f = e.target.value;
+      const href = `https://fonts.googleapis.com/css2?family=${encodeURIComponent(f)}:wght@400;500;600;700&display=swap`;
+      for (const doc of [document, document.getElementById('preview-frame')?.contentDocument].filter(Boolean)) {
+        const id = 'dyn-gfont-' + f.replace(/[^a-z0-9]/gi, '-').toLowerCase();
+        if (!doc.getElementById(id)) {
+          const l = doc.createElement('link'); l.id = id; l.rel = 'stylesheet'; l.href = href;
+          doc.head.appendChild(l);
+        }
+        doc.body.style.fontFamily = `'${f}', sans-serif`;
+      }
+    });
 
     const ev = new EventSource('/api/events');
     ev.addEventListener('status', (e) => {

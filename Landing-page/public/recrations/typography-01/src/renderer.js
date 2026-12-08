@@ -1,4 +1,4 @@
-import { FONT_FAMILY, LETTER_SPACING } from './measure.js';
+import { getFontFamily, LETTER_SPACING } from './measure.js';
 
 const VERT_SRC = `#version 300 es
 in vec2 a_pos;
@@ -121,7 +121,7 @@ export class WebGLTypographyRenderer {
         c.height = Math.min(2048, Math.ceil(logicalH * superScale));
         const ctx = c.getContext('2d');
         ctx.scale(superScale, superScale);
-        ctx.font = `700 ${w.fontSize}px ${FONT_FAMILY}`;
+        ctx.font = `700 ${w.fontSize}px ${getFontFamily()}`;
         if ('letterSpacing' in ctx) ctx.letterSpacing = LETTER_SPACING;
         ctx.fillStyle = '#000000';
         ctx.textAlign = 'center';

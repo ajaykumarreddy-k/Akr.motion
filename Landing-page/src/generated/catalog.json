@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T19:40:33.754Z",
+  "generatedAt": "2026-12-08T18:39:21.232Z",
   "projectName": "akr.motion",
   "rootReadmeUrl": "/data/root-readme.md",
   "recrations": [
@@ -104,6 +104,21 @@
       "outputs": [],
       "clientRenderSupported": true,
       "readmeUrl": "/data/readmes/typography-01.md"
+    },
+    {
+      "id": "typography-02",
+      "slug": "typography-02",
+      "folderName": "typography-02",
+      "title": "Typography-02 — Customizable Stomp Kinetic Studio",
+      "description": "Editable Stomp kinetic typography Studio (http://127.0.0.1:3475) with bold attention-grabbing typography (1.38× default scale), 4 built-in WebGL2 fluid shader backgrounds + architectural grids, custom Image/Video backgrounds, customizable colors/gradients, and deterministic MP4 export (1280×720, 1920×1080, 1080×1920, 1080×1080).",
+      "tags": [
+        "WebGL2",
+        "Client Render"
+      ],
+      "entryUrl": "/recrations/typography-02/index.html",
+      "outputs": [],
+      "clientRenderSupported": true,
+      "readmeUrl": "/data/readmes/typography-02.md"
     },
     {
       "id": "zoom-animate-in",

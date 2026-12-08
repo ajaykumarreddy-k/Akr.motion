@@ -32,8 +32,11 @@ const ICON_THEMES = {
   'ribbon-text': { bg: 'linear-gradient(135deg, #7C3AED 0%, #EC4899 100%)', fg: '#FFFFFF', Icon: Ribbon },
   'side-in-and-out': { bg: 'linear-gradient(135deg, #09090B 0%, #27272A 100%)', fg: '#FFFFFF', Icon: MoveHorizontal },
   'typography-01': { bg: 'linear-gradient(135deg, #F4F4F5 0%, #E4E4E7 100%)', fg: '#151515', Icon: Type },
+  'typography-02': { bg: 'linear-gradient(135deg, #6366F1 0%, #EC4899 100%)', fg: '#FFFFFF', Icon: Type },
   'zoom-animate-in': { bg: 'linear-gradient(135deg, #0EA5E9 0%, #38BDF8 100%)', fg: '#FFFFFF', Icon: Maximize2 },
 };
+
+const LANDING_FONTS = ['Inter', 'Google Sans', 'Space Grotesk', 'Montserrat', 'Playfair Display', 'JetBrains Mono'];
 
 export default function App() {
   const [activeStudio, setActiveStudio] = useState(null);
@@ -41,6 +44,21 @@ export default function App() {
   const [searchOpen, setSearchOpen] = useState(false);
   const [query, setQuery] = useState('');
   const [copiedCmd, setCopiedCmd] = useState(false);
+  const [uiFont, setUiFont] = useState('Inter');
+
+  useEffect(() => {
+    if (uiFont !== 'Inter') {
+      const id = 'lp-gfont-' + uiFont.replace(/[^a-z0-9]/gi, '-').toLowerCase();
+      if (!document.getElementById(id)) {
+        const link = document.createElement('link');
+        link.id = id;
+        link.rel = 'stylesheet';
+        link.href = `https://fonts.googleapis.com/css2?family=${encodeURIComponent(uiFont)}:wght@400;500;600;700&display=swap`;
+        document.head.appendChild(link);
+      }
+    }
+    document.body.style.fontFamily = `'${uiFont}', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif`;
+  }, [uiFont]);
 
   useEffect(() => {
     const applyHash = () => {
@@ -155,6 +173,17 @@ export default function App() {
                 README
               </button>
             )}
+            <select
+              value={uiFont}
+              onChange={(e) => setUiFont(e.target.value)}
+              title="Change Landing Page Font"
+              className="secondary-btn"
+              style={{ padding: '4px 8px', fontSize: 12, borderRadius: 999 }}
+            >
+              {LANDING_FONTS.map((f) => (
+                <option key={f} value={f}>Font: {f}</option>
+              ))}
+            </select>
             <button
               className="icon-btn"
               onClick={() => setSearchOpen(true)}

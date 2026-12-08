@@ -31,6 +31,18 @@ export class AppleStyleEngine {
     root.setProperty('--panel-bg', theme.panelBg);
     root.setProperty('--gutter-bg', theme.gutterBg);
     root.setProperty('--ty-ink', theme.textColor);
+    const fname = theme.fontFamily || 'AppleDisplay';
+    if (fname !== 'AppleDisplay' && typeof document !== 'undefined') {
+      const id = 'dyn-gfont-' + fname.replace(/[^a-z0-9]/gi, '-').toLowerCase();
+      if (!document.getElementById(id)) {
+        const link = document.createElement('link');
+        link.id = id; link.rel = 'stylesheet';
+        link.href = `https://fonts.googleapis.com/css2?family=${encodeURIComponent(fname)}:wght@400;500;600;700&display=swap`;
+        document.head.appendChild(link);
+      }
+      try { await document.fonts.load(`500 48px '${fname}'`); } catch {}
+    }
+    root.setProperty('--ty-font', `'${fname}', 'AppleDisplay', -apple-system, sans-serif`);
     root.setProperty(
       '--ty-accent-grad',
       `linear-gradient(90deg, ${theme.accentStart} 0%, ${theme.accentMid} 52%, ${theme.accentEnd} 100%)`

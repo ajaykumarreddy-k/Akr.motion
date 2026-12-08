@@ -1,0 +1,125 @@
+@font-face {
+  font-family: 'StompDisplay';
+  src: url('/vendor/fonts/Inter-Variable.woff2') format('woff2');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: block;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.stomp-wrap {
+  position: relative;
+  overflow: hidden;
+  background: #E9E9E9;
+}
+
+.stomp-stage {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 1280px;
+  height: 720px;
+  transform-origin: top left;
+  overflow: hidden;
+  font-family: 'StompDisplay', -apple-system, BlinkMacSystemFont, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+#gl-bg {
+  position: absolute;
+  inset: 0;
+  width: 1280px;
+  height: 720px;
+  z-index: 1;
+}
+
+#stomp-root {
+  position: absolute;
+  inset: 0;
+  width: 1280px;
+  height: 720px;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+
+.st-line {
+  position: absolute;
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: 0.26em;
+  font-weight: 700;
+  letter-spacing: -0.035em;
+  line-height: 1.1;
+  white-space: nowrap;
+  will-change: transform, opacity;
+}
+
+.st-word {
+  display: inline-block;
+  padding: 0.1em 0.03em;
+  margin: -0.1em -0.03em;
+}
+
+.grad-purple {
+  background: linear-gradient(90deg, #9333EA 0%, #EC4899 50%, #3B82F6 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.grad-coral {
+  background: linear-gradient(90deg, #6366F1 0%, #EC4899 55%, #F97316 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.grad-cyan {
+  background: linear-gradient(90deg, #3B82F6 0%, #06B6D4 55%, #10B981 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.trio-wrap {
+  position: absolute;
+  inset: 0;
+  background: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 32px;
+  padding: 40px;
+}
+
+.trio-col {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.trio-box {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #E9E9E9;
+}
+
+.trio-label {
+  font-size: 14px;
+  font-weight: 500;
+  color: #333;
+  letter-spacing: -0.01em;
+}

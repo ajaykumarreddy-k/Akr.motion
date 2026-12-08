@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Typography-02 — Deterministic Render</title>
+  <link rel="stylesheet" href="/src/styles.css" />
+  <style>
+    html, body { width: 100%; height: 100%; background: #E9E9E9; overflow: hidden; }
+  </style>
+  <script src="/vendor/gsap.min.js"></script>
+</head>
+<body>
+  <div id="wrap" class="stomp-wrap">
+    <div id="stage" class="stomp-stage">
+      <canvas id="gl-bg" width="1280" height="720"></canvas>
+      <div id="stomp-root"></div>
+    </div>
+  </div>
+  <script type="module">
+    import { Typography02Engine } from '/src/engine.js';
+
+    const wrap = document.getElementById('wrap');
+    const stage = document.getElementById('stage');
+    const canvasEl = document.getElementById('gl-bg');
+    const rootEl = document.getElementById('stomp-root');
+
+    function layout(w, h) {
+      wrap.style.width = `${w}px`;
+      wrap.style.height = `${h}px`;
+      stage.style.transform = `scale(${Math.min(w / 1280, h / 720)})`;
+    }
+    layout(window.innerWidth, window.innerHeight);
+
+    const engine = new Typography02Engine({ rootEl, canvasEl, gsap: window.gsap });
+    window.__T02_READY__ = false;
+    await engine.init();
+    window.__T02_READY__ = true;
+
+    window.setupRender = ({ width = 1280, height = 720 } = {}) => layout(width, height);
+    window.seekFrame = (t) => engine.seek(t);
+    window.getDuration = () => engine.getDuration();
+  </script>
+</body>
+</html>

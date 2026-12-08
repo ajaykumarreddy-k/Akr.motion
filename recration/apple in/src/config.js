@@ -19,6 +19,7 @@ export const PRODUCT_SLOTS = [
 
 export const DEFAULT_CONFIG = {
   theme: {
+    fontFamily: 'AppleDisplay',
     panelBg: '#F6F6F6',
     gutterBg: '#CBCBCB',
     textColor: '#1D1D1F',

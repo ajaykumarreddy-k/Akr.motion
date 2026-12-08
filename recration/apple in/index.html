@@ -469,6 +469,24 @@
             </div>
 
             <div class="card">
+              <div class="card-title">Typography Font</div>
+              <div class="field">
+                <label>Font Selector</label>
+                <select id="font-select">
+                  <option value="AppleDisplay">Apple Display (Default Inter)</option>
+                  <option value="Google Sans">Google Sans</option>
+                  <option value="Space Grotesk">Space Grotesk</option>
+                  <option value="Bebas Neue">Bebas Neue</option>
+                  <option value="Playfair Display">Playfair Display</option>
+                  <option value="JetBrains Mono">JetBrains Mono</option>
+                  <option value="Montserrat">Montserrat</option>
+                  <option value="__custom__">Custom Google Font...</option>
+                </select>
+              </div>
+              <input id="font-custom" type="text" placeholder="Custom Google Font name..." style="display:none;" />
+            </div>
+
+            <div class="card">
               <div class="card-title">Custom Background Image / Video</div>
               <div class="field">
                 <label>Background Mode</label>
@@ -684,6 +702,16 @@
       if (!f) return;
       state.texts.customLogoUrl = await uploadFile(f);
       scheduleCompile();
+    });
+
+    document.getElementById('font-select').addEventListener('change', (e) => {
+      const v = e.target.value;
+      document.getElementById('font-custom').style.display = v === '__custom__' ? 'block' : 'none';
+      if (v !== '__custom__') { state.theme.fontFamily = v; scheduleCompile(); }
+    });
+    document.getElementById('font-custom').addEventListener('change', (e) => {
+      const v = e.target.value.trim();
+      if (v) { state.theme.fontFamily = v; scheduleCompile(); }
     });
 
     document.getElementById('bg-type').addEventListener('change', (e) => {

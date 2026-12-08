@@ -23,7 +23,7 @@
   position: relative;
   overflow: hidden;
   background: var(--gutter-bg);
-  font-family: 'AppleDisplay', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-family: var(--ty-font, 'AppleDisplay', -apple-system, BlinkMacSystemFont, sans-serif);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
@@ -67,7 +67,10 @@
   pointer-events: none;
 }
 
-#gl-back { z-index: 8; }
+#gl-back {
+  z-index: 8;
+}
+
 #panels-root {
   position: absolute;
   inset: 0;
@@ -75,7 +78,10 @@
   height: 414px;
   pointer-events: none;
 }
-#gl-front { z-index: 30; }
+
+#gl-front {
+  z-index: 30;
+}
 
 .mod-panel {
   position: absolute;

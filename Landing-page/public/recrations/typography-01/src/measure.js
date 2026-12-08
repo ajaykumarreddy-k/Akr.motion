@@ -1,12 +1,36 @@
 export const FONT_FAMILY = "'Google Sans', 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif";
 export const LETTER_SPACING = '-0.03em';
 
+let activeFontFamily = FONT_FAMILY;
+export function getFontFamily() { return activeFontFamily; }
+
+export async function setFontFamily(fontName) {
+  const clean = String(fontName || '').trim();
+  if (!clean || clean === 'Google Sans') {
+    activeFontFamily = FONT_FAMILY;
+  } else {
+    activeFontFamily = `'${clean}', 'Google Sans', sans-serif`;
+    if (typeof document !== 'undefined') {
+      const id = 'dyn-gfont-' + clean.replace(/[^a-z0-9]/gi, '-').toLowerCase();
+      if (!document.getElementById(id)) {
+        const link = document.createElement('link');
+        link.id = id;
+        link.rel = 'stylesheet';
+        link.href = `https://fonts.googleapis.com/css2?family=${encodeURIComponent(clean)}:wght@400;600;700;800&display=swap`;
+        document.head.appendChild(link);
+      }
+      try { await document.fonts.load(`700 96px '${clean}'`); } catch {}
+    }
+  }
+  await waitForFonts();
+}
+
 const measureCanvas = typeof document !== 'undefined' ? document.createElement('canvas') : null;
 const measureCtx = measureCanvas ? measureCanvas.getContext('2d') : null;
 
 export async function waitForFonts() {
   if (typeof document !== 'undefined' && document.fonts) {
-    try { await document.fonts.load(`700 96px ${FONT_FAMILY}`); } catch {}
+    try { await document.fonts.load(`700 96px ${activeFontFamily}`); } catch {}
     await document.fonts.ready;
   }
 }
@@ -15,7 +39,7 @@ export function measureWord(text, fontSize, fontWeight = 700) {
   if (!measureCtx) {
     return { width: text.length * fontSize * 0.54, height: fontSize * 1.15, ascent: fontSize * 0.85, descent: fontSize * 0.22 };
   }
-  measureCtx.font = `${fontWeight} ${fontSize}px ${FONT_FAMILY}`;
+  measureCtx.font = `${fontWeight} ${fontSize}px ${activeFontFamily}`;
   if ('letterSpacing' in measureCtx) measureCtx.letterSpacing = LETTER_SPACING;
   const metrics = measureCtx.measureText(text);
   const ascent = metrics.actualBoundingBoxAscent || fontSize * 0.78;

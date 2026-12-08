@@ -28,6 +28,7 @@
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
 <script type="module">
   import { KineticTypographyEngine } from './src/engine.js';
+  import { setFontFamily } from './src/measure.js';
   const canvas = document.getElementById('gl-canvas');
   const bgImg = document.getElementById('bg-img');
   const bgVideo = document.getElementById('bg-video');
@@ -35,7 +36,8 @@
   const engine = new KineticTypographyEngine(canvas, window.gsap);
   let activeBgType = 'none';
 
-  window.setupComposition = async ({ text, width, height, bgType, bgUrl, bgDimOpacity, inkColor, bgColor }) => {
+  window.setupComposition = async ({ text, fontFamily, width, height, bgType, bgUrl, bgDimOpacity, inkColor, bgColor }) => {
+    if (fontFamily) await setFontFamily(fontFamily);
     activeBgType = bgType || 'none';
     bgImg.style.display = 'none';
     bgVideo.style.display = 'none';

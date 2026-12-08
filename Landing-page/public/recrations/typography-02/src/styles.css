@@ -1,0 +1,100 @@
+@font-face {
+  font-family: 'StompDisplay';
+  src: url('/recrations/typography-02/vendor/fonts/Inter-Variable.woff2') format('woff2');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: block;
+}
+
+:root {
+  --st-grad: linear-gradient(90deg, #9333EA 0%, #EC4899 50%, #3B82F6 100%);
+  --st-light-ink: #111111;
+  --st-dark-ink: #FFFFFF;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+.stomp-wrap {
+  position: relative;
+  overflow: hidden;
+  background: #111111;
+}
+
+.stomp-stage {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 1280px;
+  height: 720px;
+  transform-origin: top left;
+  overflow: hidden;
+  font-family: var(--st-font, 'StompDisplay', -apple-system, BlinkMacSystemFont, sans-serif);
+  -webkit-font-smoothing: antialiased;
+}
+
+.bg-media-layer {
+  position: absolute;
+  inset: 0;
+  width: 1280px;
+  height: 720px;
+  object-fit: cover;
+  z-index: 1;
+  display: none;
+  pointer-events: none;
+}
+
+#bg-dim {
+  position: absolute;
+  inset: 0;
+  background: #000;
+  opacity: 0;
+  z-index: 2;
+  pointer-events: none;
+}
+
+#gl-bg {
+  position: absolute;
+  inset: 0;
+  width: 1280px;
+  height: 720px;
+  z-index: 4;
+  pointer-events: none;
+}
+
+#stomp-root {
+  position: absolute;
+  inset: 0;
+  width: 1280px;
+  height: 720px;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+
+.st-line {
+  position: absolute;
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: 0.25em;
+  font-weight: 700;
+  letter-spacing: -0.035em;
+  line-height: 1.12;
+  white-space: nowrap;
+  will-change: transform, opacity;
+}
+
+.st-word {
+  display: inline-block;
+  padding: 0.12em 0.04em;
+  margin: -0.12em -0.04em;
+}
+
+.st-grad {
+  background: var(--st-grad);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}

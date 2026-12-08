@@ -117,6 +117,24 @@
     <div class="section-title" style="margin-top:6px;"><span>Colors &amp; Background</span></div>
     <div class="bg-panel">
       <div class="row">
+        <span>Font Family</span>
+        <select id="font-select" style="width:160px;">
+          <option value="Google Sans">Google Sans</option>
+          <option value="Inter">Inter</option>
+          <option value="Space Grotesk">Space Grotesk</option>
+          <option value="Bebas Neue">Bebas Neue</option>
+          <option value="Playfair Display">Playfair Display</option>
+          <option value="JetBrains Mono">JetBrains Mono</option>
+          <option value="Montserrat">Montserrat</option>
+          <option value="Oswald">Oswald</option>
+          <option value="__custom__">Custom Google Font...</option>
+        </select>
+      </div>
+      <div class="row" id="font-custom-row" style="display:none;">
+        <span>Custom Font</span>
+        <input id="font-custom" type="text" placeholder="e.g. Syne" style="width:160px;" />
+      </div>
+      <div class="row">
         <span>Font Color</span>
         <div style="display:flex;gap:6px;align-items:center;">
           <input id="ink-color-picker" type="color" value="#000000" style="width:34px;height:30px;border:none;background:none;cursor:pointer;" />
@@ -186,6 +204,17 @@
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
 <script type="module">
   import { KineticTypographyEngine } from './src/engine.js';
+  import { setFontFamily } from './src/measure.js';
+  let activeFontName = 'Google Sans';
+  document.getElementById('font-select').onchange = async (e) => {
+    const v = e.target.value;
+    document.getElementById('font-custom-row').style.display = v === '__custom__' ? 'flex' : 'none';
+    if (v !== '__custom__') { activeFontName = v; await setFontFamily(v); recompile(); }
+  };
+  document.getElementById('font-custom').onchange = async (e) => {
+    const v = e.target.value.trim();
+    if (v) { activeFontName = v; await setFontFamily(v); recompile(); }
+  };
 
   const canvas = document.getElementById('gl-canvas');
   const stageWrap = document.getElementById('stage-wrap');
@@ -406,6 +435,7 @@
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({
         text: lines.join('\n'),
+        fontFamily: activeFontName,
         width: w,
         height: h,
         fps: Number(fpsEl.value),

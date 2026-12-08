@@ -24,13 +24,15 @@
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
 <script type="module">
   import { ZoomAnimateEngine } from './src/engine.js';
+  import { setFontFamily } from './src/measure.js';
   const engine = new ZoomAnimateEngine(document.getElementById('gl-canvas'), window.gsap);
   const bgImg = document.getElementById('bg-img');
   const bgVideo = document.getElementById('bg-video');
   const bgDim = document.getElementById('bg-dim');
   let activeBgType = 'none';
 
-  window.setupComposition = async ({ config, width, height, bgType, bgUrl, bgDimOpacity }) => {
+  window.setupComposition = async ({ config, fontFamily, width, height, bgType, bgUrl, bgDimOpacity }) => {
+    if (fontFamily) await setFontFamily(fontFamily);
     activeBgType = bgType || 'none';
     bgImg.style.display = 'none'; bgVideo.style.display = 'none'; bgDim.style.display = 'none';
     document.querySelector('.stage').style.background = activeBgType === 'none' ? ((config && config.bgColor) || '#F4F4F4') : '#000000';

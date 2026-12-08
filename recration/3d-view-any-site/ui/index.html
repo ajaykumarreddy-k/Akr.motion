@@ -174,6 +174,18 @@
         <input id="url" type="url" placeholder="https://example.com" required />
       </div>
 
+      <div class="field">
+        <label for="font-select">Typography Font</label>
+        <select id="font-select">
+          <option value="Inter">Inter (Default)</option>
+          <option value="Google Sans">Google Sans</option>
+          <option value="Space Grotesk">Space Grotesk</option>
+          <option value="Playfair Display">Playfair Display</option>
+          <option value="Montserrat">Montserrat</option>
+          <option value="JetBrains Mono">JetBrains Mono</option>
+        </select>
+      </div>
+
       <div class="row">
         <div class="field">
           <label for="brand">Brand Name (optional, auto-detected)</label>
@@ -272,6 +284,17 @@
         const err = await res.json();
         appendLog('Error: ' + err.error);
       }
+    });
+
+    document.getElementById('font-select').addEventListener('change', (e) => {
+      const f = e.target.value;
+      const id = 'dyn-gfont-' + f.replace(/[^a-z0-9]/gi, '-').toLowerCase();
+      if (!document.getElementById(id)) {
+        const l = document.createElement('link'); l.id = id; l.rel = 'stylesheet';
+        l.href = `https://fonts.googleapis.com/css2?family=${encodeURIComponent(f)}:wght@400;500;600;700&display=swap`;
+        document.head.appendChild(l);
+      }
+      document.body.style.fontFamily = `'${f}', sans-serif`;
     });
   </script>
 </body>
