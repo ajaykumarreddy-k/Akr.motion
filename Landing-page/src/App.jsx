@@ -238,8 +238,15 @@ export default function App() {
                     return (
                       <button key={item.id} className="item-row" onClick={() => openStudio(item)}>
                         <div className="item-icon" style={{ background: theme.bg, color: theme.fg }}>
-                          <IconComp size={18} strokeWidth={1.9} />
-                          {hasOutput && <span className="output-dot" title="Has /output preview" />}
+                          <img
+                            src={`/icons/${item.slug}.png`}
+                            alt={item.title}
+                            loading="lazy"
+                            style={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block', position: 'relative', zIndex: 1 }}
+                            onError={(e) => { e.currentTarget.style.display = 'none'; }}
+                          />
+                          <IconComp size={18} strokeWidth={1.9} style={{ position: 'absolute' }} />
+                          {hasOutput && <span className="output-dot" title="Has /output preview" style={{ zIndex: 2 }} />}
                         </div>
 
                         <div className="item-body">

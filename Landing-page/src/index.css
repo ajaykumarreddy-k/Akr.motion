@@ -368,9 +368,9 @@ a {
 }
 
 .item-icon {
-  width: 2.5rem;
-  height: 2.5rem;
-  border-radius: 0.75rem;
+  width: 4.5rem;
+  height: 2.85rem;
+  border-radius: 0.6rem;
   flex-shrink: 0;
   display: grid;
   place-items: center;

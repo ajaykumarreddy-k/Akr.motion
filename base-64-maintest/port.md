@@ -2348,3 +2348,490 @@ READMEs Updated: recration/side-in-and-out/README.md and README.md (including bo
 Verification
 Verified both bun run dev and npm.cmd run dev start cleanly on port 3471 (GET / and GET /render.html return 200).
 Verified POST /api/upload-media and deterministic 16:9 src/export-cli.mjs export (1280×720, custom beats, InterDisplay + BebasNeue fonts, custom BG image, 83,263 bytes), then cleaned up all temporary test files.
+Typography-02  - make this and show me the preview
+
+Rendering output/typography_02_720p.mp4 (2,246 frames, 74.87s @ 30 FPS, 1280×720) with WebGL2 procedural shaders and GSAP stomp choreography, and generating a preview contact sheet. Waiting for completion.
+
+Built Typography-02 inside c:\Ajay\port vid\Typography-02 (74.87s, 1280×720 @ 30 FPS, 2,246 frames) and started the live preview Studio.
+
+Live Preview & Output
+Live Preview Studio: http://127.0.0.1:3473 (running now with Play/Pause, timeline scrubber, section jump buttons, synchronized assets/audio.m4a, and MP4 export).
+Rendered Video: typography_02_720p.mp4 (2,246 frames, 74.87s @ 30 FPS, 1280×720, 2,276,541 bytes, muxed with original AAC audio).
+Preview Contact Sheet: preview_sheet.png (16 keyframe checkpoints across Parts 1–4).
+Architecture
+src/renderer.js: WebGL2 shader renderer (StompGLRenderer) driving solid #E9E9E9 / #111111 / #FFFFFF backgrounds plus 6 procedural GLSL fluid and architectural grid shaders.
+src/timeline.js & src/engine.js: Complete 74.87s GSAP Stomp timeline covering Part 1 (0–32.3s monochrome + gradient stomp), Part 2 (32.3–51.1s 18-second gradient & fluid shader version), Part 3 (51.1–62.7s 10-second architectural stomp), and Part 4 (62.7–74.87s 3-up 1080×1920, 1080×1350, 1080×1080 social media versions).
+index.html, render.html, server.mjs, src/export-cli.mjs, & package.json.
+make the text lil bigger so that it gabs the attention and user can change anything from the video background and default 4 bgs u already use and as useual the normal text edit and that it and add this to the recration and add the readme and update the landing page with this too and thats it in reacreation folder bun run dev or npm run dev and thats it and finish it 
+
+Created the customizable typography-02 Studio inside c:\Ajay\port vid\recration\typography-02 with larger attention-grabbing typography, all 4 built-in WebGL2 fluid shader backgrounds, custom image/video background support, and updated the READMEs.
+
+What Was Built
+src/config.js & src/timeline.js: Editable Stomp sequence with 1.38× default global text scale (adjustable 0.8×–2.0×), per-beat text, animation (stomp, words, spotlight, pan), size, duration, gradient toggle, and background (Light, Dark, BG 1–4 Fluid Shaders, Arch Dark Grid, Arch B&W Lines).
+src/renderer.js, src/engine.js, & src/styles.css: WebGL2 shader renderer supporting the 4 fluid shader presets, architectural grids, and transparent mode for custom Image/Video backgrounds with dim overlay.
+index.html, render.html, server.mjs, src/export-cli.mjs, & package.json: Dark-themed Google Sans Studio (http://127.0.0.1:3475) with + Add Beat, Remove, Reset, media upload (POST /api/upload-media), custom soundtrack (Preset / Custom / Muted), and multi-aspect MP4 export (1280×720, 1920×1080, 1080×1920, 1080×1080).
+READMEs Updated: recration/typography-02/README.md and README.md.
+Verification
+Verified both bun run dev and npm.cmd run dev start cleanly on port 3475 (GET / and GET /render.html return 200).
+Verified POST /api/upload-media and deterministic src/export-cli.mjs export (1280×720, 1.45× text scale, custom uploaded BG image, 47,056 bytes), then cleaned up all temporary test files.
+recration Landing-page  for all projects add a font changer and selecter option for me and thats it 
+
+Added a Font Selector & Custom Font Changer across all 8 recration/ studios and Landing-page, and synced/built Landing-page:
+
+recration/ Projects Updated
+ribbon-text, zoom-animate-in, & typography-01:
+Added getFontFamily() / setFontFamily(fontName) with dynamic Google Fonts loading in ribbon-text/src/measure.js, zoom-animate-in/src/measure.js, and typography-01/src/measure.js, plus renderer.js updates.
+Added Font Preset dropdowns (Google Sans, Inter, Space Grotesk, Bebas Neue, Playfair Display, JetBrains Mono, Montserrat, Oswald, and Custom Google Font...) in ribbon-text/index.html, zoom-animate-in/index.html, and typography-01/index.html, and wired fontFamily into render.html and export-cli.mjs.
+apple in & typography-02:
+Added theme.fontFamily + live Google Font loading and CSS variable --ty-font / --st-font in apple in/index.html, apple in/src/engine.js, typography-02/index.html, and typography-02/src/engine.js.
+side-in-and-out: Already includes per-beat font selectors (Bebas Neue, Six Caps, Inter Display, Google Sans) in side-in-and-out/index.html.
+3d-view-any-site & lanch-test-1: Added Font Selector dropdowns in 3d-view-any-site/ui/index.html and lanch-test-1/ui/index.html.
+Landing-page Updated & Built
+Landing-page/src/App.jsx: Added typography-02 icon theme and a top-bar UI Font Selector (Inter, Google Sans, Space Grotesk, Montserrat, Playfair Display, JetBrains Mono).
+Landing-page/src/components/StudioModal.jsx: Added a live Studio Font Selector in the modal header when Live Studio is active.
+Ran npm.cmd run build (sync-catalog.mjs && vite build): synced all 8 recration/ studios and built Landing-page/dist cleanly (3.30s, exit code 0).
+Rubbion on num and text  yep make this 
+
+I have verified the Studio server on port 3477 (200 OK on / and /render.html) and launched the 353-frame 60 FPS MP4 export (output/ribbon_num_60fps.mp4) along with the side-by-side comparison sheet. Waiting for the render to finish.
+
+Tuned the -0.24 rad numeral tilt, 46px ribbon width, butt caps at over/under weave crossings, and RIBBON_CTRL loops to match the reference composition; re-exporting output/ribbon_num_60fps.mp4 and updating the comparison sheet now.
+
+Updated the spline crossings so the ribbon sweeps continuously over the diagonal stems and only dips under each 2 inside the numeral stroke; re-exporting output/ribbon_num_60fps.mp4 now.
+
+Recreated the Ribbon on Number & Text reference animation (744×504, 5.89s, 60 FPS, 353 frames) in Rubbion on num and text.
+
+What Was Built & Verified
+WebGL2 + GSAP 3-Pass Renderer (src/renderer.js, src/timeline.js, src/engine.js):
+#EEECEA background with giant tilted (-0.24 rad) overlapping #FC7CDE numerals (222).
+Catmull-Rom spline (RIBBON_CTRL) rendered in 3 passes (under-numeral ribbon, numerals, over-numeral ribbon) at 46px width in #2F13AE with #FFFFFF multilingual marquee text scrolling along arc-length tangents.
+Interactive Studio & Font Selector (index.html, server.mjs, README.md):
+Served on port 3477 (bun run dev / npm.cmd run dev); verified 200 OK on / and /render.html.
+Editable numerals, marquee text, colors, ribbon width, scroll speed, and font selector.
+Deterministic 60 FPS MP4 Export (src/export-cli.mjs):
+Exported 353 frames (5.89s @ 60fps, 744x504) muxed with assets/audio.m4a to output/ribbon_num_60fps.mp4 and visually verified against the reference at 0.0s, 2.5s, and 5.0s.
+Run Locally
+powershell
+cd "c:\Ajay\port vid\Rubbion on num and text"
+bun run dev
+
+Then open http://localhost:3477.
+
+Giant Numerals / Text size adjestment and ribbon is broken along the thing and thats it 
+
+Added the Numeral / Text Size slider (120–560px, default 440px) and switched Pass 1 to render the full continuous ribbon so there are never wedge gaps at weave transitions; re-exporting output/ribbon_num_60fps.mp4 and capturing verification screenshots now.
+
+Fixed both issues in Rubbion on num and text:
+
+Seamless Ribbon (No Wedge Gaps): Updated Pass 1 in drawRibbonPass (overPass: 'all') to draw the full continuous spline underneath the numerals, with Pass 3 drawing only the over: true segments on top—verified with empty numerals (numText: '') and custom text (numText: 'HEY').
+Giant Numerals / Text Size Slider: Added numSize (120–560 px, default 440 px) to DEFAULT_CONFIG, buildRibbonNumTimeline, and the Studio sidebar in index.html.
+Re-exported MP4: Updated output/ribbon_num_60fps.mp4 (353 frames @ 60 FPS, 744×504).
+ribbon and text not checking in the line make the cure bigger and behind the text and all u know that and thats it
+
+Widened the ribbon's top/bottom arches and added a transition-margin check so Pass 3 text never overhangs onto the numerals at weave crossings; re-exporting output/ribbon_num_60fps.mp4 and capturing a verification frame now.
+
+Tucked the 2nd arch's weave transition points inside the numeral stroke so no butt cap is visible in the background; re-exporting output/ribbon_num_60fps.mp4 and capturing the verification frame now.
+
+Updated src/renderer.js and re-exported output/ribbon_num_60fps.mp4:
+
+Bigger, Smoother Curves: Expanded the top arches and bottom loops in RIBBON_CTRL and tucked the over/under weave transitions behind the numeral strokes.
+No Text Overhang at Crossings: Added a transition-margin check in drawRibbonPass so Pass 3 characters near an over boundary are omitted from Pass 3 and rendered cleanly behind the numerals by Pass 1.
+make this ribbon below that and make this ribbon bigger and behing all set fix em
+
+Increased the ribbon width (52px / 18px text), enlarged the top/bottom loops, and moved all over/under transitions into the open background so the numerals cleanly mask every behind-crossing; re-exporting output/ribbon_num_60fps.mp4 and capturing the verification frame now.
+
+Fixed and verified in src/renderer.js and src/engine.js:
+
+Bigger Ribbon & Larger Loops: Increased default ribbonWidth to 52px (18px marquee text) and expanded the top arches and bottom loops in RIBBON_CTRL.
+Clean Behind-Text Masking: Placed every over <-> under transition in the open background before/after each numeral so the numerals themselves mask the behind-crossings with zero butt-cap steps or text overhang.
+Re-exported MP4: Updated output/ribbon_num_60fps.mp4 (353 frames @ 60 FPS, 744×504).
+fix this and make it 16:9 and spread it and as the number comes in ribbon made text is resized to fit to screen and smooth out the curves
+
+Converted the composition to 16:9 (1280×720) with centripetal Catmull-Rom spline smoothing, spread-out ribbon loops, peak/trough background-space transitions, and automatic width-fitting for the numerals/text; exporting output/ribbon_num_60fps.mp4 and capturing verification screenshots now.
+
+Updated Rubbion on num and text to 16:9 (1280×720) with smooth curves and auto-fit text:
+
+16:9 Spread & Smooth Curves (src/renderer.js, index.html, render.html, src/export-cli.mjs):
+Switched the logical canvas, Studio viewport (16 / 9), and default export resolution to 1280×720 (with 1920×1080 FHD also available).
+Replaced uniform Catmull-Rom with centripetal Catmull-Rom (alpha = 0.5) across RIBBON_CTRL spread over 1280×720, and placed over <-> under transitions at the open-background peaks/troughs so zero butt-cap steps appear over the numerals.
+Auto-Fit Numerals / Text (src/renderer.js, src/engine.js):
+Automatically measures numText at numSize (default 540 px) and scales it down to fit within 86% of the 1280px width when longer words or numbers are entered (verified with 222 and DESIGN).
+Re-exported MP4: output/ribbon_num_60fps.mp4 (353 frames @ 60 FPS, 1280×720).
+now add this to the recreation and landing site and thats it and uodate the readme's and thats it 
+
+Added Ribbon on Number & Text to recration/, synced it to the landing site, and updated all READMEs:
+
+Added to Recreation: recration/ribbon-on-num-and-text (including README.md and output/ribbon_num_60fps.mp4).
+Added to Landing Site: Added the 'ribbon-on-num-and-text' icon theme in Landing-page/src/App.jsx and ran npm.cmd run build in Landing-page ([sync-catalog] Synced 9 recrations and 2 prompts into Landing-page., vite build succeeded).
+Updated READMEs: Updated Rubbion on num and text/README.md, recration/ribbon-on-num-and-text/README.md, and README.md.
+recration Landing-page check the projects like user can upload the custom font add that feature
+
+Added Custom Font Upload (.ttf, .otf, .woff, .woff2) across all 9 projects in recration and in Landing-page:
+
+Landing Page Studio Modal (Landing-page/src/components/StudioModal.jsx): Added an Upload Font button next to the Font: selector in the Live Studio header that loads the uploaded FontFace into both the host document and the studio iframe, applies it to CSS variables/body, and updates any inner #font-select.
+All 9 Recreation Studios: Added an Upload Custom Font (.ttf/.otf/.woff2) button using FontFace + document.fonts.add(...) and auto-selection in:
+3d-view-any-site/ui/index.html
+apple in/index.html
+lanch-test-1/ui/index.html
+ribbon-on-num-and-text/index.html
+ribbon-text/index.html
+side-in-and-out/index.html
+typography-01/index.html
+typography-02/index.html
+zoom-animate-in/index.html
+Catalog Sync & Build: Ran npm.cmd run build in Landing-page ([sync-catalog] Synced 9 recrations and 2 prompts into Landing-page., vite build succeeded in 3.10s).
+make the landing site u know main directory so that i can host it in the cloud fare u know and thats it 
+
+Added root package.json and vite.config.js pointing to Landing-page and outputting to dist/; running npm install and npm run build at the main directory now to verify Cloudflare Pages readiness.
+
+Configured the main directory (c:\Ajay\port vid) so the landing site builds and deploys directly from the root on Cloudflare Pages:
+
+Root Config: Added package.json and vite.config.js (root: 'Landing-page', outDir: '../dist'), and added dist/ to .gitignore.
+Verified Root Build: Ran npm.cmd install and npm.cmd run build from c:\Ajay\port vid ([sync-catalog] Synced 9 recrations and 2 prompts into Landing-page., ✓ built in 2.15s), producing dist/index.html and dist/recrations/ribbon-on-num-and-text/index.html.
+Cloudflare Pages Settings
+Root directory: / (default)
+Build command: npm run build (or bun run build)
+Build output directory: dist
+soooo,,,,,, it has to be  client side render client system should run all this and render this and do the lazy fetch u know do not put the entire load at once soo thats all it is for the landing site thats all
+
+Verified and tightened 100% client-side rendering and lazy fetching for the landing site (c:\Ajay\port vid\dist):
+
+Client-Side WebCodecs + MP4 Muxer: Landing-page/public/client-render-shim.js is injected into every synced studio and intercepts /api/events, /api/config, /api/upload-bg, /api/upload-media, /api/export, /api/render, and /api/analyze so all rendering and MP4 encoding (VideoEncoder + /vendor/mp4-muxer.mjs) runs on the user's browser without a backend server.
+Lazy Fetching Only:
+catalog.json is only 8.4 KB—all READMEs (/data/readmes/*.md) and prompts (/data/prompts/*.md) are fetched lazily only when opened.
+StudioModal.jsx and PromptModal.jsx are React.lazy chunks; <video> previews use preload="none", the Live Studio <iframe> uses loading="lazy" and only mounts on the Live Studio tab, and ribbon-on-num-and-text/index.html audio uses preload="none".
+Rebuilt dist/: Ran npm.cmd run build from c:\Ajay\port vid (✓ built in 2.97s) and verified dist/client-render-shim.js, dist/vendor/mp4-muxer.mjs, and dist/data/readmes/ribbon-on-num-and-text.md.
+Default account
+[Account home](https://dash.cloudflare.com/b9bf736aacaca58b95a2535bffe60dc9/home)
+Recents
+Domains
+Observability
+Build
+Compute
+[Workers & Pages](https://dash.cloudflare.com/b9bf736aacaca58b95a2535bffe60dc9/workers-and-pages)
+[Observability](https://dash.cloudflare.com/b9bf736aacaca58b95a2535bffe60dc9/observability)
+[Workers for Platforms](https://dash.cloudflare.com/b9bf736aacaca58b95a2535bffe60dc9/workers-for-platforms)
+[Containers](https://dash.cloudflare.com/b9bf736aacaca58b95a2535bffe60dc9/workers/containers)
+[Durable Objects](https://dash.cloudflare.com/b9bf736aacaca58b95a2535bffe60dc9/workers/durable-objects)
+[Queues](https://dash.cloudflare.com/b9bf736aacaca58b95a2535bffe60dc9/workers/queues)
+[Workflows](https://dash.cloudflare.com/b9bf736aacaca58b95a2535bffe60dc9/workers/workflows)
+[Browser Run](https://dash.cloudflare.com/b9bf736aacaca58b95a2535bffe60dc9/workers/browser-run)
+[VPC](https://dash.cloudflare.com/b9bf736aacaca58b95a2535bffe60dc9/workers/vpc)
+Email Service
+[Workers plans](https://dash.cloudflare.com/b9bf736aacaca58b95a2535bffe60dc9/workers/plans)
+[Flagship](https://dash.cloudflare.com/b9bf736aacaca58b95a2535bffe60dc9/flagship)
+AI
+Storage & databases
+Images & Stream
+Realtime
+Protect & connect
+Application security
+Zero Trust
+Networking
+Threats & defense
+Monetize
+Delivery & performance
+Manage account
+Abuse & enforcement
+[Settings](https://dash.cloudflare.com/b9bf736aacaca58b95a2535bffe60dc9/settings/profile)
+[Workers & Pages](https://dash.cloudflare.com/b9bf736aacaca58b95a2535bffe60dc9/workers-and-pages)akr-motion
+Production
+[Support](https://dash.cloudflare.com/?to=/:account/support)
+[Overview](https://dash.cloudflare.com/b9bf736aacaca58b95a2535bffe60dc9/workers/services/view/akr-motion/production)[Metrics](https://dash.cloudflare.com/b9bf736aacaca58b95a2535bffe60dc9/workers/services/view/akr-motion/production/metrics)[Deployments](https://dash.cloudflare.com/b9bf736aacaca58b95a2535bffe60dc9/workers/services/view/akr-motion/production/deployments)[Observability](https://dash.cloudflare.com/b9bf736aacaca58b95a2535bffe60dc9/workers/services/view/akr-motion/production/observability)[Issues](https://dash.cloudflare.com/b9bf736aacaca58b95a2535bffe60dc9/workers/services/view/akr-motion/production/issues)[Domains](https://dash.cloudflare.com/b9bf736aacaca58b95a2535bffe60dc9/workers/services/view/akr-motion/production/domains)[Access](https://dash.cloudflare.com/b9bf736aacaca58b95a2535bffe60dc9/workers/services/view/akr-motion/production/access)[Settings](https://dash.cloudflare.com/b9bf736aacaca58b95a2535bffe60dc9/workers/services/view/akr-motion/production/settings)
+[Latest build failed](https://dash.cloudflare.com/b9bf736aacaca58b95a2535bffe60dc9/workers/services/view/akr-motion/production/builds/090d5345-ac96-4771-a4dd-4c9eb8e624af)
+[Edit code](https://dash.cloudflare.com/b9bf736aacaca58b95a2535bffe60dc9/workers/services/edit/akr-motion/production)
+[Back to deployments](https://dash.cloudflare.com/b9bf736aacaca58b95a2535bffe60dc9/workers/services/view/akr-motion/production/deployments)Build #090d5345
+1m 6s
+main
+Manually deployed
+1m ago, Dec 8, 2026, 19:58:54 UTC
+Build settingsajaykumarreddy-k/Akr.motion
+Build command
+npm run build
+Deploy command
+npx wrangler deploy
+Root directory
+/
+Build token
+a-s-motersports build token
+Build variables
+None
+Initializing
+9s
+01:28:56.545
+Cloning
+5s
+01:29:05.380
+Installing
+4s
+01:29:09.969
+Building
+4s
+01:29:13.943
+Deploying
+45s
+01:29:17.506
+01:29:38.997
+"enabled": true
+01:29:38.997
+},
+01:29:38.997
+"assets": {
+01:29:38.997
+"not_found_handling": "single-page-application"
+01:29:38.997
+}
+01:29:38.997
+}
+01:29:38.998
+01:29:38.998
+🛠️ Configuring project for Vite
+01:29:38.999
+01:29:38.999
+? Proceed with setup?
+01:29:38.999
+🤖 Using fallback value in non-interactive context: yes
+01:29:55.861
+├ Adding Wrangler files to the .gitignore file
+01:29:55.862
+│ updated .gitignore file
+01:29:55.862
+│
+01:29:55.863
+[build] Running: npm run build
+01:29:56.029
+[build]
+01:29:56.030
+[build] > akr-motion-landing@1.0.0 build
+01:29:56.030
+[build] > node Landing-page/scripts/sync-catalog.mjs && vite build
+01:29:56.031
+[build]
+01:29:56.032
+[build]
+01:29:56.154
+[build] [sync-catalog] Synced 9 recrations and 2 prompts into Landing-page.
+01:29:56.154
+[build]
+01:29:57.645
+[build] vite v6.4.6 building for production...
+01:29:57.646
+[build]
+01:29:57.720
+[build] transforming...
+01:29:57.721
+[build]
+01:30:00.074
+[build] ✓ 1634 modules transformed.
+01:30:00.074
+[build]
+01:30:00.280
+[build] rendering chunks...
+01:30:00.280
+[build]
+01:30:00.502
+[build] computing gzip size...
+01:30:00.504
+[build]
+01:30:00.522
+[build] ../dist/.assetsignore 0.02 kB
+01:30:00.527
+[build]
+01:30:00.528
+[build] ../dist/wrangler.json 1.12 kB │ gzip: 0.57 kB
+01:30:00.528
+[build] ../dist/index.html 1.96 kB │ gzip: 0.67 kB
+01:30:00.528
+[build] ../dist/assets/index-VtfukRQ0.css 10.14 kB │ gzip: 2.36 kB
+01:30:00.528
+[build] ../dist/assets/x-bOkc4KbD.js 0.33 kB │ gzip: 0.26 kB
+01:30:00.528
+[build] ../dist/assets/PromptModal-BtRxu_Ww.js 1.88 kB │ gzip: 0.96 kB
+01:30:00.528
+[build] ../dist/assets/StudioModal-B3vKTGtf.js 7.12 kB │ gzip: 2.86 kB
+01:30:00.528
+[build] ../dist/assets/index-DLl8MS2F.js 250.37 kB │ gzip: 77.68 kB
+01:30:00.528
+[build] ✓ built in 2.87s
+01:30:00.528
+[build]
+01:30:00.913
+01:30:00.913
+Cloudflare collects anonymous telemetry about your usage of Wrangler. Learn more at https://github.com/cloudflare/workers-sdk/tree/main/packages/wrangler/telemetry.md
+01:30:00.914
+01:30:01.083
+✘ [ERROR] The `assets` property in your configuration is missing the required `directory` property.
+01:30:01.083
+01:30:01.083
+01:30:01.152
+🪵 Logs were written to "/opt/buildhome/.config/.wrangler/logs/wrangler-2026-12-08_19-59-38_710.log"
+01:30:01.271
+Failed: error occurred while running deploy command
+Worker Previews
+New
+Every branch and pull request now gets its own preview environment.
+[Support](https://support.cloudflare.com/)
+[System status](https://www.cloudflarestatus.com/)
+[Careers](https://www.cloudflare.com/careers/)
+[Terms of Use](https://www.cloudflare.com/website-terms/)
+[Report Security Issues](https://www.cloudflare.com/disclosure/)
+[Privacy Policy](https://www.cloudflare.com/privacypolicy/)
+© 2026 Cloudflare, Inc.
+4 fix this
+
+Added wrangler.jsonc at the repository root (c:\Ajay\port vid\wrangler.jsonc) with "assets": { "directory": "./dist", "not_found_handling": "single-page-application" }:
+
+Prevents npx wrangler deploy from failing with The assets property in your configuration is missing the required directory property.
+Verified npm.cmd run build outputs to ./dist (✓ built in 2.97s).
+
+Commit and push wrangler.jsonc to main and re-run the Cloudflare deployment.
+
+ remove the thing in the landing site 
+
+Removed the Font: Inter selector pill (LANDING_FONTS, uiFont, and its <select>) from Landing-page/src/App.jsx and rebuilt dist/ via npm.cmd run build (✓ built in 4.00s).
+
+2026-12-08T20:27:42.368448Z	Cloning repository...
+2026-12-08T20:27:44.164707Z	From https://github.com/ajaykumarreddy-k/Akr.motion
+2026-12-08T20:27:44.165087Z	 * branch            c2a5932ce9f14bdb2ebadf01164de509c4a3f29a -> FETCH_HEAD
+2026-12-08T20:27:44.165173Z	
+2026-12-08T20:27:44.542774Z	HEAD is now at c2a5932 feat: add ribbon on number and text recreation landing page component
+2026-12-08T20:27:44.543186Z	
+2026-12-08T20:27:44.591463Z	
+2026-12-08T20:27:44.591875Z	Using v2 root directory strategy
+2026-12-08T20:27:44.606386Z	Success: Finished cloning repository files
+2026-12-08T20:27:45.976363Z	Checking for configuration in a Wrangler configuration file (BETA)
+2026-12-08T20:27:45.976843Z	
+2026-12-08T20:27:45.977617Z	Found wrangler.json file. Reading build configuration...
+2026-12-08T20:27:46.121979Z	A Wrangler configuration file was found but it does not appear to be valid. Did you mean to use wrangler.toml to configure Pages? If so, then make sure the file is valid and contains the `pages_build_output_dir` property. Skipping file and continuing.
+2026-12-08T20:27:47.080738Z	Detected the following tools from environment: npm@10.9.9, nodejs@22.23.4
+2026-12-08T20:27:47.081508Z	Installing project dependencies: npm clean-install --progress=false
+2026-12-08T20:27:49.419933Z	npm warn deprecated mp4-muxer@5.2.2: This library is superseded by Mediabunny. Please migrate to it.
+2026-12-08T20:27:51.604038Z	
+2026-12-08T20:27:51.604288Z	added 68 packages in 4s
+2026-12-08T20:27:51.604381Z	
+2026-12-08T20:27:51.604456Z	9 packages are looking for funding
+2026-12-08T20:27:51.604512Z	  run `npm fund` for details
+2026-12-08T20:27:51.655126Z	Executing user command: npx wrangler deploy
+2026-12-08T20:27:52.77573Z	npm warn exec The following package was not found and will be installed: wrangler@4.172.0
+2026-12-08T20:28:00.708664Z	npm warn deprecated node-domexception@1.0.0: Use your platform's native DOMException instead
+2026-12-08T20:28:07.290456Z	
+2026-12-08T20:28:07.29121Z	 ⛅️ wrangler 4.172.0
+2026-12-08T20:28:07.291337Z	────────────────────
+2026-12-08T20:28:07.36785Z	
+2026-12-08T20:28:07.368159Z	Cloudflare collects anonymous telemetry about your usage of Wrangler. Learn more at https://github.com/cloudflare/workers-sdk/tree/main/packages/wrangler/telemetry.md
+2026-12-08T20:28:07.369038Z	
+2026-12-08T20:28:07.468333Z	[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mThe directory specified by the "assets.directory" field in your configuration file does not exist:[0m
+2026-12-08T20:28:07.468695Z	
+2026-12-08T20:28:07.468782Z	  /opt/buildhome/repo/dist
+2026-12-08T20:28:07.468847Z	
+2026-12-08T20:28:07.468909Z	
+2026-12-08T20:28:07.498182Z	🪵  Logs were written to "/opt/buildhome/.config/.wrangler/logs/wrangler-2026-12-08_20-28-07_184.log"
+2026-12-08T20:28:07.554943Z	Failed: Error while executing user command. Exited with error code: 1
+2026-12-08T20:28:07.560711Z	Failed: build command exited with code: 1
+2026-12-08T20:28:08.05041Z	Failed: error occurred while running build command i tried pages ?? tjos error
+
+Updated wrangler.jsonc to add "build": { "command": "npm run build" } so npx wrangler deploy builds ./dist automatically before uploading assets.
+
+In your Cloudflare Pages dashboard (Settings → Builds & deployments), also make sure your build settings are:
+
+Build command: npm run build (don't use npx wrangler deploy as the Pages build command—that was why /opt/buildhome/repo/dist wasn't built)
+Build output directory: dist
+Root directory: /
+
+Push wrangler.jsonc to main and redeploy.
+
+2026-12-08T20:31:29.517928Z	Cloning repository...
+2026-12-08T20:31:32.738128Z	From https://github.com/ajaykumarreddy-k/Akr.motion
+2026-12-08T20:31:32.738508Z	 * branch            bb6c1fc047324690beb3a4fc136b9edea8262da2 -> FETCH_HEAD
+2026-12-08T20:31:32.738628Z	
+2026-12-08T20:31:33.101457Z	HEAD is now at bb6c1fc feat: add landing page app and catalog configuration
+2026-12-08T20:31:33.102002Z	
+2026-12-08T20:31:33.156914Z	
+2026-12-08T20:31:33.157468Z	Using v2 root directory strategy
+2026-12-08T20:31:33.176709Z	Success: Finished cloning repository files
+2026-12-08T20:31:35.089401Z	Checking for configuration in a Wrangler configuration file (BETA)
+2026-12-08T20:31:35.089945Z	
+2026-12-08T20:31:35.090053Z	Found wrangler.json file. Reading build configuration...
+2026-12-08T20:31:35.243263Z	A Wrangler configuration file was found but it does not appear to be valid. Did you mean to use wrangler.toml to configure Pages? If so, then make sure the file is valid and contains the `pages_build_output_dir` property. Skipping file and continuing.
+2026-12-08T20:31:35.410881Z	Detected the following tools from environment: npm@10.9.9, nodejs@22.23.4
+2026-12-08T20:31:35.411378Z	Installing project dependencies: npm clean-install --progress=false
+2026-12-08T20:31:37.568275Z	npm warn deprecated mp4-muxer@5.2.2: This library is superseded by Mediabunny. Please migrate to it.
+2026-12-08T20:31:39.825862Z	
+2026-12-08T20:31:39.826177Z	added 68 packages in 4s
+2026-12-08T20:31:39.826329Z	
+2026-12-08T20:31:39.826427Z	9 packages are looking for funding
+2026-12-08T20:31:39.826514Z	  run `npm fund` for details
+2026-12-08T20:31:39.88261Z	Executing user command: npm run build
+2026-12-08T20:31:40.183922Z	
+2026-12-08T20:31:40.184242Z	> akr-motion-landing@1.0.0 build
+2026-12-08T20:31:40.184366Z	> node Landing-page/scripts/sync-catalog.mjs && vite build
+2026-12-08T20:31:40.18445Z	
+2026-12-08T20:31:40.34402Z	[sync-catalog] Synced 9 recrations and 2 prompts into Landing-page.
+2026-12-08T20:31:40.660247Z	[36mvite v6.4.6 [32mbuilding for production...[36m[39m
+2026-12-08T20:31:40.744294Z	transforming...
+2026-12-08T20:31:42.854176Z	[32m✓[39m 1634 modules transformed.
+2026-12-08T20:31:42.975779Z	rendering chunks...
+2026-12-08T20:31:43.124313Z	computing gzip size...
+2026-12-08T20:31:43.136239Z	[2m../dist/[22m[32mindex.html                      [39m[1m[2m  1.96 kB[22m[1m[22m[2m │ gzip:  0.67 kB[22m
+2026-12-08T20:31:43.136487Z	[2m../dist/[22m[2massets/[22m[35mindex-VtfukRQ0.css       [39m[1m[2m 10.14 kB[22m[1m[22m[2m │ gzip:  2.36 kB[22m
+2026-12-08T20:31:43.136608Z	[2m../dist/[22m[2massets/[22m[36mx-VlW2HX0Q.js            [39m[1m[2m  0.33 kB[22m[1m[22m[2m │ gzip:  0.26 kB[22m
+2026-12-08T20:31:43.136676Z	[2m../dist/[22m[2massets/[22m[36mPromptModal-DQtNwiFT.js  [39m[1m[2m  1.88 kB[22m[1m[22m[2m │ gzip:  0.96 kB[22m
+2026-12-08T20:31:43.136733Z	[2m../dist/[22m[2massets/[22m[36mStudioModal-BugGcpsV.js  [39m[1m[2m  7.12 kB[22m[1m[22m[2m │ gzip:  2.86 kB[22m
+2026-12-08T20:31:43.136811Z	[2m../dist/[22m[2massets/[22m[36mindex-BZ-KuWhg.js        [39m[1m[2m249.56 kB[22m[1m[22m[2m │ gzip: 77.29 kB[22m
+2026-12-08T20:31:43.136898Z	[32m✓ built in 2.44s[39m
+2026-12-08T20:31:43.197183Z	Finished
+2026-12-08T20:31:43.776727Z	Checking for configuration in a Wrangler configuration file (BETA)
+2026-12-08T20:31:43.777117Z	
+2026-12-08T20:31:43.777573Z	Found wrangler.json file. Reading build configuration...
+2026-12-08T20:31:43.908869Z	A Wrangler configuration file was found but it does not appear to be valid. Did you mean to use wrangler.toml to configure Pages? If so, then make sure the file is valid and contains the `pages_build_output_dir` property. Skipping file and continuing.
+2026-12-08T20:31:43.909697Z	Note: No functions dir at /functions found. Skipping.
+2026-12-08T20:31:43.909857Z	Validating asset output directory
+2026-12-08T20:31:44.821113Z	
+2026-12-08T20:31:44.959651Z	[31m✘ [41;31m[[41;97mERROR[41;31m][0m [1mError: Pages only supports files up to 25 MiB in size[0m
+2026-12-08T20:31:44.959931Z	
+2026-12-08T20:31:44.960013Z	  recration/typography-01/uploads/1795891769200_1350086.jpeg is 37.5 MiB in size
+2026-12-08T20:31:44.960067Z	
+2026-12-08T20:31:44.960103Z	
+2026-12-08T20:31:45.039381Z	🪵  Logs were written to "/root/.config/.wrangler/logs/wrangler-2026-12-08_20-31-44_549.log"
+2026-12-08T20:31:45.115306Z	Failed to validate assets in the output directory with code: 1
+2026-12-08T20:31:45.694671Z	Failed: error occurred while validating assets in your output directory. Check the logs above for more information.
+
+Updated wrangler.jsonc to use Cloudflare Pages' required property:
+
+jsonc
+{
+  "name": "akr-motion",
+  "compatibility_date": "2026-12-08",
+  "pages_build_output_dir": "./dist"
+}
+Why that error happened
+Cloudflare Pages was validating the repo root (/) instead of dist/ (which is why it hit recration/typography-01/uploads/1795891769200_1350086.jpeg at 37.5 MiB).
+Verified that dist/ has zero files over 20 MB (sync-catalog.mjs skips uploads/).
+In your Cloudflare Pages dashboard (Settings → Builds & deployments), also make sure Build output directory is set to dist (not / or blank), then commit and push wrangler.jsonc.
+i am using pages 
+
+wrangler.jsonc is now set up for Cloudflare Pages:
+
+jsonc
+{
+  "name": "akr-motion",
+  "compatibility_date": "2026-12-08",
+  "pages_build_output_dir": "./dist"
+}
+
+In your Cloudflare Pages project (Settings → Builds & deployments):
+
+Root directory: /
+Build command: npm run build
+Build output directory: dist
+
+Commit and push wrangler.jsonc to main and redeploy.
+
+make the custom icons so user can know u know accooring to the thing generate the lcons / preview png for it and use so that it is better
+
+Generating preview PNGs for all 9 projects in the background; waiting for the script to finish.
+
+Generated custom 256×160 preview PNG thumbnails for all 9 projects and wired them into the landing page:
+
+Generated Preview PNGs: Saved in Landing-page/public/icons (3d-view-any-site.png, apple-in.png, lanch-test-1.png, ribbon-on-num-and-text.png, ribbon-text.png, side-in-and-out.png, typography-01.png, typography-02.png, zoom-animate-in.png) directly from each project's rendered output/canvas.
+Landing Page Integration: Updated Landing-page/src/App.jsx and Landing-page/src/index.css to render lazy-loaded (loading="lazy") 4.5rem × 2.85rem rounded preview thumbnails with automatic icon fallback.
+Rebuilt dist/: Ran npm.cmd run build from c:\Ajay\port vid (✓ built in 3.06s, verified 9 PNGs in dist/icons/).
