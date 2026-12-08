@@ -1,0 +1,22 @@
+{
+  "name": "akr-motion-landing",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "sync": "node Landing-page/scripts/sync-catalog.mjs",
+    "dev": "node Landing-page/scripts/sync-catalog.mjs && vite",
+    "build": "node Landing-page/scripts/sync-catalog.mjs && vite build",
+    "preview": "vite preview --outDir dist"
+  },
+  "dependencies": {
+    "lucide-react": "^0.511.0",
+    "mp4-muxer": "^5.1.4",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.4.1",
+    "vite": "^6.3.5"
+  }
+}

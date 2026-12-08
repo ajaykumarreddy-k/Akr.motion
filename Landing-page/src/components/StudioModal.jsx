@@ -177,6 +177,7 @@ export function StudioModal({ item, onClose }) {
                 src={item.entryUrl}
                 title={item.title}
                 className="studio-iframe"
+                loading="lazy"
                 allow="autoplay; clipboard-write"
               />
             ) : (
@@ -208,7 +209,7 @@ export function StudioModal({ item, onClose }) {
                     <video
                       src={out.url}
                       controls
-                      preload="metadata"
+                      preload="none"
                       playsInline
                       className="output-video"
                     />
