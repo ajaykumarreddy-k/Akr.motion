@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Lyrics - 01 — Deterministic Render</title>
+  <link rel="stylesheet" href="/src/styles.css" />
+  <style>
+    html, body { width: 100%; height: 100%; background: #000000; overflow: hidden; }
+  </style>
+  <script src="/vendor/gsap.min.js"></script>
+</head>
+<body>
+  <div id="wrap" class="ly-wrap" style="width:100%;height:100%;">
+    <canvas id="gl-canvas" width="1280" height="720"></canvas>
+  </div>
+  <script type="module">
+    import { Lyrics01Engine } from '/src/engine.js';
+
+    const canvas = document.getElementById('gl-canvas');
+    const engine = new Lyrics01Engine(canvas, window.gsap);
+    window.__LY_READY__ = false;
+    await engine.init();
+    window.__LY_READY__ = true;
+
+    window.setupComposition = async ({ width = 1280, height = 720, config = {} } = {}) => {
+      canvas.width = width;
+      canvas.height = height;
+      await engine.compile(config);
+    };
+    window.seekFrame = (t) => engine.seek(t);
+    window.getDuration = () => engine.getDuration();
+  </script>
+</body>
+</html>

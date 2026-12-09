@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T10:28:51.357Z",
+  "generatedAt": "2026-12-09T11:49:07.832Z",
   "projectName": "akr.motion",
   "rootReadmeUrl": "/data/root-readme.md",
   "threeuiSkillUrl": "/three-ui/reuse-skill-akrmade/SKILL.md",
@@ -80,6 +80,54 @@
       "outputs": [],
       "clientRenderSupported": true,
       "readmeUrl": "/data/readmes/lanch-test-1.md"
+    },
+    {
+      "id": "lyrics-01",
+      "slug": "lyrics-01",
+      "folderName": "lyrics-01",
+      "title": "Lyrics - 01",
+      "description": "16:9 (1280×720 default, 1920×1080 FHD) @ 60 FPS (17.70s, 1062 frames) WebGL2 distressed-serif kinetic lyric studio inspired by I Wanna Be Yours.",
+      "tags": [
+        "WebGL2",
+        "60 FPS",
+        "16:9",
+        "Client Render"
+      ],
+      "entryUrl": "/recrations/lyrics-01/index.html",
+      "outputs": [
+        {
+          "name": "lyrics_01_60fps.mp4",
+          "url": "/recrations/lyrics-01/output/lyrics_01_60fps.mp4",
+          "type": "video",
+          "sizeBytes": 2831443
+        }
+      ],
+      "clientRenderSupported": true,
+      "readmeUrl": "/data/readmes/lyrics-01.md"
+    },
+    {
+      "id": "lyrics-02",
+      "slug": "lyrics-02",
+      "folderName": "lyrics-02",
+      "title": "Lyrics - 02",
+      "description": "16:9 (1280×720 default, 1920×1080 FHD) @ 60 FPS (15.10s, 906 frames) WebGL2 + GSAP split-tone & hollow-outline lyric studio (I Sleep So I Can See You).",
+      "tags": [
+        "WebGL2",
+        "GSAP",
+        "60 FPS",
+        "16:9"
+      ],
+      "entryUrl": "/recrations/lyrics-02/index.html",
+      "outputs": [
+        {
+          "name": "lyrics_02_60fps.mp4",
+          "url": "/recrations/lyrics-02/output/lyrics_02_60fps.mp4",
+          "type": "video",
+          "sizeBytes": 2011687
+        }
+      ],
+      "clientRenderSupported": true,
+      "readmeUrl": "/data/readmes/lyrics-02.md"
     },
     {
       "id": "ribbon-on-num-and-text",
