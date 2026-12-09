@@ -42,6 +42,7 @@ const ICON_THEMES = {
   'side-in-and-out': { bg: 'linear-gradient(135deg, #09090B 0%, #27272A 100%)', fg: '#FFFFFF', Icon: MoveHorizontal },
   'typography-01': { bg: 'linear-gradient(135deg, #F4F4F5 0%, #E4E4E7 100%)', fg: '#151515', Icon: Type },
   'typography-02': { bg: 'linear-gradient(135deg, #6366F1 0%, #EC4899 100%)', fg: '#FFFFFF', Icon: Type },
+  'typo-03': { bg: 'linear-gradient(135deg, #091015 0%, #0E6B4E 100%)', fg: '#34D399', Icon: Type },
   'zoom-animate-in': { bg: 'linear-gradient(135deg, #0EA5E9 0%, #38BDF8 100%)', fg: '#FFFFFF', Icon: Maximize2 },
 };
 
@@ -308,9 +309,12 @@ export default function App() {
                       <button key={item.id} className="item-row" onClick={() => openStudio(item)}>
                         <div className="item-icon" style={{ background: theme.bg, color: theme.fg }}>
                           <img
-                            src={`/icons/${item.slug}.png`}
+                            src={`/icons/${item.slug}.webp`}
                             alt={item.title}
+                            width={72}
+                            height={46}
                             loading="lazy"
+                            decoding="async"
                             style={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block', position: 'relative', zIndex: 1 }}
                             onError={(e) => { e.currentTarget.style.display = 'none'; }}
                           />

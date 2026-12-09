@@ -1,0 +1,339 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <script src="/client-render-shim.js" data-slug="typo-03"></script>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Typo - 03 — Aurora Kinetic Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/recrations/typo-03/src/styles.css" />
+  <style>
+    html, body {
+      height: 100%;
+      background: #07090e;
+      color: #edf1f7;
+      font-family: 'Google Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      overflow: hidden;
+    }
+    .app { display: grid; grid-template-columns: 360px 1fr; height: 100vh; }
+    .sidebar {
+      background: #0d1017;
+      border-right: 1px solid #1e2433;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      overflow-y: auto;
+    }
+    .sidebar h1 { font-size: 16px; font-weight: 600; }
+    .sub { font-size: 11px; color: #7f8ba3; }
+    .card {
+      background: #131823;
+      border: 1px solid #202738;
+      border-radius: 12px;
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .card-title { font-size: 10.5px; text-transform: uppercase; letter-spacing: 0.08em; color: #7c89a3; font-weight: 600; }
+    .field { display: flex; flex-direction: column; gap: 3px; }
+    .field label { font-size: 11px; color: #9aa7c0; }
+    .row { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+    input[type="text"], select {
+      background: #0a0d14;
+      color: #eef2f8;
+      border: 1px solid #252e42;
+      border-radius: 7px;
+      padding: 6px 8px;
+      font-size: 12px;
+      font-family: inherit;
+      width: 100%;
+    }
+    input[type="color"] { width: 100%; height: 30px; border: 1px solid #252e42; border-radius: 7px; background: #0a0d14; cursor: pointer; }
+    button {
+      background: #1b2232;
+      color: #e2e8f0;
+      border: 1px solid #2a344c;
+      border-radius: 8px;
+      padding: 7px 10px;
+      font-size: 12px;
+      font-family: inherit;
+      cursor: pointer;
+    }
+    button.primary {
+      background: linear-gradient(135deg, #107A57, #34D399);
+      border-color: transparent;
+      color: #04130e;
+      font-weight: 700;
+      padding: 10px;
+    }
+    button.primary:disabled { opacity: 0.5; }
+    .main {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      gap: 14px;
+      background: radial-gradient(circle at 50% 45%, #101920 0%, #07090e 72%);
+    }
+    .viewport {
+      width: 100%;
+      max-width: 920px;
+      aspect-ratio: 16 / 9;
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: 0 28px 80px rgba(0, 0, 0, 0.8);
+    }
+    .transport {
+      width: 100%;
+      max-width: 920px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      background: #111520;
+      border: 1px solid #202738;
+      border-radius: 12px;
+      padding: 9px 14px;
+    }
+    .transport input[type="range"] { flex: 1; accent-color: #34D399; }
+    .time-readout { font-size: 12px; font-variant-numeric: tabular-nums; color: #9fb0cc; min-width: 96px; text-align: right; }
+    .log {
+      background: #080a10;
+      border: 1px solid #1b2232;
+      border-radius: 8px;
+      padding: 8px;
+      font-family: ui-monospace, Consolas, monospace;
+      font-size: 10.5px;
+      color: #8b99b3;
+      max-height: 90px;
+      overflow-y: auto;
+      white-space: pre-wrap;
+    }
+    a.dl-link { display: none; text-align: center; background: #16a34a; color: #fff; text-decoration: none; padding: 8px; border-radius: 8px; font-size: 12px; font-weight: 600; }
+  </style>
+  <script src="/recrations/typo-03/vendor/gsap.min.js"></script>
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div>
+        <h1>Typo - 03</h1>
+        <p class="sub">1280×720 (16:9) @ 60 FPS · Aurora Mesh Shader + Kinetic Type</p>
+      </div>
+
+      <div class="card">
+        <div class="card-title" style="display:flex;justify-content:space-between;align-items:center;">
+          <span>All 22 Beats (100% Editable)</span>
+          <button id="reset-btn" style="padding:3px 8px;font-size:10.5px;">Reset</button>
+        </div>
+        <div id="all-beats-grid" style="display:grid;grid-template-columns:1fr 1fr;gap:7px;"></div>
+      </div>
+
+      <div class="card">
+        <div class="card-title">Aurora Shader &amp; Font</div>
+        <div class="row">
+          <div class="field"><label>Dark Base</label><input id="c-dark" type="color" value="#091015" /></div>
+          <div class="field"><label>Emerald</label><input id="c-em" type="color" value="#0E6B4E" /></div>
+        </div>
+        <div class="row">
+          <div class="field"><label>Lime Glow</label><input id="c-lime" type="color" value="#70A832" /></div>
+          <div class="field"><label>Accent Ink</label><input id="c-acc" type="color" value="#34D399" /></div>
+        </div>
+        <div class="field">
+          <label>Font Selector</label>
+          <select id="font-select">
+            <option value="Typo03Font">Inter / Google Sans (Default)</option>
+            <option value="Google Sans">Google Sans</option>
+            <option value="Space Grotesk">Space Grotesk</option>
+            <option value="Montserrat">Montserrat</option>
+            <option value="Bebas Neue">Bebas Neue</option>
+          </select>
+          <label style="display:inline-flex;align-items:center;gap:6px;margin-top:6px;padding:6px 10px;border-radius:7px;background:#1b2232;color:#e2e8f0;border:1px solid #2a344c;font-size:11.5px;cursor:pointer;">
+            Upload Custom Font (.ttf/.otf/.woff2)
+            <input id="font-upload" type="file" accept=".ttf,.otf,.woff,.woff2" style="display:none" />
+          </label>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-title">Export MP4 (60 FPS)</div>
+        <select id="res-select">
+          <option value="1280x720">1280 × 720 (16:9 HD)</option>
+          <option value="1920x1080">1920 × 1080 (16:9 FHD)</option>
+        </select>
+        <button id="export-btn" class="primary">Export 60 FPS MP4</button>
+        <a id="dl-link" class="dl-link" href="#" download>Download MP4</a>
+        <div id="log" class="log">Ready.</div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <div class="viewport"><canvas id="gl-canvas" width="1280" height="720"></canvas></div>
+      <div class="transport">
+        <button id="play-btn">Play</button>
+        <input id="scrubber" type="range" min="0" max="30.23" step="0.01" value="0" />
+        <span id="time-readout" class="time-readout">0.00 / 30.23s</span>
+      </div>
+      <audio id="bg-audio" src="/recrations/typo-03/assets/audio.m4a" preload="none"></audio>
+    </main>
+  </div>
+
+  <script type="module">
+    import { DEFAULT_CONFIG, Typo03Engine } from '/recrations/typo-03/src/engine.js';
+
+    const canvas = document.getElementById('gl-canvas');
+    const engine = new Typo03Engine(canvas, window.gsap);
+    await engine.init();
+
+    let state = { ...DEFAULT_CONFIG };
+    const BEAT_FIELDS = [
+      ['b1Left', '01 · Busy'],
+      ['b1Mid', "01 · isn't"],
+      ['b1Right', '01 · productive'],
+      ['b2Left', '02 · Chaos'],
+      ['b2Right', '02 · creates'],
+      ['b2Extra', '02 · friction'],
+      ['b3Left', '03 · You'],
+      ['b3Right', '03 · need'],
+      ['b4Hero', '04 · Clarity.'],
+      ['b5Line1', '05 · Line 1'],
+      ['b5Line2', '05 · Line 2'],
+      ['b6aHero', '06 · Faster'],
+      ['b6Hero', '07 · Decisions'],
+      ['b7Left', '08 · Smarter'],
+      ['b7Right', '08 · execution'],
+      ['b8Hero', '09 · Scale'],
+      ['b9Left', '10 · Scale'],
+      ['b9Right', '10 · without limits'],
+      ['b10Line', '11 · Everything aligned'],
+      ['b11Left', '12 · Nothing'],
+      ['b11Right', '12 · missed'],
+      ['b12Line', '13 · Move forward with'],
+      ['b13Hero', '14 · Confidence'],
+      ['b14Hero', '15 · Focus'],
+      ['b14Sub', '15 · on what really'],
+      ['b15Hero', '16 · Matters'],
+      ['b16Line', '17 · Less busywork'],
+      ['b16Hero', '17 · Progress'],
+      ['b17Line', '18 · All tools'],
+      ['b17Hero', '18 · in sync'],
+      ['b18Line', '19 · Build better workflows'],
+      ['b19Line', '20 · Create real'],
+      ['b19Hero', '20 · Results'],
+      ['b20Line', '21 · Start today'],
+      ['brandName', '22 · Brand Outro'],
+    ];
+
+    const grid = document.getElementById('all-beats-grid');
+    const inputs = {};
+    for (const [key, label] of BEAT_FIELDS) {
+      const wrap = document.createElement('div');
+      wrap.className = 'field';
+      const lbl = document.createElement('label');
+      lbl.textContent = label;
+      const inp = document.createElement('input');
+      inp.type = 'text';
+      inp.value = state[key] ?? '';
+      inp.oninput = (e) => { state[key] = e.target.value; engine.compile(state); };
+      wrap.append(lbl, inp);
+      grid.appendChild(wrap);
+      inputs[key] = inp;
+    }
+
+    const bindColor = (id, key) => {
+      const el = document.getElementById(id);
+      el.value = state[key];
+      el.oninput = (e) => { state[key] = e.target.value; engine.compile(state); };
+    };
+    bindColor('c-dark', 'darkBase');
+    bindColor('c-em', 'emeraldColor');
+    bindColor('c-lime', 'limeColor');
+    bindColor('c-acc', 'accentColor');
+
+    document.getElementById('reset-btn').onclick = () => {
+      state = { ...DEFAULT_CONFIG };
+      for (const [key] of BEAT_FIELDS) inputs[key].value = state[key] ?? '';
+      document.getElementById('c-dark').value = state.darkBase;
+      document.getElementById('c-em').value = state.emeraldColor;
+      document.getElementById('c-lime').value = state.limeColor;
+      document.getElementById('c-acc').value = state.accentColor;
+      document.getElementById('font-select').value = state.fontFamily;
+      engine.compile(state);
+    };
+
+    document.getElementById('font-select').onchange = (e) => {
+      state.fontFamily = e.target.value;
+      engine.compile(state);
+    };
+    document.getElementById('font-upload').onchange = async (e) => {
+      const file = e.target.files?.[0];
+      if (!file) return;
+      const buf = await file.arrayBuffer();
+      const family = 'Custom_' + file.name.replace(/\.[^.]+$/, '').replace(/[^a-zA-Z0-9]/g, '_') + '_' + Date.now().toString(36);
+      const face = new FontFace(family, buf);
+      await face.load();
+      document.fonts.add(face);
+      const sel = document.getElementById('font-select');
+      const opt = document.createElement('option');
+      opt.value = family;
+      opt.textContent = file.name + ' (Custom)';
+      sel.appendChild(opt);
+      sel.value = family;
+      state.fontFamily = family;
+      engine.compile(state);
+      e.target.value = '';
+    };
+
+    const playBtn = document.getElementById('play-btn');
+    const scrubber = document.getElementById('scrubber');
+    const timeReadout = document.getElementById('time-readout');
+    const audio = document.getElementById('bg-audio');
+    let playing = false, lastTs = 0, curT = 0;
+
+    function updateUI(t) {
+      curT = t;
+      engine.seek(t);
+      scrubber.value = String(t.toFixed(2));
+      timeReadout.textContent = `${t.toFixed(2)} / 30.23s`;
+    }
+    function tick(now) {
+      if (!playing) return;
+      const dt = (now - lastTs) / 1000;
+      lastTs = now;
+      let next = curT + dt;
+      if (next >= engine.getDuration()) { next = 0; audio.currentTime = 0; }
+      updateUI(next);
+      requestAnimationFrame(tick);
+    }
+    playBtn.onclick = () => {
+      playing = !playing;
+      playBtn.textContent = playing ? 'Pause' : 'Play';
+      if (playing) { lastTs = performance.now(); audio.currentTime = curT; audio.play().catch(()=>{}); requestAnimationFrame(tick); }
+      else audio.pause();
+    };
+    scrubber.oninput = () => { playing = false; playBtn.textContent = 'Play'; audio.pause(); updateUI(parseFloat(scrubber.value)); };
+
+    const logEl = document.getElementById('log');
+    const exportBtn = document.getElementById('export-btn');
+    const dlLink = document.getElementById('dl-link');
+    const sse = new EventSource('/api/events');
+    sse.addEventListener('log', (e) => { logEl.textContent += `\n${JSON.parse(e.data).line}`; logEl.scrollTop = logEl.scrollHeight; });
+    sse.addEventListener('status', (e) => { exportBtn.disabled = JSON.parse(e.data).busy; });
+    sse.addEventListener('done', (e) => {
+      const { downloadUrl, filename } = JSON.parse(e.data);
+      dlLink.href = downloadUrl; dlLink.download = filename; dlLink.style.display = 'block';
+    });
+
+    exportBtn.onclick = async () => {
+      dlLink.style.display = 'none';
+      logEl.textContent = 'Starting 60 FPS export...';
+      const [width, height] = document.getElementById('res-select').value.split('x').map(Number);
+      await fetch('/api/export', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ width, height, fps: 60, config: state }) });
+    };
+  </script>
+</body>
+</html>

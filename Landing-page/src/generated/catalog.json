@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T23:10:25.322Z",
+  "generatedAt": "2026-12-09T08:36:29.724Z",
   "projectName": "akr.motion",
   "rootReadmeUrl": "/data/root-readme.md",
   "threeuiSkillUrl": "/three-ui/reuse-skill-akrmade/SKILL.md",
@@ -138,6 +138,30 @@
       "outputs": [],
       "clientRenderSupported": true,
       "readmeUrl": "/data/readmes/side-in-and-out.md"
+    },
+    {
+      "id": "typo-03",
+      "slug": "typo-03",
+      "folderName": "typo-03",
+      "title": "Typo - 03",
+      "description": "16:9 (1280×720 default, 1920×1080 FHD) @ 60 FPS (30.23s, 1814 frames) WebGL2 Aurora Mesh-Gradient Shader + GSAP kinetic typography studio.",
+      "tags": [
+        "WebGL2",
+        "GSAP",
+        "60 FPS",
+        "16:9"
+      ],
+      "entryUrl": "/recrations/typo-03/index.html",
+      "outputs": [
+        {
+          "name": "typo_03_60fps.mp4",
+          "url": "/recrations/typo-03/output/typo_03_60fps.mp4",
+          "type": "video",
+          "sizeBytes": 4789219
+        }
+      ],
+      "clientRenderSupported": true,
+      "readmeUrl": "/data/readmes/typo-03.md"
     },
     {
       "id": "typography-01",
