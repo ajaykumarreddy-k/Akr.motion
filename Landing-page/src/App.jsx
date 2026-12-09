@@ -18,6 +18,7 @@ import {
 } from 'lucide-react';
 import catalog from './generated/catalog.json';
 import { BrandLogo } from './components/BrandLogo.jsx';
+import { Footer } from './components/Footer.jsx';
 
 const StudioModal = lazy(() =>
   import('./components/StudioModal.jsx').then((m) => ({ default: m.StudioModal }))
@@ -407,6 +408,21 @@ export default function App() {
           )}
         </div>
       </main>
+
+      <Footer
+        studioCount={catalog.recrations.length}
+        onOpenThreeUI={openThreeUIView}
+        onOpenReadme={() => {
+          if (catalog.rootReadmeUrl) {
+            openPrompt({
+              id: 'readme',
+              relativePath: 'README.md',
+              category: 'docs',
+              contentUrl: catalog.rootReadmeUrl,
+            });
+          }
+        }}
+      />
 
       {searchOpen && (
         <div className="search-overlay" onClick={() => setSearchOpen(false)}>
