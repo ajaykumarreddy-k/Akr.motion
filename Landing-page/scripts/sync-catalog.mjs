@@ -9,8 +9,12 @@ const WORKSPACE_ROOT = path.resolve(LANDING_ROOT, '..');
 const RECRATION_DIR = path.join(WORKSPACE_ROOT, 'recration');
 const PROMPT_LIB_DIR = path.join(WORKSPACE_ROOT, 'Prompt-Lib');
 const THREE_UI_DIR = path.join(PROMPT_LIB_DIR, 'three-ui');
+const SHOTCRAFT_DIR = path.join(PROMPT_LIB_DIR, 'video-shotcraft');
+const OPUSCAR_DIR = path.join(PROMPT_LIB_DIR, 'lemo-opuscar');
 const PUBLIC_RECRATIONS_DIR = path.join(LANDING_ROOT, 'public', 'recrations');
 const PUBLIC_THREE_UI_DIR = path.join(LANDING_ROOT, 'public', 'three-ui');
+const PUBLIC_SHOTCRAFT_DIR = path.join(LANDING_ROOT, 'public', 'video-shotcraft');
+const PUBLIC_OPUSCAR_DIR = path.join(LANDING_ROOT, 'public', 'lemo-opuscar');
 const PUBLIC_DATA_DIR = path.join(LANDING_ROOT, 'public', 'data');
 const PUBLIC_VENDOR_DIR = path.join(LANDING_ROOT, 'public', 'vendor');
 const GENERATED_DIR = path.join(LANDING_ROOT, 'src', 'generated');
@@ -256,7 +260,7 @@ async function collectMarkdownFiles(dir, baseDir) {
   for (const entry of entries) {
     const fullPath = path.join(dir, entry.name);
     if (entry.isDirectory()) {
-      if (entry.name === 'three-ui') continue;
+      if (entry.name === 'three-ui' || entry.name === 'video-shotcraft' || entry.name === 'lemo-opuscar') continue;
       results.push(...(await collectMarkdownFiles(fullPath, baseDir)));
     } else if (entry.isFile() && entry.name.toLowerCase().endsWith('.md')) {
       const rel = path.relative(baseDir, fullPath).replace(/\\/g, '/');
@@ -298,8 +302,11 @@ async function copyDirRaw(src, dest) {
   }
 }
 
+const safeRm = (target) =>
+  fs.rm(target, { recursive: true, force: true, maxRetries: 6, retryDelay: 200 });
+
 async function syncThreeUI() {
-  await fs.rm(PUBLIC_THREE_UI_DIR, { recursive: true, force: true });
+  await safeRm(PUBLIC_THREE_UI_DIR);
   if (!existsSync(THREE_UI_DIR)) return [];
 
   await copyDirRaw(THREE_UI_DIR, PUBLIC_THREE_UI_DIR);
@@ -327,9 +334,122 @@ async function syncThreeUI() {
   }));
 }
 
+async function syncVideoShotcraft() {
+  await safeRm(PUBLIC_SHOTCRAFT_DIR);
+  if (!existsSync(SHOTCRAFT_DIR)) return [];
+
+  for (const sub of ['source', 'media', 'thumbnails']) {
+    const srcSub = path.join(SHOTCRAFT_DIR, sub);
+    if (existsSync(srcSub)) {
+      await copyDirRaw(srcSub, path.join(PUBLIC_SHOTCRAFT_DIR, sub));
+    }
+  }
+  const libPath = path.join(SHOTCRAFT_DIR, 'library.json');
+  if (!existsSync(libPath)) return [];
+  const lib = JSON.parse(await fs.readFile(libPath, 'utf8'));
+  const cards = Array.isArray(lib.cards) ? lib.cards : [];
+
+  return cards.map((card) => {
+    const styles = (card.styles || []).map((s) => {
+      const rawUrl = s.media?.url || '';
+      const cleanRel = rawUrl.split('?')[0].replace(/^\.\//, '');
+      const stem = path.basename(cleanRel, path.extname(cleanRel));
+      const thumbRel = stem ? `thumbnails/${stem}.jpg` : '';
+      return {
+        key: s.key || s.label || card.name,
+        label: s.label || s.key || card.name,
+        description: s.description || '',
+        videoUrl: cleanRel ? `/video-shotcraft/${cleanRel}` : '',
+        thumbUrl: thumbRel && existsSync(path.join(SHOTCRAFT_DIR, thumbRel)) ? `/video-shotcraft/${thumbRel}` : '',
+      };
+    });
+    const first = styles[0] || {};
+    return {
+      id: card.name,
+      label: card.name,
+      category: card.category || 'general',
+      description: card.summary || '',
+      use: card.use || '',
+      duration: card.duration || '',
+      energy: card.energy || '',
+      intention: card.intention || '',
+      previewUrl: first.thumbUrl || '',
+      videoUrl: first.videoUrl || '',
+      recipeUrl: `/video-shotcraft/source/${card.name}.md`,
+      styles,
+    };
+  });
+}
+
+const OPUSCAR_CATEGORIES = {
+  1: 'Edit & Documentary',
+  2: 'Painting & Illustration',
+  3: 'Sketch & Board',
+  4: 'Traditional Crafts',
+  5: 'Print & Printmaking',
+  6: 'Graphic & Type',
+  7: 'Line Diagrams',
+  8: 'Cartoons',
+  9: 'Games',
+  10: 'Film & Tape',
+  11: 'Screens & Interfaces',
+  12: 'Light & Lines',
+  13: '3D & Miniature',
+  14: 'Instruments & Evidence',
+  15: 'Data & Maps',
+};
+
+async function syncOpuscar() {
+  await safeRm(PUBLIC_OPUSCAR_DIR);
+  if (!existsSync(OPUSCAR_DIR)) return [];
+
+  if (existsSync(path.join(OPUSCAR_DIR, 'styles'))) {
+    await copyDirRaw(path.join(OPUSCAR_DIR, 'styles'), path.join(PUBLIC_OPUSCAR_DIR, 'styles'));
+  }
+  for (const docFile of ['DIRECTOR.md', 'TECHNIQUE.md', 'README.md']) {
+    const srcDoc = path.join(OPUSCAR_DIR, docFile);
+    if (existsSync(srcDoc)) {
+      await fs.copyFile(srcDoc, path.join(PUBLIC_OPUSCAR_DIR, docFile));
+    }
+  }
+  const previewSrc = path.join(OPUSCAR_DIR, 'preview-site');
+  if (existsSync(path.join(previewSrc, 'films'))) {
+    await copyDirRaw(path.join(previewSrc, 'films'), path.join(PUBLIC_OPUSCAR_DIR, 'films'));
+  }
+  if (existsSync(path.join(previewSrc, 'media', 'films'))) {
+    await copyDirRaw(path.join(previewSrc, 'media', 'films'), path.join(PUBLIC_OPUSCAR_DIR, 'posters'));
+  }
+
+  const searchPath = path.join(previewSrc, 'media', 'search.json');
+  if (!existsSync(searchPath)) return [];
+  const search = JSON.parse(await fs.readFile(searchPath, 'utf8'));
+  const rows = Array.isArray(search.rows) ? search.rows : [];
+
+  return rows.map((row) => {
+    const slug = row[0];
+    const catId = row[2];
+    const posterPath = path.join(previewSrc, 'media', 'films', slug, 'poster-1280.webp');
+    const filmPath = path.join(previewSrc, 'films', `${slug}.mp4`);
+    const demoPath = path.join(OPUSCAR_DIR, 'styles', slug, 'DEMO.md');
+    return {
+      id: slug,
+      label: row[4] || slug,
+      zhLabel: row[3] || '',
+      demoTitle: row[5] || '',
+      duration: row[9] || '',
+      category: OPUSCAR_CATEGORIES[catId] || 'Other',
+      description: row[7] || '',
+      previewUrl: existsSync(posterPath) ? `/lemo-opuscar/posters/${slug}/poster-1280.webp` : '',
+      videoUrl: existsSync(filmPath) ? `/lemo-opuscar/films/${slug}.mp4` : '',
+      styleUrl: `/lemo-opuscar/styles/${slug}/STYLE.md`,
+      demoUrl: existsSync(demoPath) ? `/lemo-opuscar/styles/${slug}/DEMO.md` : '',
+    };
+  });
+}
+
 async function main() {
   await fs.mkdir(GENERATED_DIR, { recursive: true });
-  await fs.rm(PUBLIC_DATA_DIR, { recursive: true, force: true });
+  await safeRm(PUBLIC_DATA_DIR);
   await fs.mkdir(PUBLIC_DATA_DIR, { recursive: true });
   await syncVendor();
   const recrations = await syncRecrations();
@@ -339,6 +459,22 @@ async function main() {
     await fs.writeFile(
       path.join(PUBLIC_THREE_UI_DIR, 'ui-catalog.json'),
       JSON.stringify(threeui),
+      'utf8'
+    );
+  }
+  const shotcraft = await syncVideoShotcraft();
+  if (shotcraft.length > 0) {
+    await fs.writeFile(
+      path.join(PUBLIC_SHOTCRAFT_DIR, 'shotcraft-catalog.json'),
+      JSON.stringify(shotcraft),
+      'utf8'
+    );
+  }
+  const opuscar = await syncOpuscar();
+  if (opuscar.length > 0) {
+    await fs.writeFile(
+      path.join(PUBLIC_OPUSCAR_DIR, 'opuscar-catalog.json'),
+      JSON.stringify(opuscar),
       'utf8'
     );
   }
@@ -360,6 +496,12 @@ async function main() {
       : '',
     threeuiCount: threeui.length,
     threeuiCatalogUrl: threeui.length > 0 ? '/three-ui/ui-catalog.json' : '',
+    shotcraftCount: shotcraft.length,
+    shotcraftCatalogUrl: shotcraft.length > 0 ? '/video-shotcraft/shotcraft-catalog.json' : '',
+    opuscarCount: opuscar.length,
+    opuscarCatalogUrl: opuscar.length > 0 ? '/lemo-opuscar/opuscar-catalog.json' : '',
+    opuscarDirectorUrl: existsSync(path.join(OPUSCAR_DIR, 'DIRECTOR.md')) ? '/lemo-opuscar/DIRECTOR.md' : '',
+    opuscarTechniqueUrl: existsSync(path.join(OPUSCAR_DIR, 'TECHNIQUE.md')) ? '/lemo-opuscar/TECHNIQUE.md' : '',
     recrations,
     prompts,
   };
@@ -371,7 +513,7 @@ async function main() {
   );
 
   console.log(
-    `[sync-catalog] Synced ${recrations.length} recrations, ${prompts.length} prompts, and ${threeui.length} three-ui items into Landing-page.`
+    `[sync-catalog] Synced ${recrations.length} recrations, ${prompts.length} prompts, ${threeui.length} three-ui, ${shotcraft.length} video-shotcraft, and ${opuscar.length} lemo-opuscar items into Landing-page.`
   );
 }
 

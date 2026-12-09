@@ -1,10 +1,16 @@
 {
-  "generatedAt": "2026-12-09T11:49:07.832Z",
+  "generatedAt": "2026-12-09T15:52:34.013Z",
   "projectName": "akr.motion",
   "rootReadmeUrl": "/data/root-readme.md",
   "threeuiSkillUrl": "/three-ui/reuse-skill-akrmade/SKILL.md",
   "threeuiCount": 130,
   "threeuiCatalogUrl": "/three-ui/ui-catalog.json",
+  "shotcraftCount": 124,
+  "shotcraftCatalogUrl": "/video-shotcraft/shotcraft-catalog.json",
+  "opuscarCount": 99,
+  "opuscarCatalogUrl": "/lemo-opuscar/opuscar-catalog.json",
+  "opuscarDirectorUrl": "/lemo-opuscar/DIRECTOR.md",
+  "opuscarTechniqueUrl": "/lemo-opuscar/TECHNIQUE.md",
   "recrations": [
     {
       "id": "3d-view-any-site",

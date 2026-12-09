@@ -32,6 +32,12 @@ const ThreeUIModal = lazy(() =>
 const ThreeUIGallery = lazy(() =>
   import('./components/ThreeUIGallery.jsx').then((m) => ({ default: m.ThreeUIGallery }))
 );
+const MediaCollectionGallery = lazy(() =>
+  import('./components/MediaCollectionGallery.jsx').then((m) => ({ default: m.MediaCollectionGallery }))
+);
+const MediaCollectionModal = lazy(() =>
+  import('./components/MediaCollectionModal.jsx').then((m) => ({ default: m.MediaCollectionModal }))
+);
 
 const ICON_THEMES = {
   '3d-view-any-site': { bg: 'linear-gradient(135deg, #18181B 0%, #3F3F46 100%)', fg: '#FFFFFF', Icon: Film },
@@ -55,11 +61,16 @@ export default function App() {
   const [activeThreeUI, setActiveThreeUI] = useState(null);
   const [threeuiViewOpen, setThreeuiViewOpen] = useState(false);
   const [initialThreeuiId, setInitialThreeuiId] = useState('');
+  const [collectionView, setCollectionView] = useState(null); // 'video-shotcraft' | 'lemo-opuscar' | null
+  const [activeCollectionItem, setActiveCollectionItem] = useState(null);
+  const [initialCollectionId, setInitialCollectionId] = useState('');
   const [searchOpen, setSearchOpen] = useState(false);
   const [query, setQuery] = useState('');
   const [copiedCmd, setCopiedCmd] = useState(false);
 
   const threeuiCount = catalog.threeuiCount || 0;
+  const shotcraftCount = catalog.shotcraftCount || 0;
+  const opuscarCount = catalog.opuscarCount || 0;
 
   useEffect(() => {
     const applyHash = () => {
@@ -74,13 +85,32 @@ export default function App() {
         if (found) setActivePrompt(found);
       } else if (hash === '#three-ui') {
         setThreeuiViewOpen(true);
+        setCollectionView(null);
         setInitialThreeuiId('');
       } else if (hash.startsWith('#three-ui/')) {
         const id = hash.slice('#three-ui/'.length);
         setThreeuiViewOpen(true);
+        setCollectionView(null);
         setInitialThreeuiId(id);
+      } else if (hash === '#video-shotcraft') {
+        setCollectionView('video-shotcraft');
+        setThreeuiViewOpen(false);
+        setInitialCollectionId('');
+      } else if (hash.startsWith('#video-shotcraft/')) {
+        setCollectionView('video-shotcraft');
+        setThreeuiViewOpen(false);
+        setInitialCollectionId(hash.slice('#video-shotcraft/'.length));
+      } else if (hash === '#lemo-opuscar') {
+        setCollectionView('lemo-opuscar');
+        setThreeuiViewOpen(false);
+        setInitialCollectionId('');
+      } else if (hash.startsWith('#lemo-opuscar/')) {
+        setCollectionView('lemo-opuscar');
+        setThreeuiViewOpen(false);
+        setInitialCollectionId(hash.slice('#lemo-opuscar/'.length));
       } else {
         setThreeuiViewOpen(false);
+        setCollectionView(null);
       }
     };
     applyHash();
@@ -98,6 +128,7 @@ export default function App() {
         setActiveStudio(null);
         setActivePrompt(null);
         setActiveThreeUI(null);
+        setActiveCollectionItem(null);
         if (window.location.hash) history.replaceState(null, '', window.location.pathname);
       }
     };
@@ -127,14 +158,41 @@ export default function App() {
 
   const openThreeUIView = () => {
     setThreeuiViewOpen(true);
+    setCollectionView(null);
     window.location.hash = 'three-ui';
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
   const closeThreeUIView = () => {
     setThreeuiViewOpen(false);
+    setCollectionView(null);
     setActiveThreeUI(null);
+    setActiveCollectionItem(null);
     history.replaceState(null, '', window.location.pathname);
+  };
+
+  const openCollectionView = (name) => {
+    setCollectionView(name);
+    setThreeuiViewOpen(false);
+    setInitialCollectionId('');
+    window.location.hash = name;
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+
+  const openCollectionItem = (item) => {
+    setActiveCollectionItem(item);
+    if (collectionView) {
+      window.location.hash = `${collectionView}/${item.id}`;
+    }
+  };
+
+  const closeCollectionItem = () => {
+    setActiveCollectionItem(null);
+    if (collectionView) {
+      history.replaceState(null, '', `${window.location.pathname}#${collectionView}`);
+    } else {
+      history.replaceState(null, '', window.location.pathname);
+    }
   };
 
   const openThreeUI = (t) => {
@@ -189,10 +247,24 @@ export default function App() {
           </a>
 
           <div className="header-actions">
-            <a href="#recrations" className="nav-link" onClick={() => setThreeuiViewOpen(false)}>
+            <a
+              href="#recrations"
+              className="nav-link"
+              onClick={() => {
+                setThreeuiViewOpen(false);
+                setCollectionView(null);
+              }}
+            >
               Recrations
             </a>
-            <a href="#prompt-lib" className="nav-link" onClick={() => setThreeuiViewOpen(false)}>
+            <a
+              href="#prompt-lib"
+              className="nav-link"
+              onClick={() => {
+                setThreeuiViewOpen(false);
+                setCollectionView(null);
+              }}
+            >
               Prompt-Lib
             </a>
             {catalog.rootReadmeUrl && (
@@ -245,6 +317,62 @@ export default function App() {
                 onBack={closeThreeUIView}
                 onSelectItem={openThreeUI}
                 onOpenSkill={openPrompt}
+              />
+            </Suspense>
+          ) : collectionView === 'video-shotcraft' ? (
+            <Suspense
+              fallback={
+                <p style={{ padding: '24px 0', color: 'var(--color-content-secondary)', fontSize: 13 }}>
+                  Loading video-shotcraft...
+                </p>
+              }
+            >
+              <MediaCollectionGallery
+                id="video-shotcraft"
+                title="video-shotcraft"
+                catalogUrl={catalog.shotcraftCatalogUrl}
+                totalCount={shotcraftCount}
+                query={query}
+                initialItemId={initialCollectionId}
+                onBack={closeThreeUIView}
+                onSelectItem={openCollectionItem}
+                onOpenDoc={openPrompt}
+              />
+            </Suspense>
+          ) : collectionView === 'lemo-opuscar' ? (
+            <Suspense
+              fallback={
+                <p style={{ padding: '24px 0', color: 'var(--color-content-secondary)', fontSize: 13 }}>
+                  Loading lemo-opuscar...
+                </p>
+              }
+            >
+              <MediaCollectionGallery
+                id="lemo-opuscar"
+                title="lemo-opuscar"
+                catalogUrl={catalog.opuscarCatalogUrl}
+                totalCount={opuscarCount}
+                query={query}
+                initialItemId={initialCollectionId}
+                extraDocs={[
+                  catalog.opuscarDirectorUrl && {
+                    id: 'opuscar-director',
+                    label: 'DIRECTOR.md',
+                    relativePath: 'lemo-opuscar/DIRECTOR.md',
+                    category: 'lemo-opuscar',
+                    contentUrl: catalog.opuscarDirectorUrl,
+                  },
+                  catalog.opuscarTechniqueUrl && {
+                    id: 'opuscar-technique',
+                    label: 'TECHNIQUE.md',
+                    relativePath: 'lemo-opuscar/TECHNIQUE.md',
+                    category: 'lemo-opuscar',
+                    contentUrl: catalog.opuscarTechniqueUrl,
+                  },
+                ].filter(Boolean)}
+                onBack={closeThreeUIView}
+                onSelectItem={openCollectionItem}
+                onOpenDoc={openPrompt}
               />
             </Suspense>
           ) : (
@@ -379,6 +507,58 @@ export default function App() {
                       </div>
                     </button>
                   )}
+                  {shotcraftCount > 0 && (
+                    <button className="item-row" onClick={() => openCollectionView('video-shotcraft')}>
+                      <div
+                        className="item-icon"
+                        style={{
+                          background: 'linear-gradient(135deg, #2563EB 0%, #60A5FA 100%)',
+                          color: '#ffffff',
+                        }}
+                      >
+                        <Film size={18} strokeWidth={1.7} />
+                      </div>
+
+                      <div className="item-body">
+                        <div className="item-top">
+                          <span className="item-name">video-shotcraft</span>
+                          <div className="item-inline-meta">
+                            <span className="meta-item">{shotcraftCount} shots</span>
+                            <span className="meta-item">150 previews + recipes</span>
+                          </div>
+                        </div>
+                        <p className="item-desc">
+                          Remotion shot recipe library with 124 shot recipe cards, 150 motion previews, and extracted thumbnails.
+                        </p>
+                      </div>
+                    </button>
+                  )}
+                  {opuscarCount > 0 && (
+                    <button className="item-row" onClick={() => openCollectionView('lemo-opuscar')}>
+                      <div
+                        className="item-icon"
+                        style={{
+                          background: 'linear-gradient(135deg, #7C3AED 0%, #EC4899 100%)',
+                          color: '#ffffff',
+                        }}
+                      >
+                        <Sparkles size={18} strokeWidth={1.7} />
+                      </div>
+
+                      <div className="item-body">
+                        <div className="item-top">
+                          <span className="item-name">lemo-opuscar</span>
+                          <div className="item-inline-meta">
+                            <span className="meta-item">{opuscarCount} styles</span>
+                            <span className="meta-item">STYLE.md + DEMO.md</span>
+                          </div>
+                        </div>
+                        <p className="item-desc">
+                          99 film styles for coding agents with poster stills, MP4 preview films, STYLE.md, and DEMO.md files.
+                        </p>
+                      </div>
+                    </button>
+                  )}
                   {filteredPrompts.map((prompt) => (
                     <button key={prompt.id} className="item-row" onClick={() => openPrompt(prompt)}>
                       <div
@@ -485,6 +665,30 @@ export default function App() {
                   <span className="meta-badge">{threeuiCount} free</span>
                 </button>
               )}
+              {shotcraftCount > 0 && 'video-shotcraft'.includes(query.trim().toLowerCase()) && (
+                <button
+                  className="item-row"
+                  onClick={() => {
+                    setSearchOpen(false);
+                    openCollectionView('video-shotcraft');
+                  }}
+                >
+                  <span className="item-name">video-shotcraft</span>
+                  <span className="meta-badge">{shotcraftCount} shots</span>
+                </button>
+              )}
+              {opuscarCount > 0 && 'lemo-opuscar'.includes(query.trim().toLowerCase()) && (
+                <button
+                  className="item-row"
+                  onClick={() => {
+                    setSearchOpen(false);
+                    openCollectionView('lemo-opuscar');
+                  }}
+                >
+                  <span className="item-name">lemo-opuscar</span>
+                  <span className="meta-badge">{opuscarCount} styles</span>
+                </button>
+              )}
               {filteredRecrations.length === 0 && filteredPrompts.length === 0 && (
                 <p style={{ padding: '18px 4px', color: 'var(--color-content-secondary)', fontSize: 13 }}>
                   No matching studios or prompts.
@@ -499,6 +703,9 @@ export default function App() {
         {activeStudio && <StudioModal item={activeStudio} onClose={closeStudio} />}
         {activePrompt && <PromptModal prompt={activePrompt} onClose={closePrompt} />}
         {activeThreeUI && <ThreeUIModal item={activeThreeUI} onClose={closeThreeUI} />}
+        {activeCollectionItem && (
+          <MediaCollectionModal item={activeCollectionItem} onClose={closeCollectionItem} />
+        )}
       </Suspense>
     </div>
   );
