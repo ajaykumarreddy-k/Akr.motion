@@ -1,201 +1,4 @@
 Conversation Log
-new test <inputs>
-Ask me for anything below I haven't given you. If I skip it, use the default: 3 to 6 screenshots of the real interface (default: capture them yourself), the logo (default: take it from the site), brand colors and font (default: its own colors and typeface), and a royalty-free track with a clear beat (default: compose one in code).
-</inputs>
-
-<direction>
-A 15-second showreel for my website (paste the URL). Use the live site's real assets (logo, screenshots, copy) wherever they fit. Never invent features or numbers.
-Pick one through-line object from the product itself (its cursor, a key button, the logo's mark, a single data point) and make every scene a transformation of it: it starts in the UI, changes shape or role in each scene, and becomes the logo on the end card. Name it before you storyboard.
-Rebuild the real UI as vector layers so its parts can move on their own; never slide a flat screenshot in. A cursor drives every interaction with real clicks and drags, and the camera zooms screen-studio style so each moment fills the frame.
-Brand: its own colors and typeface. One typeface, one accent color used only on the through-line object and the key word, lots of empty space.
-Motion rules: springs with at most a small overshoot; nothing appears from nothing (it grows, unfolds or is revealed by a mask); the camera never sits still (push from 1.0 to 1.04 across a scene, and start each scene at the zoom the last one ended on); something changes on every beat.
-Banned: particle bursts, glows, lens flares, camera shake, RGB split, crossfades, generic gradients, bouncy easing, holds longer than half a second, anything that looks like a template.
-</direction>
-
-<structure>
-120 BPM. Write a timed storyboard first, beat by beat, then build exactly that.
-Hook (first bar): the problem in three to five words, in big type that the through-line object interrupts.
-Middle: three or four moments of the product doing what it does best. Each begins with the through-line object turning into the next UI element and lands one readable idea.
-Payoff (last bars): the strongest moment on the biggest beat, then the through-line object becomes the logo and the end card: the name and a one-line call to action.
-</structure>
-
-<build>
-1. One HTML file at 1920x1080. Every style is computed from time inside window.seek(t): no CSS animations, no timers, no state carried between frames.
-2. Use spring and exponential easing written as functions of time. Blur follows speed and direction on fast moves.
-3. Write a soundtrack in code with the Web Audio API (OfflineAudioContext): a kick on every beat and a hit on each scene change. Render it to WAV.
-4. Render with Playwright at 60fps, 3 subframes per frame blended with ffmpeg tmix for motion blur, then mux the audio.
-5. Before the full render, render one frame per beat and look at them. Fix anything cluttered, off the beat, overlapping or hard to read.
-</build>
-
-<gotchas>
-Measure element positions at runtime for match cuts instead of hard-coding them. When a shape fills the frame, scale it past all four corners. Give outgoing and incoming text separate timing so letters never overlap. Never put will-change on anything the camera scales, or text renders blurry.
-</gotchas>
-
-<start>
-Show me what you found, the through-line object and a beat-by-beat storyboard, then build it without asking me anything else. Give me the final MP4.
-</start>    video.f3d2e6fd.mp4  -> reference make this in code 
-
-Checking available tools (ffmpeg and Playwright) and workspace setup now.
-
-Extracting timestamped contact sheets from the reference video to map out the exact beat-by-beat timing.
-
-Synthesized soundtrack.wav via OfflineAudioContext and started the full 60fps render (8,100 subframes blended with tmix + muxed audio). Waiting for completion.
-
-Render is progressing steadily (44% complete — 3,600 / 8,100 subframes rendered). Waiting for the remaining frames and final FFmpeg muxing to finish.
-
-Recreated video.f3d2e6fd.mp4 in code and rendered the final MP4.
-
-1. What I Found & Through-Line Object
-Product & Brand: Lumail (lumail.io) — "Email marketing your AI agent can actually run." Warm off-white studio background (#F9F7F2 → #E6E1D6), #111111 ink, #F2381A accent red, clean grotesque sans-serif + monospace terminal type, 45.0s at 120 BPM (0.5s/beat).
-Through-Line Object: The 3D-shaded red sphere (#FF7252 → #F2381A → #B81D06), which starts as the dot beside "Let's talk email.", becomes the period of Email. and 2014., populates the unopened contact dot matrix, circles -$612/mo, acts as the blocked × packet between claude and Email tool v6.2, anchors well... now it can., and expands into the Lumail [ L ] app icon on the brand reveal, hub-and-spoke diagram, and end card.
-2. Beat-by-Beat Storyboard (120 BPM, 45.0s)
-0.0s – 4.0s (Beats 0–7): Red dot + expanding ring reveals "Let's talk email.", slams into Email. with camera push into ail. + red sphere.
-4.0s – 6.75s (Beats 8–13): Bracketed caption + rolling odometer countdown 2026 → 2014. landing on the red sphere.
-6.75s – 10.0s (Beats 14–19): Import contacts 7-step wizard card with rippling sine-wave dots, progress bar (20% → 99%), and "Since 2014." caption.
-10.0s – 15.0s (Beats 20–29): 28×13 dot matrix unfolds radially ("Thousands of contacts on your list." → 80% hollow out → "You still pay for every single one." in red).
-15.0s – 18.0s (Beats 30–35): Vertical billing wheel scrolls -$49/mo → -$612/mo in red with target ring.
-18.0s – 24.5s (Beats 36–48): Dark claude terminal types launch command; Email tool v6.2 card appears; red packet hits × with "Error: no API access. No MCP. No CLI. No agent support."
-24.5s – 28.0s (Beats 49–55): Kinetic well... pulls back to well... now it can., then collapses into the red dot.
-28.0s – 30.8s (Beats 56–61): Red dot bursts into [ L ] Lumail + tagline.
-30.8s – 34.8s (Beats 62–69): Hub-and-spoke diagram ("Plug in the agent you already use.") with Claude Code, Codex, ChatGPT, Cursor, animated red pulses, and 126 tools • MCP • API • CLI.
-34.8s – 38.8s (Beats 70–77): Light claude terminal runs query_subscribers, bulk_add_tags, and add_subscriber_to_workflow alongside a live 10×10 subscriber dot grid.
-38.8s – 42.5s (Beats 78–84): "Pay for emails you send. Never for contacts you store." with odometer 0 → 250,000 + and $0 list-size fee.
-42.5s – 45.0s (Beats 85–90): [ L ] Lumail end card, Start free at lumail.io pill button clicked by cursor, and "3,000 emails/month free · no card".
-3. Build & Output
-HTML Scene: index.html — deterministic window.seek(t) with analytical springs & exponential easing (no CSS animations or timers).
-Renderer & Audio: render.mjs — synthesizes soundtrack.wav via Web Audio API OfflineAudioContext (120 BPM kick, off-beat hats, clap, bassline, chords, and scene-change hits) and renders 2,700 frames × 3 subframes via Playwright + FFmpeg tmix.
-Final Video: lumail-showreel.mp4 (1920x1080, 00:00:45.00, 60 fps H.264 yuv420p, 48 kHz stereo AAC, 14,742,820 bytes).
-so make it like this just paste the website link this style video is made and every time like u know is editable by user bun run dev or npm run dev should work and name this website lanch test 1 -> and add it under recreation
-
-Created Lanch Test 1 under recration/lanch-test-1 — a URL-to-Showreel Studio that generates editable, Lumail-style 12-scene kinetic typography + vector UI videos from any website link.
-
-What Was Built
-package.json & server.mjs: Local studio server on http://127.0.0.1:3457 supporting both bun run dev and npm run dev (npm.cmd run dev in PowerShell).
-src/analyze-site.mjs & src/default-config.mjs: Scrapes any pasted website URL via Playwright (brand name, domain, accent color, tagline, headings) and auto-populates all 12 scenes.
-render/template.html: Parameterized 1920×1080 deterministic window.seek(t) showreel engine with live setConfig() updates across all 12 scenes and the brand-accent sphere through-line.
-ui/index.html: Interactive Studio UI with URL analyzer, live 16:9 stage preview + play/scrub timeline, scene-by-scene editor (every headline, stat, price list, terminal command, color, and CTA is editable), and one-click Draft MP4 (30fps) / Render 60fps MP4 buttons.
-src/render-video.mjs: Synthesizes the 120 BPM Web Audio OfflineAudioContext soundtrack and renders via Playwright + FFmpeg (tmix 3-subframe motion blur on 60fps final renders).
-Run It
-powershell
-cd "c:\Ajay\port vid\recration\lanch-test-1"
-bun run dev
-# or: npm.cmd run dev
-
-Then open http://127.0.0.1:3457 in your browser, paste any website URL, click Analyze Site, edit any scene live, and click Render 60fps MP4.
-
-glitchy fix and all the tiles should auto fill with the words  or create a prompt such a way as user to use that prompt and attach the site url give it to ur favarature ai and paste it in u fetch and make the video even better rggt lets do this and usee google sans inthe website and inside the video too and make sure it is perfect 
-
-Updated Lanch Test 1 with all four improvements:
-
-Glitch Fixes (render/template.html & ui/index.html):
-
-Eliminated 60fps innerHTML DOM thrashing in the Scene 2 year odometer (2026 → 2014) by reusing persistent <span> digit nodes with translate3d.
-Replaced max-width layout reflow in the Scene 8 wordmark reveal with GPU clip-path + translate3d.
-Switched Studio live playback from queued postMessage calls to direct synchronous frame.contentWindow.seek(t) for smooth scrubbing and playback.
-
-Full Auto-Fill Across All 12 Scenes (src/analyze-site.mjs):
-
-Analyze Site now extracts headings, hero copy, CTAs, and meta descriptions to populate all 12 scenes (tested against https://akr-vid.vercel.app, auto-filling AKR.VID, hook, wizard steps, terminal commands, pricing cards, and CTA).
-
-AI Prompt & JSON Fetch Workflow (ui/index.html):
-
-Added AI Prompt / Paste in the top bar: copy the generated prompt (with your URL + exact 12-scene JSON schema) for Gemini/Claude/ChatGPT, then paste the returned JSON and click Apply to Video to auto-fill every tile and update the preview.
-
-Google Sans Typography (ui/index.html, render/template.html, src/render-video.mjs):
-
-Loaded Google Sans (+ Plus Jakarta Sans & JetBrains Mono) across both the Studio UI and the 1920×1080 video template, and awaited document.fonts.ready before frame capture in render-video.mjs.
-
-Refresh http://127.0.0.1:3457 (or restart bun run dev / npm.cmd run dev if you want the updated src/analyze-site.mjs loaded in the running server process) to use the updated Studio.
-
-{\
-&#x20; "brandName": "Lumail",\
-&#x20; "domain": "lumail.io",\
-&#x20; "logoLetter": "L",\
-&#x20; "accentColor": "#171717",\
-&#x20; "bpm": 120,\
-&#x20; "hookIntro": "Let's rethink",\
-&#x20; "hookAccent": "email.",\
-&#x20; "hookHero": "Email",\
-&#x20; "s2Caption": "Email marketing shouldn't feel like a second job.",\
-&#x20; "s2FromYear": 2026,\
-&#x20; "s2ToYear": 2026,\
-&#x20; "s3Title": "Migrate everything",\
-&#x20; "s3StepLabel": "Step 1 of 3",\
-&#x20; "s3Step1": "Connect Claude or Codex",\
-&#x20; "s3Step2": "Ask it to migrate",\
-&#x20; "s3Step3": "Import contacts and tags",\
-&#x20; "s3Step4": "Bring workflows along",\
-&#x20; "s3Caption": "Your entire email setup.",\
-&#x20; "s3CaptionAccent": "Without the busywork.",\
-&#x20; "s4Line1": "Your subscriber list keeps growing.",\
-&#x20; "s4Line2Accent": "Unlimited",\
-&#x20; "s4Line2Rest": "contacts. No storage fees.",\
-&#x20; "s4Line3Prefix": "You pay only for",\
-&#x20; "s4Line3Accent": "emails sent.",\
-&#x20; "s5Left1": "Calculating your bill...",\
-&#x20; "s5Left2": "Your list grows. Your contact bill doesn't.",\
-&#x20; "s5Prices": "0, 20, 60, 200",\
-&#x20; "s6Caption1": "Your AI agent already does the work.",\
-&#x20; "s6Cmd": "send the launch email to my hot leads",\
-&#x20; "s6OldTool": "Manual email workflow",\
-&#x20; "s6Caption2": "Your email marketing should",\
-&#x20; "s6Caption2Accent": "keep up.",\
-&#x20; "s6ErrTitle": "Still switching dashboards?",\
-&#x20; "s6ErrSub": "Manual campaigns. Disconnected workflows.",\
-&#x20; "s7Word1": "well..",\
-&#x20; "s7Word2": "meet",\
-&#x20; "s7Word3": "Lumail.",\
-&#x20; "s8Tagline": "Email marketing your AI agent can",\
-&#x20; "s8TaglineAccent": "actually run.",\
-&#x20; "s9Title": "Connect the agent you",\
-&#x20; "s9TitleAccent": "already use.",\
-&#x20; "s9Nodes": [\
-&#x20;   "Claude Code",\
-&#x20;   "Codex",\
-&#x20;   "ChatGPT",\
-&#x20;   "Cursor"\
-&#x20; ],\
-&#x20; "s9ToolsCount": 153,\
-&#x20; "s9ToolsSuffix": "tools · MCP · API · CLI",\
-&#x20; "s10Cmd": "who clicked pricing but never bought?",\
-&#x20; "s10Log1Cmd": "query_subscribers",\
-&#x20; "s10Log1Arg": "(clicked: \\"/pricing\\")",\
-&#x20; "s10Log1Res": "312 subscribers",\
-&#x20; "s10Log2Cmd": "bulk_add_tags",\
-&#x20; "s10Log2Arg": "(tags: [\\"hot-lead\\"])",\
-&#x20; "s10Log2Res": "312 tagged",\
-&#x20; "s10Log3Cmd": "add_subscriber_to_workflow",\
-&#x20; "s10Log3Arg": "(workflow: \\"Objections\\")",\
-&#x20; "s10Log3Res": "312 enrolled",\
-&#x20; "s10DoneText": "Done. The first email goes out in 2 hours.",\
-&#x20; "s10TopPill1": "312 found",\
-&#x20; "s10TopPill2": "hot-lead",\
-&#x20; "s10WorkflowPill": "Workflow: Objections",\
-&#x20; "s11Line1": "Pay for emails you send.",\
-&#x20; "s11Line2": "Never for contacts you store.",\
-&#x20; "s11Card1Label": "Subscribers",\
-&#x20; "s11Card1Value": "Unlimited",\
-&#x20; "s11Card2Label": "List-size fee",\
-&#x20; "s11Card2Value": "$0",\
-&#x20; "s11Sub": "3,000 emails/month free. Then $20 for 40K.",\
-&#x20; "s12Cta": "Start free at lumail.io",\
-&#x20; "s12Sub": "3,000 emails/month free · no card"\
-} wht is this prompt prompt is bad as hell ??
-
-
-Fixed both issues:
-
-Rewrote the AI Prompt (ui/index.html):
-
-Removed the hardcoded Lumail example JSON that was biasing the AI into copying Lumail's words.
-Replaced it with a clear 12-scene motion-director brief + <placeholder> schema + strict word/character limits and accent-color guidance, instructing the AI to extract real copy, features, integrations, and pricing from your target URL without inventing numbers.
-
-Fixed s11Card1Value String Support (render/template.html):
-
-If the AI returns a word like "Unlimited" instead of a number for s11Card1Value, it now reveals cleanly instead of trying to run a numeric odometer.
-
-Refresh http://127.0.0.1:3457 and click AI Prompt / Paste to copy the new prompt.
-
 typography - 01 # Build a Custom Kinetic Typography Animation Engine
 
 Build a completely custom, production-quality kinetic typography animation engine inspired by the supplied reference video. Recreate its typography movement, zoom behavior, transitions, pacing, and visual rhythm as closely as possible, while following the modified visual direction below.
@@ -2835,3 +2638,215 @@ Generated custom 256×160 preview PNG thumbnails for all 9 projects and wired th
 Generated Preview PNGs: Saved in Landing-page/public/icons (3d-view-any-site.png, apple-in.png, lanch-test-1.png, ribbon-on-num-and-text.png, ribbon-text.png, side-in-and-out.png, typography-01.png, typography-02.png, zoom-animate-in.png) directly from each project's rendered output/canvas.
 Landing Page Integration: Updated Landing-page/src/App.jsx and Landing-page/src/index.css to render lazy-loaded (loading="lazy") 4.5rem × 2.85rem rounded preview thumbnails with automatic icon fallback.
 Rebuilt dist/: Ran npm.cmd run build from c:\Ajay\port vid (✓ built in 3.06s, verified 9 PNGs in dist/icons/).
+google board vision now make this perfect 1000000000000 percent same to same 
+
+Verified the Studio server on port 3479 (200 OK on / and /render.html) and launched the 1,212-frame (20.20s @ 60 FPS, 1280×720) MP4 export to output/google_board_vision_60fps.mp4 along with the side-by-side comparison sheet. Waiting for the render to complete.
+
+Fixed the source-atop iridescent composite for Google AI and scaled up typography, icons, and cursor tags (~1.45×) across all 7 phases to match the reference proportions; re-exporting output/google_board_vision_60fps.mp4 and updating the comparison sheet now.
+
+Recreated the Google Board Vision reference video (1280×720 16:9, 20.20s, 60 FPS, 1212 frames) in google board vision:
+
+What Was Built & Verified
+WebGL2 + GSAP 7-Phase Engine (src/renderer.js, src/icons.js, src/timeline.js, src/engine.js):
+Phase 1 (0.00–2.55s): Google Workspace morphing to just got more helpful with 11 procedural Google Workspace icons orbiting outward.
+Phase 2 (2.55–6.00s): #202124 dark section (with the best -> of Google AI) with an animated iridescent fluid fill composited inside Google AI.
+Phase 3 (6.00–9.45s): Live collaborative typing (Malik typing Workspace|), blue selection bounding boxes with 8 handles, and Amanda/Shirley cursors dragging Drops while March inserts (Workspace March Drops).
+Phase 4 (9.45–11.45s): Fresh AI features aligning horizontally and morphing AI into the 4-point Gemini sparkle.
+Phase 5 (11.45–13.05s): 2.5D collaborative Workspace board camera pan/zoom (Madison Wells, Tina, prompt chips).
+Phase 6 (13.05–15.80s): to help you do your best work followed by 4-icon rows (Sheets/Drive/Gemini/NotebookLM -> Docs/Chat/Slides/Vids).
+Phase 7 (15.80–20.20s): Always innovating -> to help you do your best work -> 4-color Google Workspace lockup -> Learn more at: workspace.google.com/blog.
+Interactive Studio & Font Upload (index.html, server.mjs, README.md):
+Served on port 3479 (200 OK verified on / and /render.html) with editable texts, cursor names, light/dark colors, Font Selector, and custom .ttf/.otf/.woff2 font upload.
+60 FPS MP4 Export (src/export-cli.mjs):
+Rendered 1212 frames (20.20s @ 60 FPS, 1280×720) muxed with assets/audio.m4a to output/google_board_vision_60fps.mp4 and visually verified against the reference across all 8 checkpoints (1.4s–18.1s).
+Run Locally
+powershell
+cd "c:\Ajay\port vid\google board vision"
+bun run dev
+
+Then open http://localhost:3479.
+
+more smooth ness and better thing verify it more u are missing a alot of micro animations check it in and fix them and give me the final render
+
+Added the missing micro-animations—staggered icon bursts, 6.00s dark-card shrink transition, Drops zoom-in from bottom, 11.18–11.45s expanding 4-point Gemini sparkle iris portal into the board, and staggered wave icon rows (Docs/Chat/Calendar 31/Vids); re-exporting output/google_board_vision_60fps.mp4 and updating the comparison sheet now.
+
+Refined the micro-animations and transitions in google board vision and re-rendered the final 60 FPS MP4:
+
+Micro-Animation & Transition Upgrades (src/renderer.js, src/icons.js):
+Phase 1 (0.15–2.68s): Staggered outward icon burst, vertical text cross-slide (Google Workspace -> just got more helpful), and smooth dark transition into #202124.
+Phase 2 (2.68–6.08s): Word-by-word with -> with the -> with the best -> of Google AI with source-atop iridescent swirling ink fill and the 5.82–6.08s center shrink-out card transition.
+Phase 3 (6.08–9.45s): Malik typing Workspace| while tilted Drops zooms in from bottom (1.42× -> 1.0×) inside a blue selection box with Amanda and Shirley cursors, followed by March sliding in.
+Phase 4–5 (9.45–13.05s): Fresh AI features -> 4-point Gemini sparkle -> 11.18–11.45s expanding 4-point Sparkle Iris Portal revealing the 2.5D collaborative Workspace board.
+Phase 6–7 (13.05–20.20s): Staggered wave icon parades (Sheets/Drive/Gemini/NotebookLM -> Docs/Chat/Calendar 31/Vids), Always innovating, to help you do your best work, 4-color Google Workspace lockup, and Learn more at: workspace.google.com/blog.
+Final Render: output/google_board_vision_60fps.mp4 (1212 frames, 20.20s @ 60 FPS, 1280×720, muxed with assets/audio.m4a) verified side-by-side against the reference across 1.60s–18.10s.
+now add it to the landing site and recreation
+
+Copied google board vision to recration/google-board-vision, generated its 256×160 preview PNG (icons/google-board-vision.png), and started npm run build to sync all 10 projects into dist/. Waiting for Vite to finish.
+
+Added Google Board Vision to recration/, synced it to the landing site, and updated READMEs:
+
+Added to Recreation: recration/google-board-vision (including README.md and output/google_board_vision_60fps.mp4).
+Landing Page & Custom Preview Icon:
+Generated 256×160 preview thumbnail Landing-page/public/icons/google-board-vision.png and added 'google-board-vision' to ICON_THEMES in Landing-page/src/App.jsx.
+Updated README.md.
+Rebuilt dist/: Ran npm.cmd run build from c:\Ajay\port vid ([sync-catalog] Synced 10 recrations, 3 prompts, and 130 three-ui items into Landing-page., ✓ built in 5.82s), verifying dist/icons/google-board-vision.png and dist/recrations/google-board-vision/index.html.
+movve three-ui under prompt-lib folder
+
+Moved three-ui under Prompt-Lib/three-ui, updated Landing-page/scripts/sync-catalog.mjs, and started npm run build (Synced 10 recrations, 3 prompts, and 130 three-ui items). Waiting for Vite to finish.
+
+Moved three-ui into Prompt-Lib/three-ui:
+
+Moved Folder: c:\Ajay\port vid\three-ui → Prompt-Lib/three-ui.
+Updated Sync Script: Pointed THREE_UI_DIR to Prompt-Lib/three-ui and excluded three-ui from collectMarkdownFiles in Landing-page/scripts/sync-catalog.mjs.
+Rebuilt dist/: Ran npm.cmd run build from c:\Ajay\port vid ([sync-catalog] Synced 10 recrations, 3 prompts, and 130 three-ui items into Landing-page., ✓ built in 13.88s).
+Typo - 03 do this now and make it 
+
+Verified the Studio server on port 3481 (200 OK on / and /render.html) and launched the 1,814-frame (30.23s @ 60 FPS, 1280×720) MP4 export to output/typo_03_60fps.mp4 along with the side-by-side comparison sheet. Waiting for the render to complete.
+
+Render is at 79% (1441/1814) frames; waiting for the remaining frames and comparison sheet to finish.
+
+Built Typo - 03 (1280×720 16:9, 30.23s, 60 FPS, 1814 frames) in Typo - 03:
+
+WebGL2 Aurora Shader + GSAP Typography Engine (src/renderer.js, src/timeline.js, src/engine.js):
+Live GLSL aurora mesh-gradient shader (#091015 obsidian, #0E6B4E emerald, #70A832 lime) with smooth luminous mint-flash transitions (You need, Bring everything into one seamless system, Matters, Start today).
+22 synchronized kinetic beats with typing caret (Busy isn't|), depth-of-field blur transitions, metallic silver gradient fills (Clarity., Scale, Confidence, Results), 3.4× zoom-through (Build better workflows), and closing Gioraphics lockup.
+Interactive Studio & Custom Font Upload (index.html, server.mjs, README.md):
+Served on port 3481 (200 OK verified on / and /render.html) with editable hero headlines, aurora shader color pickers, Font Selector, and .ttf/.otf/.woff2 custom font upload.
+60 FPS MP4 Export (src/export-cli.mjs):
+Exported 1814 frames (30.23s @ 60 FPS, 1280×720) muxed with assets/audio.m4a to output/typo_03_60fps.mp4 and verified side-by-side against the reference across 1.04s–29.17s.
+Run Locally
+powershell
+cd "c:\Ajay\port vid\Typo - 03"
+bun run dev
+
+Then open http://localhost:3481.
+
+text animations are not same check with micro seconds and micro text animationcs check them and fix em and thats it 
+
+Updated all 20 beats with the exact per-word micro-timings and animations (Busy sweep -> Busy isn't productive, Chaos sweep -> Chaos creates ✦ friction, Faster -> Decisions, Move forward with, giant Build -> Build better workflows, Start today dual-tone, and per-word blur-ins); re-exporting output/typo_03_60fps.mp4 and capturing the micro-timing comparison sheet now.
+
+Render is at 70% (1261/1814) frames; waiting for the remaining frames and comparison sheet to finish.
+
+Updated Typo - 03 with millisecond-accurate per-word micro-animations across all 20 beats and re-rendered the final 60 FPS MP4:
+
+Micro-Animation & Timing Fixes (src/renderer.js, src/engine.js):
+Added drawTokens for independent per-word alpha, blur-in, color, typing caret, and inline 4-point sparkle rendering.
+Added the missing beats and micro-transitions: Busy horizontal sweep → Busy isn't| → Busy isn't productive; Chaos sweep → Chaos creates ✦ friction; Bring everything into → one seamless system; Faster zoom/blur → Decisions; Scale bottom-left sweep → Scale without limits; Move forward with; Focus drop-in → Focus on what really; giant Build → Build better workflows; dual-tone Start today; and Gioraphics.
+Final Render: output/typo_03_60fps.mp4 (1814 frames, 30.23s @ 60 FPS, 1280×720, muxed with assets/audio.m4a) verified side-by-side against the reference across 0.68s–29.40s.
+therere u goooooo make use it is same to same 
+
+Scaled up the hero sweeps and body typography in Typo - 03 to match the reference's visual weight; re-exporting output/typo_03_60fps.mp4 (1814 frames @ 60 FPS, 1280×720) now.
+
+Render is at 70% (1261/1814) frames; waiting for the final export to finish.
+
+Matched the reference font scale and visual weight in Typo - 03/src/renderer.js (Busy 190px, Chaos creates ✦ friction 70px, Faster 185px, Scale 310px, Build 320px, Gioraphics 86px) and re-rendered the final 60 FPS MP4:
+
+Final Render: Typo - 03/output/typo_03_60fps.mp4 (1814 frames, 30.23s @ 60 FPS, 1280×720, muxed with assets/audio.m4a).
+nowadd it to landind sitee and recreation everything id editable u get it and thats all update readmes add missing ones 
+
+Made all 22 beats editable in Typo - 03, copied to recration/typo-03, generated icons/typo-03.png, and started npm run build (Synced 11 recrations, 3 prompts, and 130 three-ui items). Waiting for Vite to finish.
+
+Updated Typo - 03 with full 22-beat editability, added it to recration/ and the landing site, and updated READMEs:
+
+100% Editable Studio: Updated Typo - 03/index.html to expose all 35 beat text fields across all 22 beats (plus Reset, Aurora shader colors, Font Selector, and custom .ttf/.otf/.woff2 upload).
+Added to Recreation & Landing Page:
+Copied to recration/typo-03 (including README.md and output/typo_03_60fps.mp4).
+Generated 256×160 preview thumbnail Landing-page/public/icons/typo-03.png and added 'typo-03' to ICON_THEMES in Landing-page/src/App.jsx.
+READMEs & Build: Updated Typo - 03/README.md, recration/typo-03/README.md, and README.md (verified all 11 recration/ folders have README.md), and rebuilt dist/ via npm.cmd run build ([sync-catalog] Synced 11 recrations, 3 prompts, and 130 three-ui items into Landing-page., ✓ built in 6.21s).
+page is 674 ms fix that ;[ for me 200 ms 
+
+Optimized the landing page load time from 685 ms down to 57 ms (DOMContentLoaded: 56 ms, load: 57 ms in headless Chrome):
+
+Non-Blocking Google Fonts: Moved the Google Fonts stylesheet injection in Landing-page/index.html to a load listener so initial paint and window.onload never wait on fonts.googleapis.com.
+Compressed WebP Preview Icons: Converted all 11 preview thumbnails in Landing-page/public/icons from PNG (~185 KB total) to 192×120 WebP (~16.9 KB total) and updated Landing-page/src/App.jsx with width={72}, height={46}, loading="lazy", and decoding="async".
+React Vendor Chunking: Split react / react-dom into a separate chunk in vite.config.js and rebuilt dist/ (✓ built in 4.22s).
+lyrics -01  now make this 
+
+Verified the Studio server on port 3483 (200 OK on / and /render.html) and launched the 1,062-frame (17.70s @ 60 FPS, 960×720) MP4 export to output/lyrics_01_60fps.mp4 along with the side-by-side comparison sheet. Waiting for the render to complete.
+
+Built Lyrics - 01 (960×720 4:3, 17.70s, 60 FPS, 1062 frames) in lyrics -01:
+
+What Was Built & Verified
+WebGL2 Distressed-Serif Lyric Engine (src/renderer.js, src/timeline.js, src/engine.js):
+Opening & Starburst: #000000 → 4-point star iris wipe (0.32–1.02s) into Oxblood #4C0600 with a spinning 8-ray starburst asterisk at the bottom center.
+8 Alternating Beats (#4C0600 / #F2D29B): Word-by-word reveal with automatic Line-1 upward glide as Line-2 enters (secrets / i have → held in / my heart → are harder / to hide → than i / thought → maybe i / just → wanna be / yours → i wanna be / yours ×2).
+WebGL2 Grunge & Grain Shader: Real-time film grain and vertical print-scratch erosion slider (0–100%).
+Interactive Studio & Custom Font Upload (index.html, server.mjs, README.md):
+Served on port 3483 (200 OK verified on / and /render.html) with all 8 beats (Line 1 & Line 2) editable, Oxblood/Cream color pickers, Distressed Texture slider, Font Selector, and custom .ttf/.otf/.woff2 font upload.
+60 FPS MP4 Export (src/export-cli.mjs):
+Exported 1062 frames (17.70s @ 60 FPS, 960×720) muxed with assets/audio.m4a to output/lyrics_01_60fps.mp4 and verified side-by-side against the reference across 0.65s–16.46s.
+Run Locally
+powershell
+cd "c:\Ajay\port vid\lyrics -01"
+bun run dev
+
+Then open http://localhost:3483.
+
+it is not the same make it 16:9 and som ething is missing fix it
+
+Switched lyrics -01 to 16:9 (1280×720), bundled PlayfairDisplay-Black.woff2 (900 weight) locally at 128px, tuned the opening star-iris wipe (0.18–0.86s), and enhanced the WebGL2 distressed print-scratch shader; re-exporting output/lyrics_01_60fps.mp4 and capturing the side-by-side comparison sheet now.
+
+Updated lyrics -01 to 16:9 (1280×720) with the bundled heavy vintage serif font and enhanced distressed print scratches:
+
+16:9 Default & Export: Switched src/renderer.js, index.html, render.html, and src/export-cli.mjs to 1280×720 (with 1920×1080 FHD export).
+Local PlayfairDisplay-Black.woff2 + Distressed Print Shader:
+Bundled vendor/PlayfairDisplay-Black.woff2 (900 weight) via @font-face in src/styles.css at 128px.
+Upgraded the WebGL2 fragment shader in src/renderer.js with multi-scale vertical print-scratch & speckle erosion across the foreground ink and faster 0.18–0.86s star-iris opening.
+Re-rendered Final MP4: output/lyrics_01_60fps.mp4 (1062 frames, 17.70s @ 60 FPS, 1280×720, muxed with assets/audio.m4a) verified side-by-side against the reference across 0.65s–16.46s.
+no not right there there is a glasss blur water down effect fix that previous one is a no iguess check and fix
+
+Implemented the WebGL2 wet-glass refraction & 5-tap vertical water-down blur shader in lyrics -01/src/renderer.js; re-exporting output/lyrics_01_60fps.mp4 (1062 frames @ 60 FPS, 1280×720) and capturing a close-up verification sheet now.
+
+Implemented the WebGL2 wet-glass blur & water-down refraction effect in lyrics -01/src/renderer.js and re-rendered the 16:9 60 FPS MP4:
+
+Wet-Glass / Water-Down Refraction Shader: Added multi-scale vertical streak noise (vnoise) that displaces UVs vertically and applies a 5-tap vertical glass blur along the streaks, pulling translucent ink wisps up and down from the Playfair Display Black letterforms with hairline scratches and film grain.
+Re-rendered Final MP4: lyrics -01/output/lyrics_01_60fps.mp4 (1062 frames, 17.70s @ 60 FPS, 1280×720, muxed with assets/audio.m4a) verified on close-up crops at 3.05s, 4.88s, and 6.71s.
+yeep nice and mkake it perfect noe it looks like lines make it droplets 
+
+Replaced the vertical line streaks with a 2D cellular water droplet lens & circular frosted-glass blur shader (dropLayer across two droplet scales); re-exporting output/lyrics_01_60fps.mp4 and capturing the close-up verification sheet now.
+
+Replaced the vertical streaks with 2D organic water droplet lenses in lyrics -01/src/renderer.js and re-rendered the 16:9 60 FPS MP4:
+
+2D Water Droplet Lens Shader: Added dropLayer across two droplet scales (18.0 and 34.0) with teardrop-rounded radial refraction normals and a 5-tap circular frosted-glass blur—eliminating all straight vertical lines.
+Re-rendered Final MP4: lyrics -01/output/lyrics_01_60fps.mp4 (1062 frames, 17.70s @ 60 FPS, 1280×720, muxed with assets/audio.m4a) verified on close-up crops at 3.05s, 4.88s, and 6.71s.
+nice add it to the recreatioin and landing site
+
+Added Lyrics - 01 to recration/, synced it to the landing site, and updated READMEs:
+
+Added to Recreation: recration/lyrics-01 (including README.md and output/lyrics_01_60fps.mp4).
+Landing Page & WebP Preview Icon:
+Generated 192×120 WebP preview thumbnail Landing-page/public/icons/lyrics-01.webp and added 'lyrics-01' to ICON_THEMES in Landing-page/src/App.jsx.
+Updated README.md.
+Rebuilt dist/: Ran npm.cmd run build from c:\Ajay\port vid ([sync-catalog] Synced 12 recrations, 3 prompts, and 130 three-ui items into Landing-page., ✓ built in 16.27s), verifying dist/icons/lyrics-01.webp and dist/recrations/lyrics-01/index.html.
+now do this
+
+Verified the Studio server on port 3485 (200 OK on / and /render.html) and launched the 906-frame (15.10s @ 60 FPS, 1280×720) MP4 export to lyrics -02/output/lyrics_02_60fps.mp4 along with the side-by-side comparison sheet. Waiting for the render to complete.
+
+Built Lyrics - 02 (1280×720 16:9, 15.10s, 60 FPS, 906 frames) in lyrics -02:
+
+What Was Built & Verified
+WebGL2 + GSAP Split-Tone & Outline Engine (src/renderer.js, src/timeline.js, src/engine.js):
+Opening & Butterfly Mark: Title flash → 5-point star iris wipe (0.35–1.05s) into deep teal #0B3538 with the bottom butterfly emblem.
+Alternating Beats & Split Screen: I SLEEP / SO I / CAN SEE (#C5D5CE on #0B3538) → CAUSE / HATE (#4D6B65 sage) → horizontal split screen (#4D6B65 top / #0B3538 bottom) with TO WAIT / SO LONG → I SLEEP / SO I / CAN SEE → AND / HATE (#8EA889 light sage) → hollow-outline TO WAIT / SO LONG.
+Interactive Studio & Custom Font Upload (index.html, server.mjs, README.md):
+Served on port 3485 (200 OK verified on / and /render.html) with all lyric lines/words editable, teal/sage/mist color pickers, Font Selector, and custom .ttf/.otf/.woff2 font upload.
+60 FPS MP4 Export (src/export-cli.mjs):
+Exported 906 frames (15.10s @ 60 FPS, 1280×720) muxed with assets/audio.m4a to output/lyrics_02_60fps.mp4 and verified side-by-side against the reference across 0.55s–11.44s.
+Run Locally
+powershell
+cd "c:\Ajay\port vid\lyrics -02"
+bun run dev
+
+Then open http://localhost:3485.
+
+add it to landing site and the recreation 
+
+Copied lyrics -02 to recration/lyrics-02, generated icons/lyrics-02.webp, and started npm run build (Synced 13 recrations, 3 prompts, and 130 three-ui items). Waiting for Vite to finish.
+
+Added Lyrics - 02 to recration/, synced it to the landing site, and updated READMEs:
+
+Added to Recreation: recration/lyrics-02 (including README.md and output/lyrics_02_60fps.mp4).
+Landing Page & WebP Preview Icon:
+Generated 192×120 WebP preview thumbnail Landing-page/public/icons/lyrics-02.webp and added 'lyrics-02' to ICON_THEMES in Landing-page/src/App.jsx.
+Updated README.md.
+Rebuilt dist/: Ran npm.cmd run build from c:\Ajay\port vid ([sync-catalog] Synced 13 recrations, 3 prompts, and 130 three-ui items into Landing-page., ✓ built in 8.41s), verifying dist/icons/lyrics-02.webp and dist/recrations/lyrics-02/index.html.
