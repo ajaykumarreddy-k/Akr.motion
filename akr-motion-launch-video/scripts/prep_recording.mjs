@@ -9,11 +9,10 @@
  */
 import fs from 'node:fs';
 import path from 'node:path';
-import { spawn } from 'node:child_process';
+import { spawn, spawnSync } from 'node:child_process';
 import { pathToFileURL } from 'node:url';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
-const WORKSPACE_ROOT = path.resolve(ROOT, '..');
 
 function parseArgs() {
   const args = process.argv.slice(2);
@@ -42,16 +41,12 @@ function parseArgs() {
 }
 
 async function resolveFfmpeg() {
-  const candidates = [
-    path.join(ROOT, 'node_modules/ffmpeg-static/index.js'),
-    path.join(WORKSPACE_ROOT, 'recration/3d-view-any-site/node_modules/ffmpeg-static/index.js'),
-  ];
-  for (const c of candidates) {
-    if (fs.existsSync(c)) {
-      const mod = await import(pathToFileURL(c).href);
-      if (mod.default && fs.existsSync(mod.default)) return mod.default;
-    }
-  }
+  const sysCheck = spawnSync('ffmpeg', ['-version'], { stdio: 'ignore' });
+  if (sysCheck.status === 0) return 'ffmpeg';
+  try {
+    const mod = await import('ffmpeg-static');
+    if (mod.default && fs.existsSync(mod.default)) return mod.default;
+  } catch {}
   return 'ffmpeg';
 }
 
@@ -86,13 +81,37 @@ async function main() {
 
   if (opts.generateSample) {
     console.log(`Generating ${opts.duration}s @ ${opts.fps}fps sample recording (${opts.width}x${opts.height})...`);
-    await runFfmpeg(ffmpegBin, [
-      '-y',
-      '-f', 'lavfi',
-      '-i', `testsrc2=size=${opts.width}x${opts.height}:rate=${opts.fps}:duration=${opts.duration}`,
-      '-q:v', String(opts.quality),
-      pattern,
-    ]);
+    const total = Math.round(opts.duration * opts.fps);
+    const frameBytes = opts.width * opts.height * 3;
+    const buf = Buffer.allocUnsafe(frameBytes);
+    await new Promise((resolve, reject) => {
+      const ff = spawn(ffmpegBin, [
+        '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', `${opts.width}x${opts.height}`,
+        '-r', String(opts.fps), '-i', 'pipe:0', '-q:v', String(opts.quality), pattern,
+      ], { stdio: ['pipe', 'ignore', 'pipe'] });
+      let err = '';
+      ff.stderr.on('data', (d) => { err += d.toString(); });
+      ff.on('close', (code) => (code === 0 ? resolve() : reject(new Error(`ffmpeg exited ${code}: ${err.slice(-500)}`))));
+      (async () => {
+        for (let f = 0; f < total; f++) {
+          const shift = Math.floor((f / total) * 255);
+          for (let y = 0; y < opts.height; y += 8) {
+            const r = (Math.floor((y / opts.height) * 200) + shift) & 255;
+            const g = (120 + shift) & 255;
+            const b = (220 - Math.floor((y / opts.height) * 160)) & 255;
+            for (let dy = 0; dy < 8 && y + dy < opts.height; dy++) {
+              const rowOff = (y + dy) * opts.width * 3;
+              for (let x = 0; x < opts.width; x++) {
+                const i = rowOff + x * 3;
+                buf[i] = r; buf[i + 1] = g; buf[i + 2] = b;
+              }
+            }
+          }
+          if (!ff.stdin.write(buf)) await new Promise((res) => ff.stdin.once('drain', res));
+        }
+        ff.stdin.end();
+      })().catch(reject);
+    });
   } else {
     if (!opts.input || !fs.existsSync(opts.input)) {
       throw new Error(`Input recording not found: ${opts.input}`);

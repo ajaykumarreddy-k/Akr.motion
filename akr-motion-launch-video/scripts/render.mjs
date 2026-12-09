@@ -13,7 +13,6 @@ import { spawn } from 'node:child_process';
 import { pathToFileURL } from 'node:url';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
-const WORKSPACE_ROOT = path.resolve(ROOT, '..');
 
 function parseArgs() {
   const args = process.argv.slice(2);
@@ -48,24 +47,28 @@ function parseArgs() {
 }
 
 async function loadPlaywright() {
-  const candidates = [
-    path.join(ROOT, 'node_modules/playwright/index.mjs'),
-    path.join(WORKSPACE_ROOT, 'recration/3d-view-any-site/node_modules/playwright/index.mjs'),
-  ];
-  for (const c of candidates) {
-    if (fs.existsSync(c)) return await import(pathToFileURL(c).href);
+  try {
+    return await import('playwright');
+  } catch {
+    if (process.env.NODE_PATH) {
+      const envPkg = path.join(process.env.NODE_PATH, 'playwright/index.mjs');
+      if (fs.existsSync(envPkg)) return await import(pathToFileURL(envPkg).href);
+    }
+    const localPkg = path.join(ROOT, 'node_modules/playwright/index.mjs');
+    if (fs.existsSync(localPkg)) return await import(pathToFileURL(localPkg).href);
+    throw new Error('Playwright not found. Run `npm install` in akr-motion-launch-video/ or set NODE_PATH.');
   }
-  return await import('playwright');
 }
 
 async function resolveFfmpeg() {
-  const candidates = [
-    path.join(ROOT, 'node_modules/ffmpeg-static/index.js'),
-    path.join(WORKSPACE_ROOT, 'recration/3d-view-any-site/node_modules/ffmpeg-static/index.js'),
-  ];
-  for (const c of candidates) {
-    if (fs.existsSync(c)) {
-      const mod = await import(pathToFileURL(c).href);
+  try {
+    const mod = await import('ffmpeg-static');
+    if (mod.default && fs.existsSync(mod.default)) return mod.default;
+  } catch {}
+  if (process.env.NODE_PATH) {
+    const envPkg = path.join(process.env.NODE_PATH, 'ffmpeg-static/index.js');
+    if (fs.existsSync(envPkg)) {
+      const mod = await import(pathToFileURL(envPkg).href);
       if (mod.default && fs.existsSync(mod.default)) return mod.default;
     }
   }
@@ -195,9 +198,9 @@ async function synthesize120BpmAudio(page, wavPath, duration, sceneHits) {
 async function launchBrowser(chromium) {
   const args = ['--enable-webgl', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist', '--no-sandbox'];
   try {
-    return await chromium.launch({ headless: true, args });
-  } catch {
     return await chromium.launch({ channel: 'chrome', headless: true, args });
+  } catch {
+    return await chromium.launch({ headless: true, args });
   }
 }
 

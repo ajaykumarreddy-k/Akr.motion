@@ -10,11 +10,7 @@ from pathlib import Path
 
 
 def find_ffprobe() -> str:
-    found = shutil.which("ffprobe")
-    if found:
-        return found
-    raea = Path(os.environ.get("USERPROFILE", "")) / ".raea" / "bin" / "ffprobe.exe"
-    return str(raea) if raea.exists() else "ffprobe"
+    return shutil.which("ffprobe") or "ffprobe"
 
 
 def verify(mp4_path: str, exp_w: int, exp_h: int, exp_fps: float, exp_dur: float) -> dict:
